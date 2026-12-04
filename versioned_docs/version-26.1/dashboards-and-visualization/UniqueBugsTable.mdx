@@ -6,12 +6,36 @@ description: Track unique bugs posted to bug tracking systems. View bug details,
 
 # Unique bugs table
 
-The widget shows real identified bugs, posted to the Bug Tracking System from ReportPortal, and existing bugs, that were added to the items on ReportPortal.
+The widget shows unique bugs: bugs posted to the Bug Tracking System from ReportPortal, and existing bugs that were added to test items in ReportPortal. Each bug is listed once, even if it appears in several launches.
 
 **Widget's parameters:**
 
-- Filter: At least one filter is required
-- Items: 1-150. The default meaning is 10.
+- **Filter:** At least one filter is required
+- **Maximum launches in selection:** 1-600. The default value is 10.
+- **Mode:** All launches / Latest launches.
+
+## How the widget selects launches
+
+A launch is identified by name + run number, e.g. api-regression-01 #42:
+
+api-regression-01 — launch name (digits in the name are part of the name)
+
+#42 — run number
+
+**All launches:** up to Maximum launches matching the filter, by the filter’s sorting (usually newest first). Several runs of the same name can be included.
+
+**Latest launches:** for each launch name, only the run with the highest number is kept; older runs are dropped. If more names remain than Maximum, the widget keeps the first N (ordered by run number, then the filter’s sorting).
+
+### Example
+***(Latest launches, Maximum = 5)***
+
+The filter matches 10 launches: api-regression-01 … api-regression-10.
+
+The widget takes the latest run of each of the 10 launch names → 10 launches.
+
+Because that is more than Maximum, it keeps only 5 of them (not necessarily …-01 … …-05 by name).
+
+Bugs are collected only from these 5 launches.
 
 **Widget view**
 
