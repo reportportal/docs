@@ -430,6 +430,11 @@
           "description": "ReportPortal integrates with popular PHP frameworks, helping teams manage test results, visualize trends, and optimize testing efficiently."
         },
         {
+          "title": "Go",
+          "url": "https://reportportal.io/docs/integrations/test-frameworks/go/",
+          "description": "Integrate Go test frameworks with ReportPortal to report results in real time, and use goRP and the Ginkgo agent for test analysis."
+        },
+        {
           "title": "Other",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Other/",
           "description": "Integrate unsupported or custom test frameworks by implementing your own integration with ReportPortal, enabling centralized test result visualization."
@@ -578,6 +583,11 @@
           "title": "LDAP",
           "url": "https://reportportal.io/docs/integrations/authorization/LDAP/",
           "description": "Configure LDAP integration in your test automation results dashboard with secure encryption."
+        },
+        {
+          "title": "Ginkgo",
+          "url": "https://reportportal.io/docs/integrations/test-frameworks/go/Ginkgo/",
+          "description": "Integrate Ginkgo v2 BDD framework with ReportPortal to send test results, logs, and attachments in real time."
         },
         {
           "title": "JUnit5",
@@ -1503,6 +1513,16 @@
           "title": "Archived Releases",
           "url": "https://reportportal.io/docs/releases/archived-releases/",
           "description": "Browse older ReportPortal versions for reference and long-term support needs. Review historic notes to trace changes across your test report dashboard."
+        },
+        {
+          "title": "Version 26.0.8",
+          "url": "https://reportportal.io/docs/releases/Version26.0.8/",
+          "description": ""
+        },
+        {
+          "title": "Version 26.0.9",
+          "url": "https://reportportal.io/docs/releases/Version26.0.9/",
+          "description": ""
         },
         {
           "title": "Version 26.1",
