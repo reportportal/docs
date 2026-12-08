@@ -12,7 +12,7 @@ last_update:
 ## 1. CVE addressed:
 
 [CVE-2026-114938](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) (Java4Shell) — updated Amazon Corretto base images for API, Jobs, and Authorization services.<br />
-[CVE-2026-123007](https://nvd.nist.gov/vuln/detail/CVE-2026-123007), [CVE-2026-123634](https://nvd.nist.gov/vuln/detail/CVE-2026-123634), [CVE-2026-123633](https://nvd.nist.gov/vuln/detail/CVE-2026-123633), [CVE-2026-121810](https://nvd.nist.gov/vuln/detail/CVE-2026-121810) — updated nginx base image to 1.30.7 in service-ui ([#5953](https://github.com/reportportal/service-ui/issues/5953)).
+[CVE-2026-97205](https://nvd.nist.gov/vuln/detail/CVE-2026-97205), [CVE-2026-15176](https://nvd.nist.gov/vuln/detail/CVE-2026-15176), [CVE-2026-93479](https://nvd.nist.gov/vuln/detail/CVE-2026-93479), [CVE-2026-123007](https://nvd.nist.gov/vuln/detail/CVE-2026-123007), [CVE-2026-123634](https://nvd.nist.gov/vuln/detail/CVE-2026-123634), [CVE-2026-123633](https://nvd.nist.gov/vuln/detail/CVE-2026-123633), [CVE-2026-121810](https://nvd.nist.gov/vuln/detail/CVE-2026-121810) — updated nginx base image to **1.30.7** in service-ui.
 
 
 ## 2. Released services and plugins:
