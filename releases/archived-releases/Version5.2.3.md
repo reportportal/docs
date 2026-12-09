@@ -1,5 +1,5 @@
 ---
-sidebar_position: 40
+sidebar_position: 42
 sidebar_label: Version 5.2.3
 description: ReportPortal v5.2.3 archived release notes with bug fixes and enhanced test automation reporting tools stability.
 ---

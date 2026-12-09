@@ -1,5 +1,5 @@
 ---
-sidebar_position: 9
+sidebar_position: 1
 sidebar_label: Version 25.2
 ---
 
