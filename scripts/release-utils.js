@@ -5,6 +5,42 @@ const ROOT_DIR = path.join(__dirname, '..');
 const RELEASES_DIR = path.join(ROOT_DIR, 'releases');
 const ARCHIVED_RELEASES_DIR = path.join(RELEASES_DIR, 'archived-releases');
 
+function toDateOnly(value) {
+  if (!value) return null;
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? null : date.toISOString().split('T')[0];
+}
+
+function formatReleaseMarkdown({ sidebarPosition, sidebarLabel, body, lastUpdateDate }) {
+  const frontMatter = [
+    '---',
+    `sidebar_position: ${sidebarPosition}`,
+    `sidebar_label: ${sidebarLabel}`,
+  ];
+  if (lastUpdateDate) {
+    frontMatter.push('last_update:', `  date: '${lastUpdateDate}'`);
+  }
+  frontMatter.push('---');
+
+  return [...frontMatter, '', `# ${sidebarLabel}`, '', body, ''].join('\n');
+}
+
+function findReleaseFile(fileName) {
+  for (const dir of [RELEASES_DIR, ARCHIVED_RELEASES_DIR]) {
+    const filePath = path.join(dir, fileName);
+    if (fs.existsSync(filePath)) return filePath;
+  }
+  return null;
+}
+
+function listAllReleaseFileNames() {
+  return [RELEASES_DIR, ARCHIVED_RELEASES_DIR]
+    .filter((dir) => fs.existsSync(dir))
+    .flatMap((dir) => fs.readdirSync(dir, { withFileTypes: true }))
+    .filter((entry) => entry.isFile())
+    .map((entry) => entry.name);
+}
+
 function sanitizeFileToken(value) {
   return value
     .replace(/[\\/:*?"<>|]/g, '-')
@@ -82,7 +118,9 @@ function buildFileName(name) {
 
   if (/^BETA/i.test(v)) {
     const nums = v.match(/[\d.]+/);
-    return nums ? `Version${nums[0]}RC.md` : `Version${sanitizeFileToken(v).replace(/\s+/g, '')}.md`;
+    return nums
+      ? `Version${nums[0]}RC.md`
+      : `Version${sanitizeFileToken(v).replace(/\s+/g, '')}.md`;
   }
 
   v = v.replace(/\s+(Final|RC|Beta|Alpha)$/i, '').trim();
@@ -315,4 +353,8 @@ module.exports = {
   normalizeReportPortalLinks,
   extractLabel,
   stripPrefix,
+  toDateOnly,
+  formatReleaseMarkdown,
+  findReleaseFile,
+  listAllReleaseFileNames,
 };

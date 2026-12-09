@@ -6,11 +6,13 @@ const {
   buildSidebarLabel,
   transformBody,
   syncReleasePositions,
+  toDateOnly,
+  formatReleaseMarkdown,
+  listAllReleaseFileNames,
 } = require('./release-utils');
 
 const RELEASES_API_URL =
-  process.env.RELEASES_URL ||
-  'https://api.github.com/repos/reportportal/reportportal/releases';
+  process.env.RELEASES_URL || 'https://api.github.com/repos/reportportal/reportportal/releases';
 const RELEASES_PER_PAGE = 100;
 
 async function main() {
@@ -18,19 +20,17 @@ async function main() {
 
   const published = releases.filter((r) => !r.draft);
 
-  published.sort(
-    (a, b) => new Date(b.published_at) - new Date(a.published_at),
-  );
+  published.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
 
   const scope = (process.env.SYNC_SCOPE || 'latest').trim().toLowerCase();
   const filtered = applyScope(published, scope);
-  console.log(`Scope: "${scope}" -> checking ${filtered.length} of ${published.length} releases.\n`);
+  console.log(
+    `Scope: "${scope}" -> checking ${filtered.length} of ${published.length} releases.\n`,
+  );
 
   fs.mkdirSync(RELEASES_DIR, { recursive: true });
 
-  const existingFiles = new Set(
-    fs.readdirSync(RELEASES_DIR).map((f) => f.toLowerCase()),
-  );
+  const existingFiles = new Set(listAllReleaseFileNames().map((f) => f.toLowerCase()));
 
   let created = 0;
 
@@ -51,19 +51,15 @@ async function main() {
 
     const sidebarLabel = buildSidebarLabel(name);
     const body = transformBody(release.body || '');
-    const position = i + 1;
+    const sidebarPosition = i + 1;
+    const lastUpdateDate = toDateOnly(release.published_at || release.created_at);
 
-    const content = [
-      '---',
-      `sidebar_position: ${position}`,
-      `sidebar_label: ${sidebarLabel}`,
-      '---',
-      '',
-      `# ${sidebarLabel}`,
-      '',
+    const content = formatReleaseMarkdown({
+      sidebarPosition,
+      sidebarLabel,
       body,
-      '',
-    ].join('\n');
+      lastUpdateDate,
+    });
 
     const filePath = path.join(RELEASES_DIR, fileName);
     fs.writeFileSync(filePath, content, 'utf-8');

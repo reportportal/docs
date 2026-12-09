@@ -17,6 +17,10 @@ on:
   repository_dispatch:
     types: [release-deleted]
 
+concurrency:
+  group: docs-release-notes-sync
+  cancel-in-progress: false
+
 jobs:
   delete-release:
     runs-on: ubuntu-latest
