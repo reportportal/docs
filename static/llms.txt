@@ -329,8 +329,6 @@
 
 - [Releases](https://reportportal.io/docs/releases/): Check out the latest ReportPortal version, release notes, and updates.
 - [Archived Releases](https://reportportal.io/docs/releases/archived-releases/): Browse older ReportPortal versions for reference and long-term support needs. Review historic notes to trace changes across your test report dashboard.
-- [Version 26.0.8](https://reportportal.io/docs/releases/Version26.0.8/)
-- [Version 26.0.9](https://reportportal.io/docs/releases/Version26.0.9/)
 - [Version 26.1](https://reportportal.io/docs/releases/Version26.1/)
 - [Version 26.0.9](https://reportportal.io/docs/releases/Version26.0.9/)
 - [Version 26.0.8](https://reportportal.io/docs/releases/Version26.0.8/)
