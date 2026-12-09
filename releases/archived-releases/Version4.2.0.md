@@ -1,5 +1,5 @@
 ---
-sidebar_position: 48
+sidebar_position: 50
 sidebar_label: Version 4.2.0
 description: ReportPortal v4.2.0 archived release notes with new features.
 ---

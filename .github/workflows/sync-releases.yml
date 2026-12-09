@@ -61,6 +61,10 @@ on:
 env:
   RELEASES_URL: https://api.github.com/repos/reportportal/reportportal/releases
 
+concurrency:
+  group: docs-release-notes-sync
+  cancel-in-progress: false
+
 jobs:
   sync-releases:
     runs-on: ubuntu-latest

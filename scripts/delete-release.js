@@ -1,6 +1,5 @@
 const fs = require('fs');
-const path = require('path');
-const { RELEASES_DIR, buildFileName } = require('./release-utils');
+const { buildFileName, findReleaseFile } = require('./release-utils');
 
 async function main() {
   const releaseName = process.env.RELEASE_NAME?.trim();
@@ -10,9 +9,9 @@ async function main() {
   }
 
   const fileName = buildFileName(releaseName);
-  const filePath = path.join(RELEASES_DIR, fileName);
+  const filePath = findReleaseFile(fileName);
 
-  if (!fs.existsSync(filePath)) {
+  if (!filePath) {
     console.warn(`Warning: release file not found, nothing to delete: ${fileName}`);
     return;
   }
