@@ -24,6 +24,10 @@ There are reporting SDKs for different programming languages covering the essent
 
 [client-python](https://github.com/reportportal/client-Python)
 
+## Go
+
+[client-go](https://github.com/reportportal/goRP) 
+
 ## Feature guides
 
 ### Nested steps
