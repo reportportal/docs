@@ -96,6 +96,7 @@
 - [.Net](https://reportportal.io/docs/integrations/test-frameworks/Net/): Use .NET frameworks with ReportPortal for real-time test monitoring, trend tracking, failure management, result analysis, and test automation reports.
 - [Python](https://reportportal.io/docs/integrations/test-frameworks/Python/): Use Python test frameworks with automation testing reporting tools to centralize results, analyze failures, and improve test management and QA processes.
 - [PHP](https://reportportal.io/docs/integrations/test-frameworks/PHP/): ReportPortal integrates with popular PHP frameworks, helping teams manage test results, visualize trends, and optimize testing efficiently.
+- [Go](https://reportportal.io/docs/integrations/test-frameworks/go/): Integrate Go test frameworks with ReportPortal to report results in real time, and use goRP and the Ginkgo agent for test analysis.
 - [Other](https://reportportal.io/docs/integrations/test-frameworks/Other/): Integrate unsupported or custom test frameworks by implementing your own integration with ReportPortal, enabling centralized test result visualization.
 - [SAML Providers](https://reportportal.io/docs/integrations/authorization/SamlProviders/): Use SAML SSO with Azure or Okta to securely access your test automation metrics dashboard and simplify user login.
 - [System for Cross-domain Identity Management (SCIM)](https://reportportal.io/docs/integrations/UserProvisioning/Scim/): Use SCIM in ReportPortal to auto-provision users and groups from Okta or Azure, keeping roles, access, and attributes always up to date and secure.
@@ -126,6 +127,7 @@
 - [Integration with GitLab CI](https://reportportal.io/docs/integrations/cicd/IntegrationWithGitLabCI/): Integrate ReportPortal with GitLab CI to automate test result reporting, enforce quality gates, and enhance your CI/CD pipeline's efficiency and reliability.
 - [Integration with Jenkins](https://reportportal.io/docs/integrations/cicd/IntegrationWithJenkins/): Integrate ReportPortal into Jenkins to visualize test outcomes, apply quality gates, and ensure faster, more consistent CI/CD delivery.
 - [LDAP](https://reportportal.io/docs/integrations/authorization/LDAP/): Configure LDAP integration in your test automation results dashboard with secure encryption.
+- [Ginkgo](https://reportportal.io/docs/integrations/test-frameworks/go/Ginkgo/): Integrate Ginkgo v2 BDD framework with ReportPortal to send test results, logs, and attachments in real time.
 - [JUnit5](https://reportportal.io/docs/integrations/test-frameworks/Java/JUnit5/): Integrate JUnit5 testing framework with ReportPortal for comprehensive test automation reporting and modern Java testing analysis.
 - [NUnit](https://reportportal.io/docs/integrations/test-frameworks/Net/NUnit/): Monitor NUnit tests in real time, record failures with screenshots, and gain actionable insights to speed up .NET application testing.
 - [Overview](https://reportportal.io/docs/integrations/UserProvisioning/Scim/overview/): Use SCIM protocol for automated user provisioning and management in ReportPortal with identity providers.
@@ -328,6 +330,8 @@
 - [Releases](https://reportportal.io/docs/releases/): Check out the latest ReportPortal version, release notes, and updates.
 - [Archived Releases](https://reportportal.io/docs/releases/archived-releases/): Browse older ReportPortal versions for reference and long-term support needs. Review historic notes to trace changes across your test report dashboard.
 - [Version 26.1](https://reportportal.io/docs/releases/Version26.1/)
+- [Version 26.0.9](https://reportportal.io/docs/releases/Version26.0.9/)
+- [Version 26.0.8](https://reportportal.io/docs/releases/Version26.0.8/)
 - [Version 26.0.7](https://reportportal.io/docs/releases/Version26.0.7/)
 - [Version 26.0.6](https://reportportal.io/docs/releases/Version26.0.6/)
 - [Version 26.0.5](https://reportportal.io/docs/releases/Version26.0.5/)
@@ -335,8 +339,6 @@
 - [Version 26.0.3](https://reportportal.io/docs/releases/Version26.0.3/)
 - [Version 26.0.2](https://reportportal.io/docs/releases/Version26.0.2/)
 - [Version 26.0.1](https://reportportal.io/docs/releases/Version26.0.1/)
-- [Version 25.2](https://reportportal.io/docs/releases/Version25.2/)
-- [Version 25.1.12](https://reportportal.io/docs/releases/Version25.1.12/)
 
 ## Optional
 
