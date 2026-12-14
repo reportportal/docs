@@ -7,79 +7,59 @@ description: "Get started with ReportPortal: real-time results, ML triage, and c
 
 # What is ReportPortal?
 
-ReportPortal is a TestOps service, that provides increased capabilities to speed up results analysis and reporting through the use of built-in analytic features.
+ReportPortal is an **AI-powered test management & analytics platform** that brings manual, automated, and agentic testing together in one place.
 
-ReportPortal is a great addition to Continuous Integration and Continuous
-Testing process.
+It helps teams manage testing activities, collect and analyze test results, investigate failures using AI-powered analysis, and monitor software quality throughout the development lifecycle.
 
-ReportPortal is distributed under the Apache v2.0 license, and it is free to use and modify, even for commercial purposes. We offer two paid premium features – [Quality Gates](./analysis/quality-gates/index.md) and [SCIM Server feature](./getting-started/features/SCIMServerFeature.md).
+ReportPortal integrates with existing development and testing tools, providing a unified view of test execution, quality metrics, and testing progress.
 
-If a company is interested in our services, we can provide support hours to deploy, integrate, configure, or customize the tool, as well as [SaaS options](https://reportportal.io/pricing/saas).
+## Key capabilities
 
-To explore our capabilities, you can try [ReportPortal demo](https://demo.reportportal.io/).
+### Test management and unified reporting
 
-## What ReportPortal can do?
+Manage reusable test cases, Test Plans, Milestones, and manual executions with the built-in **Test Management System (Beta)**. Collect automated and agentic test results alongside manual testing, with access to execution history, logs, attachments, and failure details.
 
-- ***Mainstream platforms integration***
+[Explore Test Management](./test-management-system/index.md) | [Test Results Reporting](./test-results-reporting/index.md)
 
-ReportPortal seamlessly integrates with mainstream platforms such as Jenkins, Jira, BDD process, majority of Functional and Unit testing frameworks.
+### AI-powered analysis and quality insights
 
-- ***Real-time results***
+Accelerate failure investigation with Auto-Analysis, Unique Error Analysis, and ML Suggestions. Use configurable dashboards and widgets to monitor test results, identify recurring issues, and track quality trends.
 
-Real-time integration provides businesses the ability to manage and track execution status directly from the ReportPortal.
+[Explore Analysis](./analysis/index.md) | [Dashboards and Visualization](./dashboards-and-visualization/index.md)
 
-- ***Test case execution results structure***
+### Integrations and extensibility
 
-Test case execution results are stored following the same structure you have in your reporting suites and test plan. The test cases are shown together with all related data in one place, right where you need it: logs, screenshots, binary data. The execution pipeline of certain test cases are also available for you, so one can see previous test execution report in one click.
+Connect ReportPortal with test frameworks, CI/CD platforms, issue trackers, notification services, authentication providers, AI agents, and other development tools. Extend functionality through plugins and APIs.
 
-- ***Collaborative analysis***
+[Explore Integrations](./integrations/index.md)
 
-Our test report dashboard also gives you the ability to collaboratively analyze the test automation results and quickly get automation test report. Particular test cases can be associated with a product bug, an automation issue, a system issue or can be submitted as an issue ticket directly from the execution result.
+### Agentic testing and MCP
 
-- ***Historical data of test execution***
+Collect results from AI-driven testing workflows and connect compatible AI assistants to ReportPortal through the **Model Context Protocol (MCP)**. Supported MCP tools enable interaction with test results, failure analysis, and test management capabilities.
 
-ReportPortal provides enhanced capabilities along with auto-results analysis by
-  leveraging historical data of test execution.
+[Explore MCP Server](./integrations/ai-agents/MCPServer.mdx)
 
-- ***Automatic Analysis***
+### Organizations and access management
 
-With each execution, ReportPortal automatically figures out the root cause of a fail. As a result of AI-based defects triage, ReportPortal is marking a test result with a flag. Engineers will be alerted about this issue to provide further analysis: if it has been resolved already or which test results require actual human analysis.
+Organize testing activities across projects and manage user access through organization and project roles. Additional organization management and enterprise capabilities are available with premium offerings.
 
-## What technologies are used?
+[Explore Organizations](./getting-started/features/Organizations.md)
 
-Considering a high load rate and performance requirements, we use
-cutting edge technologies such as:
+## Deployment and licensing
 
--   PostgreSQL - The World's Most Advanced Open Source Relational Database.
+ReportPortal is open-source software distributed under the **Apache License 2.0** and can be self-hosted for free. Premium capabilities, managed SaaS, and professional services are also available.
 
--   REST Web Service - lightweight requests, industry standard.
+[Installation & Deployment](./installation-and-deployment/index.md) | [Premium Features](./premium-features/index.md) | [SaaS Pricing](https://reportportal.io/pricing/saas/)
 
--   Mobile responsive UI - check it at any mobile device with the default browser.
+## Get started
 
-## Benefits of report automation with ReportPortal
+Explore the [Getting Started documentation](./getting-started/index.md) to set up ReportPortal and begin working with test results.
 
-Report automation is the procedure by which reports are routinely and automatically refreshed.
+You can also:
 
-- ***Speedy decision-making***
+1. **Set up ReportPortal** using the [Installation & Deployment](./installation-and-deployment/index.md) guides, or explore the managed SaaS offering.
+2. **Connect your testing tools** through the [Integrations](./integrations/index.md) documentation and start reporting test results.
+3. **Explore [test management](./test-management-system/index.md) and [analysis](./analysis/index.md)** to organize manual testing, investigate failures, and monitor quality metrics.
+4. **Connect AI assistants** through the [MCP Server](./integrations/ai-agents/MCPServer.mdx) to work with supported ReportPortal operations.
 
-Report automation is an effective technique to provide information that is essential to business operations. Delivering crucial information to the appropriate people at the appropriate time becomes considerably quicker and simpler by automatically generated reports. It allows to get business faster insights and drive better decisions.
-
-- ***Accurate data***
-
-In ReportPortal, you have fully real-time analytic report automation. Since the reports are automatically generated, you are insured against human error when reports are generated manually.
-
-- ***Advanced reporting***
-
-ReportPortal offers widgets with a user-friendly visual interface to create interactive reports for all your needs. For example, you can build qa metrics dashboard using [Overall statistics](./dashboards-and-visualization/OverallStatistics.mdx), [Unique bugs table](./dashboards-and-visualization/UniqueBugsTable.mdx), [Passing rate summary](./dashboards-and-visualization/PassingRateSummary.mdx) widgets. 
-
-- ***Easily running CI/CD tests***
-
-ReportPortal is CI/CD agnostic tool solution. You can use [any CI environment](./test-results-reporting/HowToRunYourTests.md) to run automated tests to improve quality of product by catching issues early in development lifecycle.
-
-- ***Manual and automated testing in one place***
-
-The built-in [Test Management System](./test-management-system/index.md) keeps reusable test cases, Test Plans, Milestones, and manual executions in the same project as automated results. Coverage, progress, and failures stay together, so release decisions are based on the full testing picture.
-
-- ***Clear data management***
-
-With Organizations, ReportPortal allows you to structure and manage test data across multiple projects using a scalable, two-level hierarchy. You can organize tests results by project in a way that makes the most sense for your team – by test type, business unit, or any structure that fits your workflow.
+To explore the platform before setting up your own instance, try the [ReportPortal Demo](https://demo.reportportal.io/).
