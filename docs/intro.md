@@ -53,13 +53,12 @@ ReportPortal is open-source software distributed under the **Apache License 2.0*
 
 ## Get started
 
-Explore the [Getting Started documentation](./getting-started/index.md) to set up ReportPortal and begin working with test results.
+Try the [ReportPortal Demo](https://demo.reportportal.io/) to explore the platform without setting up your own instance.
 
-You can also:
+To start using ReportPortal in your testing workflow:
 
-1. **Set up ReportPortal** using the [Installation & Deployment](./installation-and-deployment/index.md) guides, or explore the managed SaaS offering.
-2. **Connect your testing tools** through the [Integrations](./integrations/index.md) documentation and start reporting test results.
-3. **Explore [test management](./test-management-system/index.md) and [analysis](./analysis/index.md)** to organize manual testing, investigate failures, and monitor quality metrics.
-4. **Connect AI assistants** through the [MCP Server](./integrations/ai-agents/MCPServer.mdx) to work with supported ReportPortal operations.
-
-To explore the platform before setting up your own instance, try the [ReportPortal Demo](https://demo.reportportal.io/).
+1. **Set up ReportPortal.** Follow the [Installation & Deployment](./installation-and-deployment/index.md) guides or choose a [managed SaaS plan](https://reportportal.io/pricing/saas/).
+2. **Connect your testing tools.** Configure [integrations](./integrations/index.md) to start reporting test results.
+3. **Organize manual testing.** Create test cases, plan testing activities, and execute manual tests with [Test Management](./test-management-system/index.md).
+4. **Analyze test results.** Investigate failures using [Analysis](./analysis/index.md) and monitor quality trends with [Dashboards & Visualization](./dashboards-and-visualization/index.md).
+5. **Connect AI assistants.** Configure the [MCP Server](./integrations/ai-agents/MCPServer.mdx) to interact with ReportPortal through compatible AI tools.
