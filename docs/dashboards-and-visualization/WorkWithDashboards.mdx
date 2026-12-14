@@ -8,7 +8,7 @@ description: Create, edit, clone, and manage dashboards in ReportPortal. Build f
 
 Dashboards on our continuous testing platform are special containers, where users can create widgets.
 
-To create and use dashboards, navigate to the "Dashboards" tab.
+To create and use dashboards, navigate to the "Project Dashboards" tab.
 
 You can create a dashboard that will be visible on the current project.
 
@@ -25,16 +25,18 @@ Names must be 3–55 characters and unique per user per project.
 
 To create a new dashboard, perform the following steps:
 
-1. Navigate to the "Dashboards" page and click "Add New
-Dashboard" button in the top right corner of the page.
+1. Navigate to the "Project Dashboards" page.
+2. Click the "Create Dashboard" button in the top right corner of the page.
 
-2. The "Add New Dashboard" popup will be opened.
+<MediaViewer src={require('./img/dashboards/CreateDashboard1.png')} alt="test" />
 
-3. Enter a name for a new dashboard. The
-name should be between 3 to 55 characters long and unique for the user per the
-project. You can add the description for your dashboard as well.
+3. Enter the name.
+The name should be between 3 and 55 characters long and unique for the user within the
+project.
+4. Optionally, add the description and clone widgets from the existing dashboard into the Configuration field.
+5. Click "Create" button.
 
-4. Click "Add" button. The new dashboard will be created.
+<MediaViewer src={require('./img/dashboards/CreateDashboard2.png')} alt="test" />
 
 Now you can add widgets to the dashboard.
 
@@ -44,25 +46,43 @@ Now you can add widgets to the dashboard.
 
 To edit a dashboard, perform the following steps:
 
-1. Navigate to "All Dashboards" page.
+1. Navigate to the "Project Dashboards" page.
+2. Click the "More actions" icon on the dashboard line.
+3. Select "Edit" option.
 
-2. Click the "Edit" icon in the top corner of the dashboard or
-click the name of the dashboard and click 'Edit' button in the header of the dashboard.
+<MediaViewer src={require('./img/dashboards/EditDashboard1.png')} alt="test" />
 
-3. The "Edit Dashboard" popup will be opened.
+4. Make the necessary changes.
+5. Click "Save" button.
 
-4. Make the necessary changes and click "Update" button. The dashboard will
-be displayed with updates.
+or
+
+1. Navigate to the "Project Dashboards" page.
+2. Click the dashboard name.
+3. Click the "More actions" button at the top.
+4. Select "Edit dashboard" option.
+
+<MediaViewer src={require('./img/dashboards/EditDashboard2.png')} alt="test" />
+
+5. Make the necessary changes.
+6. Click "Save" button.
 
 <MediaViewer src="https://youtu.be/BuzggC_kKcs" alt="Edit dashboard" type="video" />
 
 ## Delete dashboard
 
-To remove a dashboard from the project, perform the following steps:
+1. Navigate to the "Project Dashboards" page.
+2. Click the "More actions" icon on the dashboard line.
+3. Select "Delete" option.
+4. Click "Delete" button.
 
-1. Click the "Delete" button in the top right corner of the dashboard.
+or
 
-2. Click the "Delete" button on confirmation pop-up.
+1. Navigate to the "Project Dashboards" page.
+2. Click the dashboard name.
+3. Click the "More actions" button at the top.
+4. Select "Delete dashboard" option.
+5. Click "Delete" button.
 
 The dashboard and related widgets will be deleted from the system.
 
@@ -89,10 +109,9 @@ An admin can perform dashboard cloning without being assigned to a specific proj
 
 To duplicate dashboard via the UI within the same project:
 
-1. Log in to ReportPortal.
-2. Open Dashboards page.
-3. Click ‘Copy’ icon next to the desired dashboard.
-4. Select ‘Duplicate’ option from the dropdown menu.
+1. Navigate to the "Project Dashboards" page.
+2. Click the "More actions" icon on the dashboard line.
+4. Select "Duplicate" option.
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning1.png')} alt="Duplicate dashboard within the same project" />
 
@@ -100,7 +119,7 @@ To duplicate dashboard via the UI within the same project:
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning2.png')} alt="Update the duplicated dashboard's name" />
 
-6. Click ‘Duplicate’ button.
+6. Click "Duplicate" button.
 
 As a result:
 
@@ -109,7 +128,7 @@ As a result:
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning3.png')} alt="Dashboard cloning in our test automation metrics dashboard" />
 
-3. The ‘Owner’ field will display the name of the user who duplicated the dashboard, rather than the name of the original creator.
+3. The ‘Owner’ field will display the email of the user who duplicated the dashboard, rather than the email of the original creator.
 4. New filters will appear on the filters page.
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning4.png')} alt="New filters on the filters page" />
@@ -118,40 +137,30 @@ As a result:
 
 To copy dashboard configuration to another project:
 
-1. Log in to ReportPortal.
-2. Open Dashboards page.
-3. Click ‘Copy’ icon next to the desired dashboard.
-4. Select ‘Copy dashboard configuration to clipboard’ option from the dropdown menu.
+1. Navigate to the "Project Dashboards" page.
+2. Click the "More actions" icon on the dashboard line.
+3. Select "Copy dashboard configuration to clipboard" option.
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning5.png')} alt="Copy dashboard configuration to another project" />
 
-5. Open Dashboards page on another project.
-6. Click ‘Add New Dashboard’ button at the top of the page.
+4. Open the "Project Dashboards" page in another project.
+5. Click "Create Dashboard" button at the top of the page.
+6. Enter the name.
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning6.png')} alt="Add new dashboard" />
 
-7. Enter the name of a new dashboard.
-8. Click ‘Show dashboard configuration’ link.
+7. Paste a configuration string to Configuration field.
+8. Click "Create" button.
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning7.png')} alt="Show dashboard configuration link" />
 
-9. Click ‘Paste configuration’ button.
-
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning8.png')} alt="Paste configuration button" />
-
-10. Click ‘Add’ button.
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning9.png')} alt="Add copied dashboard configuration to another project" />
 
-As a result:
-
-1. The dashboard will be copied along with all its widgets, maintaining the same order as in the initial dashboard.
+As a result, the dashboard will be copied along with all its widgets, maintaining the same order as in the initial dashboard.
 
 <MediaViewer src={require('./img/dashboard-cloning/DashboardCloning10.png')} alt="Copied dashboard" />
-
-2. If you haven't specified a new name for the dashboard, the word ‘copy’ will be added to the name.
-3. The ‘Owner’ field will display the name of the user who performed the dashboard configuration copying, rather than the name of the original dashboard creator.
-4. New filters will appear on the filters page.
 
 ### Dashboard cloning via API
 
@@ -212,22 +221,22 @@ Dashboard ID in the response corresponds to cloned dashboard.
 You can prevent any modifications to dashboards when necessary, starting from version 26.0.2.
 
 **Permissions:**<br />
-Admin and Project Manager can Lock/Unlock dashboard.
+Admin and Manager can Lock/Unlock dashboard.
 
 **To lock** dashboard:
 
-1. Log in to ReportPortal as Admin or Project Manager.
-2. Open Dashboards page.
-3. Open the desired dashboard.
-4. Click ‘Lock’ button.
+1. Navigate to the "Project Dashboards" page.
+2. Click the dashboard name.
+3. Click the "More actions" button at the top.
+4. Select "Lock dashboard" option.
 
 <MediaViewer src={require('./img/lock-dashboard/LockDashboard1.png')} alt="Lock icon" />
 
-The lock indicator appears next to the dashboard on the ‘All Dashboards’ page.
+The lock indicator appears next to the dashboard on the ‘Project Dashboards’ page.
 
 <MediaViewer src={require('./img/lock-dashboard/LockDashboard2.png')} alt="The lock indicator" />
 
-When the **dashboard is locked** and the user role is Member, Customer, or Operator:
+When the **dashboard is locked** and the user with edit permissions:
 
 The following actions are **disabled**:
 
@@ -256,23 +265,23 @@ If the dashboard is locked, any user can still edit the filters on it:
 <MediaViewer src={require('./img/lock-dashboard/AddNewFilter.png')} alt="Add a new filter in the locked dashboard" />
 
 :::important
-Admin and Project Manager retain full control regardless of dashboard lock state.
+Admin and Manager retain full control regardless of dashboard lock state.
 :::
 
 **To unlock** dashboard:
 
-1. Log in to ReportPortal as Admin or Project Manager.
-2. Open Dashboards page.
-3. Open the desired dashboard.
-4. Click ‘Unlock’ button.
+1. Navigate to the "Project Dashboards" page.
+2. Click the dashboard name.
+3. Click the "More actions" button at the top.
+4. Select "Unlock dashboard" option.
 
 <MediaViewer src={require('./img/lock-dashboard/UnlockDashboard1.png')} alt="Unlock button" />
 
-The lock indicator disappears next to the dashboard on the ‘All Dashboards’ page.
+The lock indicator disappears next to the dashboard on the ‘Project Dashboards’ page.
 
 <MediaViewer src={require('./img/lock-dashboard/UnlockDashboard2.png')} alt="Disappeared indicator on the All Dashboards page" />
 
-When the **dashboard is unlocked** and the user role is Member, Customer, or Operator:
+When the **dashboard is unlocked** and the user with edit permissions:
 
 The following actions are **enabled**:
 
