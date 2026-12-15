@@ -52,13 +52,18 @@ The Overall Statistics widget now has a new checkbox: Consider interrupted tests
 **4. [Test Case Search widget](/26.0.7/dashboards-and-widgets/TestCaseSearch): search behavior and result limits**<br />
 Search now uses 'starts with' logic (previously 'contains'). Results are capped at 10 by default and 20 maximum.
 
-## 6. Known issues:
+## 6. CVE addressed:
+
+### Service-api
+[CVE-2026-22732](https://nvd.nist.gov/vuln/detail/CVE-2026-22732), [CVE-2026-22748](https://nvd.nist.gov/vuln/detail/CVE-2026-22748), [CVE-2026-22751](https://nvd.nist.gov/vuln/detail/CVE-2026-22751), [CVE-2026-22746](https://nvd.nist.gov/vuln/detail/CVE-2026-22746) (Spring Security upgraded to 6.5.10)
+
+## 7. Known issues:
 Hovering over a defect type “bagel” may crash the page if the related custom defect type was deleted after being assigned to a test item. The issue occurs on the Launches page at step level and may display a TypeError instead of showing the defect type popup.
 
 Workaround: To avoid this issue, do not delete custom defect types that have already been assigned to test items.<br />
 This issue will be fixed in version 26.0.4.
 
-## 7. Released services and plugins:
+## 8. Released services and plugins:
 |Service Name|Repository|Tag|
 |---|---| --- |
 |API|reportportal/service-api|5.15.2|
