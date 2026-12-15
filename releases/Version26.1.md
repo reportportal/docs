@@ -15,6 +15,7 @@ last_update:
 >
 > - **[Migration from ReportPortal 26.0 to 26.1](https://github.com/reportportal/reportportal/wiki/Migration-v26.1)** covers filesystem storage, S3-compatible storage, and Amazon S3.
 
+Related blog post: [refocusing-reportportal-investing-in-core-automation-value](https://reportportal.io/blog/refocusing-reportportal-investing-in-core-automation-value/)
 
 ## 1. Breaking changes:
 
