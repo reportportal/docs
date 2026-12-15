@@ -28,7 +28,7 @@ To create a new dashboard, perform the following steps:
 1. Navigate to the "Project Dashboards" page.
 2. Click the "Create Dashboard" button in the top right corner of the page.
 
-<MediaViewer src={require('./img/dashboards/CreateDashboard1.png')} alt="test" />
+<MediaViewer src={require('./img/dashboards/CreateDashboard1.png')} alt="Project Dashboards page with the Create Dashboard button highlighted in the top right corner" />
 
 3. Enter the name.
 The name should be between 3 and 55 characters long and unique for the user within the
@@ -36,7 +36,7 @@ project.
 4. Optionally, add the description and clone widgets from the existing dashboard into the Configuration field.
 5. Click "Create" button.
 
-<MediaViewer src={require('./img/dashboards/CreateDashboard2.png')} alt="test" />
+<MediaViewer src={require('./img/dashboards/CreateDashboard2.png')} alt="Create Dashboard dialog with a name entered and the Description and Configuration fields below it" />
 
 Now you can add widgets to the dashboard.
 
@@ -50,7 +50,7 @@ To edit a dashboard, perform the following steps:
 2. Click the "More actions" icon on the dashboard line.
 3. Select "Edit" option.
 
-<MediaViewer src={require('./img/dashboards/EditDashboard1.png')} alt="test" />
+<MediaViewer src={require('./img/dashboards/EditDashboard1.png')} alt="Dashboard row More actions menu with the Edit option highlighted" />
 
 4. Make the necessary changes.
 5. Click "Save" button.
@@ -62,7 +62,7 @@ or
 3. Click the "More actions" button at the top.
 4. Select "Edit dashboard" option.
 
-<MediaViewer src={require('./img/dashboards/EditDashboard2.png')} alt="test" />
+<MediaViewer src={require('./img/dashboards/EditDashboard2.png')} alt="Dashboard page More actions menu with the Edit dashboard option highlighted" />
 
 5. Make the necessary changes.
 6. Click "Save" button.
@@ -74,6 +74,9 @@ or
 1. Navigate to the "Project Dashboards" page.
 2. Click the "More actions" icon on the dashboard line.
 3. Select "Delete" option.
+
+<MediaViewer src={require('./img/dashboards/DeleteDashboard1.png')} alt="Dashboard row More actions menu with the Delete option highlighted" />
+
 4. Click "Delete" button.
 
 or
@@ -82,6 +85,9 @@ or
 2. Click the dashboard name.
 3. Click the "More actions" button at the top.
 4. Select "Delete dashboard" option.
+
+<MediaViewer src={require('./img/dashboards/DeleteDashboard2.png')} alt="Dashboard page More actions menu with the Delete dashboard option highlighted" />
+
 5. Click "Delete" button.
 
 The dashboard and related widgets will be deleted from the system.
@@ -113,11 +119,11 @@ To duplicate dashboard via the UI within the same project:
 2. Click the "More actions" icon on the dashboard line.
 4. Select "Duplicate" option.
 
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning1.png')} alt="Duplicate dashboard within the same project" />
+<MediaViewer src={require('./img/dashboard-cloning/DuplicateDashboard1.png')} alt="Duplicate dashboard within the same project" />
 
 5. In the modal window, update the duplicated dashboard's name if necessary.
 
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning2.png')} alt="Update the duplicated dashboard's name" />
+<MediaViewer src={require('./img/dashboard-cloning/DuplicateDashboard2.png')} alt="Update the duplicated dashboard's name" />
 
 6. Click "Duplicate" button.
 
@@ -126,12 +132,10 @@ As a result:
 1. The dashboard will be copied along with all its widgets, maintaining the same order as in the initial dashboard.
 2. If you haven't specified a new name for the duplicated dashboard, the word ‘copy’ will be added to the name.
 
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning3.png')} alt="Dashboard cloning in our test automation metrics dashboard" />
+<MediaViewer src={require('./img/dashboard-cloning/DuplicateDashboard3.png')} alt="Dashboard cloning in our AI-powered test management&analytics platform" />
 
 3. The ‘Owner’ field will display the email of the user who duplicated the dashboard, rather than the email of the original creator.
 4. New filters will appear on the filters page.
-
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning4.png')} alt="New filters on the filters page" />
 
 #### From one project to another
 
@@ -141,26 +145,18 @@ To copy dashboard configuration to another project:
 2. Click the "More actions" icon on the dashboard line.
 3. Select "Copy dashboard configuration to clipboard" option.
 
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning5.png')} alt="Copy dashboard configuration to another project" />
+<MediaViewer src={require('./img/dashboard-cloning/CopyConfiguration1.png')} alt="Copy dashboard configuration to another project" />
 
 4. Open the "Project Dashboards" page in another project.
-5. Click "Create Dashboard" button at the top of the page.
+5. Click "Create Dashboard" button.
 6. Enter the name.
-
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning6.png')} alt="Add new dashboard" />
-
 7. Paste a configuration string to Configuration field.
+
+<MediaViewer src={require('./img/dashboard-cloning/CopyConfiguration2.png')} alt="Add copied dashboard configuration to another project" />
+
 8. Click "Create" button.
 
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning7.png')} alt="Show dashboard configuration link" />
-
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning8.png')} alt="Paste configuration button" />
-
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning9.png')} alt="Add copied dashboard configuration to another project" />
-
 As a result, the dashboard will be copied along with all its widgets, maintaining the same order as in the initial dashboard.
-
-<MediaViewer src={require('./img/dashboard-cloning/DashboardCloning10.png')} alt="Copied dashboard" />
 
 ### Dashboard cloning via API
 
@@ -230,7 +226,7 @@ Admin and Manager can Lock/Unlock dashboard.
 3. Click the "More actions" button at the top.
 4. Select "Lock dashboard" option.
 
-<MediaViewer src={require('./img/lock-dashboard/LockDashboard1.png')} alt="Lock icon" />
+<MediaViewer src={require('./img/lock-dashboard/LockDashboard1.png')} alt="Lock dashboard option" />
 
 The lock indicator appears next to the dashboard on the ‘Project Dashboards’ page.
 
@@ -253,16 +249,8 @@ The following action remains **enabled**:
 If the dashboard is locked, any user can still edit the filters on it:
 
 * Apply another filter
-
-<MediaViewer src={require('./img/lock-dashboard/ApplyAnother.png')} alt="Apply another filter in the locked dashboard" />
-
 * Edit a filter
-
-<MediaViewer src={require('./img/lock-dashboard/EditFilter.png')} alt="Edit a filter in the locked dashboard" />
-
 * Add a new filter and apply it instantly
-
-<MediaViewer src={require('./img/lock-dashboard/AddNewFilter.png')} alt="Add a new filter in the locked dashboard" />
 
 :::important
 Admin and Manager retain full control regardless of dashboard lock state.
@@ -275,11 +263,9 @@ Admin and Manager retain full control regardless of dashboard lock state.
 3. Click the "More actions" button at the top.
 4. Select "Unlock dashboard" option.
 
-<MediaViewer src={require('./img/lock-dashboard/UnlockDashboard1.png')} alt="Unlock button" />
+<MediaViewer src={require('./img/lock-dashboard/UnlockDashboard.png')} alt="Unlock button" />
 
 The lock indicator disappears next to the dashboard on the ‘Project Dashboards’ page.
-
-<MediaViewer src={require('./img/lock-dashboard/UnlockDashboard2.png')} alt="Disappeared indicator on the All Dashboards page" />
 
 When the **dashboard is unlocked** and the user with edit permissions:
 
