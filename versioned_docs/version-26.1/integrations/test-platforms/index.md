@@ -3,7 +3,7 @@ sidebar_label: Test platforms
 description: Automatically send test executions from test platforms to our test automation results dashboard.
 ---
 
-# Infrastructure providers
+# Test platforms
 
 Test platforms integrations allow you to connect ReportPortal with external test management and test automation tools where your test cases are created and executed. This integration ensures that test execution results are automatically sent to ReportPortal, providing a centralized view of testing activity across different platforms.
 
