@@ -20,15 +20,17 @@ The same list is available as a machine-readable file for tools and AI agents: [
 
 ## Sending markdown from tests
 
-Write the markdown into the description, the defect comment or the log message as plain text. The agents' helpers add the `!!!MARKDOWN_MODE!!!` prefix to a log message, for example `MarkdownUtils` in [client-java](https://github.com/reportportal/client-java) and `markdown_helpers` in [client-Python](https://github.com/reportportal/client-Python). The log view removes this prefix from the shown text, in both modes.
+Write the markdown into the description, the defect comment or the log message as plain text. Nothing has to be added to the message: a log message is rendered as markdown when markdown mode is on in the log view.
 
 ```text
-!!!MARKDOWN_MODE!!!**Response** of `GET /api/users`
+**Response** of `GET /api/users`
 
 | Status | Time |
 |---|---|
 | 200 | 35 ms |
 ```
+
+Older agents start such log messages with the `!!!MARKDOWN_MODE!!!` prefix (`asMarkdown` and `asCode` of `MarkdownUtils` in [client-java](https://github.com/reportportal/client-java), `as_markdown` and `as_code` of `markdown_helpers` in [client-Python](https://github.com/reportportal/client-Python)). The prefix is not needed and does not switch markdown on; the log view removes it from the shown text.
 
 To colour log messages, use [Log types](/configuration/project-level/ProjectSettings#create-custom-log-type) in the project settings instead of HTML: their label colour, text colour, bold text and the colorized background apply in both modes.
 
@@ -63,6 +65,7 @@ Raw HTML in markdown is shown as text and is not applied. Test output often cont
 | [Table with column alignment](#table) | applied as formatting |
 | [Fenced block with a language](#code-language) | code block shown with syntax colours |
 | [Fenced block with a language: JSON](#code-language-json) | code block shown with syntax colours |
+| [Fenced block with a language alias](#code-language-alias) | code block shown with syntax colours |
 | [Fenced block without a language](#code-no-language) | code block shown without colours |
 | [Error block](#code-error) | code block shown without colours |
 | [Fenced block with an unknown language](#code-unknown-language) | code block shown without colours |
@@ -281,6 +284,16 @@ public class Foo {
 
 <MediaViewer src={require('./img/markdown/code-language-json.png')} alt="Fenced block with a language: JSON in the log view" width="574" height="103" />
 
+### Fenced block with a language alias {#code-language-alias}
+
+````markdown
+```js
+const retries = [1, 2, 3].map((n) => n * 2);
+```
+````
+
+<MediaViewer src={require('./img/markdown/code-language-alias.png')} alt="Fenced block with a language alias in the log view" width="569" height="108" />
+
 ### Fenced block without a language {#code-no-language}
 
 ````markdown
@@ -314,7 +327,7 @@ function x() { return 1; }
 ```
 ````
 
-<MediaViewer src={require('./img/markdown/code-unknown-language.png')} alt="Fenced block with an unknown language in the log view" width="618" height="103" />
+<MediaViewer src={require('./img/markdown/code-unknown-language.png')} alt="Fenced block with an unknown language in the log view" width="559" height="108" />
 
 ### Indented code block {#code-indented}
 
@@ -366,7 +379,7 @@ Hidden **markdown** text
 Press <kbd>Ctrl</kbd>+<kbd>C</kbd>
 ```
 
-<MediaViewer src={require('./img/markdown/html-kbd.png')} alt="<kbd> in the log view" width="328" height="73" />
+<MediaViewer src={require('./img/markdown/html-kbd.png')} alt="<kbd> in the log view" width="246" height="77" />
 
 ### `<sub>` and `<sup>` {#html-sub-sup}
 
@@ -374,7 +387,7 @@ Press <kbd>Ctrl</kbd>+<kbd>C</kbd>
 H<sub>2</sub>O and x<sup>2</sup>
 ```
 
-<MediaViewer src={require('./img/markdown/html-sub-sup.png')} alt="<sub> and <sup> in the log view" width="369" height="73" />
+<MediaViewer src={require('./img/markdown/html-sub-sup.png')} alt="<sub> and <sup> in the log view" width="357" height="79" />
 
 ## HTML that is shown as text
 
