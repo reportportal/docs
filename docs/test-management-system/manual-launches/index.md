@@ -129,6 +129,36 @@ To bulk-delete manual launches:
 
 <MediaViewer src={require('./img/BulkDelete2.png')} alt="Confirm action on Delete Launches modal window" />
 
+## Retention policy
+
+Manual launches follow the general project retention policy configured in [Project Settings → General](/configuration/project-level/ProjectSettings/#general-settings). The Keep launches and Keep attachments settings apply to manual launches.
+
+To exclude a manual launch from time-based cleanup, [mark it as important](link). If a manual launch no longer needs to be kept, you can [unmark](link) it in the same way.
+
+Important launches are not deleted by the time-based retention policy. However, if storage is overused, new launches can displace old ones, even if they are marked as important.
+
+## Filter Manual Launches by importance
+
+To display only important Manual Launches:
+
+1. Navigate to the "Manual Launches" page.
+2. Open the Filter panel.
+3. Select the "Important only" radio button.
+
+<MediaViewer src={require('./img/FilterManualLaunchesImportant1.png')} alt="Filter panel with Important only option selected" />
+
+<MediaViewer src={require('./img/FilterManualLaunchesImportant2.png')} alt="Manual Launches filtered to show only important launches" />
+
+To display only non-important Manual Launches:
+
+1. Navigate to the "Manual Launches" page.
+2. Open the Filter panel.
+3. Select the "Not important" radio button.
+
+<MediaViewer src={require('./img/FilterManualLaunchesNotImportant1.png')} alt="Filter panel with Not important option selected" />
+
+<MediaViewer src={require('./img/FilterManualLaunchesNotImportant2.png')} alt="Manual Launches filtered to show only non-important launches" />
+
 import DocCardList from '@theme/DocCardList';
 
 <DocCardList />

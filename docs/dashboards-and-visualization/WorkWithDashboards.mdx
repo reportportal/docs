@@ -96,22 +96,19 @@ The dashboard and related widgets will be deleted from the system.
 
 ## Dashboard cloning
 
-Dashboards simplify tracking key metrics and project performance. However, manually recreating the same dashboard for multiple projects can be time-consuming and inefficient.
+Dashboards simplify tracking key metrics and project performance. Recreating the same set of widgets by hand takes time, whether you need another copy in the current project or the same layout in a different one.
 
-With the dashboard cloning feature, you only need to create a reference dashboard once you have an instance deployed for your organization. You can then replicate this dashboard across projects without wasting effort on manually recreating the same sequence of widgets from scratch.
+Create a reference dashboard once, then reuse it. Dashboard cloning includes two options:
 
-ReportPortal offers two ways to clone dashboards:
-- through the UI
-- via API
+- **Duplicate** copies a dashboard within the same project, including its widgets and their order.
+- **Copy dashboard configuration** reuses a dashboard in another project. You can copy the configuration in the UI or via API, then create a dashboard from it.
 
 **Permissions:**<br />
 Any user in a project, regardless of their role, can use the dashboard cloning feature.<br />
 If a user has access to multiple projects, they can clone a dashboard to any of them.<br />
 An admin can perform dashboard cloning without being assigned to a specific project.
 
-### Dashboard cloning via UI
-
-#### Within a single project
+### Duplicate
 
 To duplicate dashboard via the UI within the same project:
 
@@ -137,7 +134,11 @@ As a result:
 3. The ‘Owner’ field will display the email of the user who duplicated the dashboard, rather than the email of the original creator.
 4. New filters will appear on the filters page.
 
-#### From one project to another
+### Copy dashboard configuration
+
+Copy dashboard configuration is available in the UI and via API.
+
+#### Via UI
 
 To copy dashboard configuration to another project:
 
@@ -158,7 +159,7 @@ To copy dashboard configuration to another project:
 
 As a result, the dashboard will be copied along with all its widgets, maintaining the same order as in the initial dashboard.
 
-### Dashboard cloning via API
+#### Via API
 
 To copy dashboard configuration via API:
 
@@ -179,15 +180,15 @@ To copy dashboard configuration via API:
 
 <MediaViewer src={require('./img/dashboard-cloning/CopyConfigurationAPI4.png')} alt="Completed dashboard ID and project key fields" />
 
-How to find dashboard ID
+7. Click ‘Execute’ button.
+
+***How to find dashboard ID***
 
 <MediaViewer src={require('./img/dashboard-cloning/CopyConfigurationAPI5.png')} alt="How to find dashboard ID and project key fields" />
 
-How to find project key
+***How to find project key***
 
 <MediaViewer src={require('./img/dashboard-cloning/CopyConfigurationAPI6.png')} alt="How to find dashboard ID and project key fields" />
-
-7. Click ‘Execute’ button.
 
 8. Copy dashboard configuration.
 
