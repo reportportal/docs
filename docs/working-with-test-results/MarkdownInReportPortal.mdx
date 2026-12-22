@@ -1,0 +1,491 @@
+---
+sidebar_position: 8.5
+sidebar_label: Markdown in ReportPortal
+description: Which markdown ReportPortal renders in logs, descriptions and defect comments - formatting, tables, code blocks with syntax highlighting, and which HTML is shown as text.
+---
+
+# Markdown in ReportPortal
+
+ReportPortal renders markdown in descriptions, defect comments and log messages. This page lists what works, with an example and a screenshot for each feature.
+
+The same list is available as a machine-readable file for tools and AI agents: [markdown-support.json](pathname:///files/markdown-support.json). It is maintained together with the ReportPortal UI, where every example is checked by automated tests.
+
+## Where markdown is rendered
+
+| Where | Markdown |
+|---|---|
+| Launch, suite and test item descriptions | Always |
+| Defect comments | Always |
+| Log messages | When markdown mode is on in the log view (the **M** button). Then every log message is rendered as markdown; with markdown mode off, messages are shown as plain text |
+
+## Sending markdown from tests
+
+Write the markdown into the description, the defect comment or the log message as plain text. The agents' helpers add the `!!!MARKDOWN_MODE!!!` prefix to a log message, for example `MarkdownUtils` in [client-java](https://github.com/reportportal/client-java) and `markdown_helpers` in [client-Python](https://github.com/reportportal/client-Python). The log view removes this prefix from the shown text, in both modes.
+
+```text
+!!!MARKDOWN_MODE!!!**Response** of `GET /api/users`
+
+| Status | Time |
+|---|---|
+| 200 | 35 ms |
+```
+
+To colour log messages, use [Log types](/configuration/project-level/ProjectSettings#create-custom-log-type) in the project settings instead of HTML: their label colour, text colour, bold text and the colorized background apply in both modes.
+
+<MediaViewer src={require('./img/markdown/log-types.png')} alt="Log types styles in markdown mode" />
+
+## Raw HTML
+
+Raw HTML in markdown is shown as text and is not applied. Test output often contains tags (`expected: <true>`, `Foo.<init>`, Selenium and XML messages), and they stay visible. Only `<br>`, `<details>`, `<summary>`, `<kbd>`, `<sub>` and `<sup>` without attributes are applied. Use markdown for links, images and tables.
+
+{/* generated:start: do not edit, run node scripts/gen-markdown-support.js */}
+
+## Quick reference
+
+| Feature | Result |
+|---|---|
+| [Bold](#bold) | applied as formatting |
+| [Italic](#italic) | applied as formatting |
+| [Bold and italic](#bold-italic) | applied as formatting |
+| [Strikethrough](#strikethrough) | applied as formatting |
+| [Inline code](#inline-code) | applied as formatting |
+| [Line break inside a paragraph](#line-break) | applied as formatting |
+| [Escaped markdown characters](#escaping) | applied as formatting |
+| [Headings](#headings) | applied as formatting |
+| [Bulleted list, nested](#unordered-list) | applied as formatting |
+| [Numbered list](#ordered-list) | applied as formatting |
+| [Task list](#task-list) | applied as formatting |
+| [Quote, nested](#blockquote) | applied as formatting |
+| [Horizontal rule](#horizontal-rule) | applied as formatting |
+| [Link](#link) | applied as formatting |
+| [Bare URL](#autolink) | applied as formatting |
+| [Image](#image) | applied as formatting |
+| [Table with column alignment](#table) | applied as formatting |
+| [Fenced block with a language](#code-language) | code block shown with syntax colours |
+| [Fenced block with a language: JSON](#code-language-json) | code block shown with syntax colours |
+| [Fenced block without a language](#code-no-language) | code block shown without colours |
+| [Error block](#code-error) | code block shown without colours |
+| [Fenced block with an unknown language](#code-unknown-language) | code block shown with syntax colours |
+| [Indented code block](#code-indented) | code block shown without colours |
+| [HTML inside a code block](#code-html-inside) | code block shown with syntax colours |
+| [`<br>`](#html-br) | applied as formatting |
+| [`<details>` and `<summary>`](#html-details) | applied as formatting |
+| [`<kbd>`](#html-kbd) | applied as formatting |
+| [`<sub>` and `<sup>`](#html-sub-sup) | applied as formatting |
+| [Inline style](#html-span-style) | shown as text, not applied |
+| [`<style>` block](#html-style-block) | shown as text, not applied |
+| [`<img>` tag](#html-img) | shown as text, not applied |
+| [`<a>` tag](#html-link) | shown as text, not applied |
+| [`<b>`, `<i>`, `<u>`, `<font>`](#html-formatting-tags) | shown as text, not applied |
+| [HTML table](#html-table) | shown as text, not applied |
+| [`<script>`](#html-script) | shown as text, not applied |
+| [Allowed tag with an attribute](#html-allowed-tag-with-attribute) | shown as text, not applied |
+| [Selenium message](#output-selenium) | shown as text, not applied |
+| [JUnit assertion](#output-junit) | shown as text, not applied |
+| [Java constructor frame](#output-java-frame) | shown as text, not applied |
+| [XML in an assertion](#output-xml) | shown as text, not applied |
+
+## Text formatting
+
+### Bold {#bold}
+
+```markdown
+**bold text**
+```
+
+<MediaViewer src={require('./img/markdown/bold.png')} alt="Bold in the log view" />
+
+### Italic {#italic}
+
+```markdown
+*italic text*
+```
+
+<MediaViewer src={require('./img/markdown/italic.png')} alt="Italic in the log view" />
+
+### Bold and italic {#bold-italic}
+
+```markdown
+***bold and italic***
+```
+
+<MediaViewer src={require('./img/markdown/bold-italic.png')} alt="Bold and italic in the log view" />
+
+### Strikethrough {#strikethrough}
+
+```markdown
+~~deleted text~~
+```
+
+<MediaViewer src={require('./img/markdown/strikethrough.png')} alt="Strikethrough in the log view" />
+
+### Inline code {#inline-code}
+
+Inline code is never highlighted.
+
+```markdown
+Call `client.finishLaunch()` at the end
+```
+
+<MediaViewer src={require('./img/markdown/inline-code.png')} alt="Inline code in the log view" />
+
+### Line break inside a paragraph {#line-break}
+
+A single new line is a line break.
+
+```markdown
+first line
+second line
+```
+
+<MediaViewer src={require('./img/markdown/line-break.png')} alt="Line break inside a paragraph in the log view" />
+
+### Escaped markdown characters {#escaping}
+
+```markdown
+\*not italic\* and \`not code\`
+```
+
+<MediaViewer src={require('./img/markdown/escaping.png')} alt="Escaped markdown characters in the log view" />
+
+## Headings, lists, quotes and rules
+
+### Headings {#headings}
+
+```markdown
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
+```
+
+<MediaViewer src={require('./img/markdown/headings.png')} alt="Headings in the log view" />
+
+### Bulleted list, nested {#unordered-list}
+
+```markdown
+- item
+- item
+  - nested item
+```
+
+<MediaViewer src={require('./img/markdown/unordered-list.png')} alt="Bulleted list, nested in the log view" />
+
+### Numbered list {#ordered-list}
+
+```markdown
+1. first
+2. second
+3. third
+```
+
+<MediaViewer src={require('./img/markdown/ordered-list.png')} alt="Numbered list in the log view" />
+
+### Task list {#task-list}
+
+Shown as a bulleted list: the checkboxes are not shown.
+
+```markdown
+- [ ] open task
+- [x] done task
+```
+
+<MediaViewer src={require('./img/markdown/task-list.png')} alt="Task list in the log view" />
+
+### Quote, nested {#blockquote}
+
+```markdown
+> quote
+> > nested quote
+```
+
+<MediaViewer src={require('./img/markdown/blockquote.png')} alt="Quote, nested in the log view" />
+
+### Horizontal rule {#horizontal-rule}
+
+```markdown
+above
+
+---
+
+below
+```
+
+<MediaViewer src={require('./img/markdown/horizontal-rule.png')} alt="Horizontal rule in the log view" />
+
+## Links, images and tables
+
+### Link {#link}
+
+```markdown
+[ReportPortal](https://reportportal.io)
+```
+
+<MediaViewer src={require('./img/markdown/link.png')} alt="Link in the log view" />
+
+### Bare URL {#autolink}
+
+```markdown
+See https://github.com/reportportal/service-ui
+```
+
+<MediaViewer src={require('./img/markdown/autolink.png')} alt="Bare URL in the log view" />
+
+### Image {#image}
+
+Use the markdown syntax; an `<img>` tag is shown as text.
+
+```markdown
+![logo](https://reportportal.io/favicon.ico)
+```
+
+<MediaViewer src={require('./img/markdown/image.png')} alt="Image in the log view" />
+
+### Table with column alignment {#table}
+
+```markdown
+| Left | Center | Right |
+|:-----|:------:|------:|
+| a | b | c |
+```
+
+<MediaViewer src={require('./img/markdown/table.png')} alt="Table with column alignment in the log view" />
+
+## Code blocks
+
+### Fenced block with a language {#code-language}
+
+Any highlight.js language name or alias works: java, kotlin, python, js, ts, json, xml, html, yaml, sql, bash, csharp, go, gherkin, diff and others. The name is not case sensitive.
+
+````markdown
+```java
+public class Foo {
+    // comment
+    String s = "text";
+    int x = 42;
+}
+```
+````
+
+<MediaViewer src={require('./img/markdown/code-language.png')} alt="Fenced block with a language in the log view" />
+
+### Fenced block with a language: JSON {#code-language-json}
+
+````markdown
+```json
+{"status": "FAILED", "retries": [true, null]}
+```
+````
+
+<MediaViewer src={require('./img/markdown/code-language-json.png')} alt="Fenced block with a language: JSON in the log view" />
+
+### Fenced block without a language {#code-no-language}
+
+````markdown
+```
+plain block, no colours
+```
+````
+
+<MediaViewer src={require('./img/markdown/code-no-language.png')} alt="Fenced block without a language in the log view" />
+
+### Error block {#code-error}
+
+The log view styles error blocks itself.
+
+````markdown
+```error
+java.lang.IllegalStateException: boom
+    at com.example.Foo.bar(Foo.java:10)
+```
+````
+
+<MediaViewer src={require('./img/markdown/code-error.png')} alt="Error block in the log view" />
+
+### Fenced block with an unknown language {#code-unknown-language}
+
+The language is detected automatically.
+
+````markdown
+```mylang
+function x() { return 1; }
+```
+````
+
+<MediaViewer src={require('./img/markdown/code-unknown-language.png')} alt="Fenced block with an unknown language in the log view" />
+
+### Indented code block {#code-indented}
+
+```markdown
+    indented by four spaces
+```
+
+<MediaViewer src={require('./img/markdown/code-indented.png')} alt="Indented code block in the log view" />
+
+### HTML inside a code block {#code-html-inside}
+
+Code is always shown as text.
+
+````markdown
+```html
+<img src="x" onerror="alert(1)">
+```
+````
+
+<MediaViewer src={require('./img/markdown/code-html-inside.png')} alt="HTML inside a code block in the log view" />
+
+## HTML tags that are applied
+
+Only these tags, and only without attributes.
+
+### `<br>` {#html-br}
+
+```markdown
+line one<br>line two
+```
+
+<MediaViewer src={require('./img/markdown/html-br.png')} alt="<br> in the log view" />
+
+### `<details>` and `<summary>` {#html-details}
+
+```markdown
+<details><summary>Show more</summary>
+
+Hidden **markdown** text
+
+</details>
+```
+
+<MediaViewer src={require('./img/markdown/html-details.png')} alt="<details> and <summary> in the log view" />
+
+### `<kbd>` {#html-kbd}
+
+```markdown
+Press <kbd>Ctrl</kbd>+<kbd>C</kbd>
+```
+
+<MediaViewer src={require('./img/markdown/html-kbd.png')} alt="<kbd> in the log view" />
+
+### `<sub>` and `<sup>` {#html-sub-sup}
+
+```markdown
+H<sub>2</sub>O and x<sup>2</sup>
+```
+
+<MediaViewer src={require('./img/markdown/html-sub-sup.png')} alt="<sub> and <sup> in the log view" />
+
+## HTML that is shown as text
+
+Any other raw HTML, and the allowed tags with attributes. Use markdown instead.
+
+### Inline style {#html-span-style}
+
+Colour log messages with Project Settings > Log types instead.
+
+```markdown
+<span style="color:red">red text</span>
+```
+
+<MediaViewer src={require('./img/markdown/html-span-style.png')} alt="Inline style in the log view" />
+
+### `<style>` block {#html-style-block}
+
+```markdown
+<style>body { filter: invert(1); }</style>
+```
+
+<MediaViewer src={require('./img/markdown/html-style-block.png')} alt="<style> block in the log view" />
+
+### `<img>` tag {#html-img}
+
+Use `![alt](url)`.
+
+```markdown
+<img src="https://reportportal.io/favicon.ico">
+```
+
+<MediaViewer src={require('./img/markdown/html-img.png')} alt="<img> tag in the log view" />
+
+### `<a>` tag {#html-link}
+
+Use `[text](url)`.
+
+```markdown
+<a href="https://reportportal.io">link</a>
+```
+
+<MediaViewer src={require('./img/markdown/html-link.png')} alt="<a> tag in the log view" />
+
+### `<b>`, `<i>`, `<u>`, `<font>` {#html-formatting-tags}
+
+```markdown
+<b>bold</b> <i>italic</i> <u>underline</u> <font color="red">font</font>
+```
+
+<MediaViewer src={require('./img/markdown/html-formatting-tags.png')} alt="<b>, <i>, <u>, <font> in the log view" />
+
+### HTML table {#html-table}
+
+Use a markdown table.
+
+```markdown
+<table><tr><td>cell</td></tr></table>
+```
+
+<MediaViewer src={require('./img/markdown/html-table.png')} alt="HTML table in the log view" />
+
+### `<script>` {#html-script}
+
+```markdown
+<script>alert(1)</script>
+```
+
+<MediaViewer src={require('./img/markdown/html-script.png')} alt="<script> in the log view" />
+
+### Allowed tag with an attribute {#html-allowed-tag-with-attribute}
+
+```markdown
+<details open><summary>title</summary>text</details>
+```
+
+<MediaViewer src={require('./img/markdown/html-allowed-tag-with-attribute.png')} alt="Allowed tag with an attribute in the log view" />
+
+## Test output with angle brackets
+
+Tags in test output stay visible.
+
+### Selenium message {#output-selenium}
+
+```markdown
+Element <button class="btn">Save</button> is not clickable at point (10, 20)
+```
+
+<MediaViewer src={require('./img/markdown/output-selenium.png')} alt="Selenium message in the log view" />
+
+### JUnit assertion {#output-junit}
+
+```markdown
+expected: <true> but was: <false>
+```
+
+<MediaViewer src={require('./img/markdown/output-junit.png')} alt="JUnit assertion in the log view" />
+
+### Java constructor frame {#output-java-frame}
+
+```markdown
+at com.example.Repo.<init>(Repo.java:31)
+```
+
+<MediaViewer src={require('./img/markdown/output-java-frame.png')} alt="Java constructor frame in the log view" />
+
+### XML in an assertion {#output-xml}
+
+```markdown
+Expected <user id="1"><name>John</name></user> but got <user id="2"/>
+```
+
+<MediaViewer src={require('./img/markdown/output-xml.png')} alt="XML in an assertion in the log view" />
+
+{/* generated:end */}
