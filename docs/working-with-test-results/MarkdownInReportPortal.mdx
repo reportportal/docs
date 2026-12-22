@@ -34,7 +34,7 @@ Older agents start such log messages with the `!!!MARKDOWN_MODE!!!` prefix (`asM
 
 To colour log messages, use [Log types](/configuration/project-level/ProjectSettings#create-custom-log-type) in the project settings instead of HTML: their label colour, text colour, bold text and the colorized background apply in both modes.
 
-<MediaViewer src={require('./img/markdown/log-types.png')} alt="Log types styles in markdown mode" width="629" height="230" />
+<MediaViewer src={require('./img/markdown/log-types.png')} alt="Log types styles in markdown mode" width="327" height="231" />
 
 ## Raw HTML
 
@@ -96,7 +96,7 @@ Raw HTML in markdown is shown as text and is not applied. Test output often cont
 **bold text**
 ```
 
-<MediaViewer src={require('./img/markdown/bold.png')} alt="Bold in the log view" width="328" height="73" />
+<MediaViewer src={require('./img/markdown/bold.png')} alt="Bold in the log view" width="206" height="78" />
 
 ### Italic {#italic}
 
@@ -104,7 +104,7 @@ Raw HTML in markdown is shown as text and is not applied. Test output often cont
 *italic text*
 ```
 
-<MediaViewer src={require('./img/markdown/italic.png')} alt="Italic in the log view" width="328" height="73" />
+<MediaViewer src={require('./img/markdown/italic.png')} alt="Italic in the log view" width="236" height="78" />
 
 ### Bold and italic {#bold-italic}
 
@@ -112,7 +112,7 @@ Raw HTML in markdown is shown as text and is not applied. Test output often cont
 ***bold and italic***
 ```
 
-<MediaViewer src={require('./img/markdown/bold-italic.png')} alt="Bold and italic in the log view" width="353" height="73" />
+<MediaViewer src={require('./img/markdown/bold-italic.png')} alt="Bold and italic in the log view" width="342" height="78" />
 
 ### Strikethrough {#strikethrough}
 
@@ -120,7 +120,7 @@ Raw HTML in markdown is shown as text and is not applied. Test output often cont
 ~~deleted text~~
 ```
 
-<MediaViewer src={require('./img/markdown/strikethrough.png')} alt="Strikethrough in the log view" width="351" height="73" />
+<MediaViewer src={require('./img/markdown/strikethrough.png')} alt="Strikethrough in the log view" width="339" height="78" />
 
 ### Inline code {#inline-code}
 
@@ -130,7 +130,7 @@ Inline code is never highlighted.
 Call `client.finishLaunch()` at the end
 ```
 
-<MediaViewer src={require('./img/markdown/inline-code.png')} alt="Inline code in the log view" width="329" height="73" />
+<MediaViewer src={require('./img/markdown/inline-code.png')} alt="Inline code in the log view" width="318" height="80" />
 
 ### Line break inside a paragraph {#line-break}
 
@@ -141,7 +141,7 @@ first line
 second line
 ```
 
-<MediaViewer src={require('./img/markdown/line-break.png')} alt="Line break inside a paragraph in the log view" width="455" height="92" />
+<MediaViewer src={require('./img/markdown/line-break.png')} alt="Line break inside a paragraph in the log view" width="443" height="99" />
 
 ### Escaped markdown characters {#escaping}
 
@@ -149,7 +149,7 @@ second line
 \*not italic\* and \`not code\`
 ```
 
-<MediaViewer src={require('./img/markdown/escaping.png')} alt="Escaped markdown characters in the log view" width="425" height="73" />
+<MediaViewer src={require('./img/markdown/escaping.png')} alt="Escaped markdown characters in the log view" width="414" height="78" />
 
 ## Headings, lists, quotes and rules
 
@@ -164,7 +164,7 @@ second line
 ###### Heading 6
 ```
 
-<MediaViewer src={require('./img/markdown/headings.png')} alt="Headings in the log view" width="328" height="361" />
+<MediaViewer src={require('./img/markdown/headings.png')} alt="Headings in the log view" width="265" height="367" />
 
 ### Bulleted list, nested {#unordered-list}
 
@@ -174,7 +174,7 @@ second line
   - nested item
 ```
 
-<MediaViewer src={require('./img/markdown/unordered-list.png')} alt="Bulleted list, nested in the log view" width="421" height="277" />
+<MediaViewer src={require('./img/markdown/unordered-list.png')} alt="Bulleted list, nested in the log view" width="409" height="283" />
 
 ### Numbered list {#ordered-list}
 
@@ -184,18 +184,18 @@ second line
 3. third
 ```
 
-<MediaViewer src={require('./img/markdown/ordered-list.png')} alt="Numbered list in the log view" width="344" height="203" />
+<MediaViewer src={require('./img/markdown/ordered-list.png')} alt="Numbered list in the log view" width="332" height="208" />
 
 ### Task list {#task-list}
 
-Shown as a bulleted list: the checkboxes are not shown.
+Each item starts with ☐ (open) or ☑ (done); the items cannot be ticked.
 
 ```markdown
 - [ ] open task
 - [x] done task
 ```
 
-<MediaViewer src={require('./img/markdown/task-list.png')} alt="Task list in the log view" width="328" height="163" />
+<MediaViewer src={require('./img/markdown/task-list.png')} alt="Task list in the log view" width="280" height="168" />
 
 ### Quote, nested {#blockquote}
 
@@ -204,7 +204,7 @@ Shown as a bulleted list: the checkboxes are not shown.
 > > nested quote
 ```
 
-<MediaViewer src={require('./img/markdown/blockquote.png')} alt="Quote, nested in the log view" width="331" height="272" />
+<MediaViewer src={require('./img/markdown/blockquote.png')} alt="Quote, nested in the log view" width="784" height="191" />
 
 ### Horizontal rule {#horizontal-rule}
 
@@ -216,7 +216,7 @@ above
 below
 ```
 
-<MediaViewer src={require('./img/markdown/horizontal-rule.png')} alt="Horizontal rule in the log view" width="381" height="148" />
+<MediaViewer src={require('./img/markdown/horizontal-rule.png')} alt="Horizontal rule in the log view" width="784" height="101" />
 
 ## Links, images and tables
 
@@ -226,7 +226,7 @@ below
 [ReportPortal](https://reportportal.io)
 ```
 
-<MediaViewer src={require('./img/markdown/link.png')} alt="Link in the log view" width="328" height="73" />
+<MediaViewer src={require('./img/markdown/link.png')} alt="Link in the log view" width="206" height="78" />
 
 ### Bare URL {#autolink}
 
@@ -234,7 +234,7 @@ below
 See https://github.com/reportportal/service-ui
 ```
 
-<MediaViewer src={require('./img/markdown/autolink.png')} alt="Bare URL in the log view" width="409" height="73" />
+<MediaViewer src={require('./img/markdown/autolink.png')} alt="Bare URL in the log view" width="396" height="78" />
 
 ### Image {#image}
 
@@ -244,7 +244,7 @@ Use the markdown syntax; an `<img>` tag is shown as text.
 ![logo](https://reportportal.io/favicon.ico)
 ```
 
-<MediaViewer src={require('./img/markdown/image.png')} alt="Image in the log view" width="350" height="356" />
+<MediaViewer src={require('./img/markdown/image.png')} alt="Image in the log view" width="338" height="364" />
 
 ### Table with column alignment {#table}
 
@@ -254,7 +254,7 @@ Use the markdown syntax; an `<img>` tag is shown as text.
 | a | b | c |
 ```
 
-<MediaViewer src={require('./img/markdown/table.png')} alt="Table with column alignment in the log view" width="405" height="126" />
+<MediaViewer src={require('./img/markdown/table.png')} alt="Table with column alignment in the log view" width="392" height="132" />
 
 ## Code blocks
 
@@ -272,7 +272,7 @@ public class Foo {
 ```
 ````
 
-<MediaViewer src={require('./img/markdown/code-language.png')} alt="Fenced block with a language in the log view" width="492" height="182" />
+<MediaViewer src={require('./img/markdown/code-language.png')} alt="Fenced block with a language in the log view" width="480" height="189" />
 
 ### Fenced block with a language: JSON {#code-language-json}
 
@@ -282,7 +282,7 @@ public class Foo {
 ```
 ````
 
-<MediaViewer src={require('./img/markdown/code-language-json.png')} alt="Fenced block with a language: JSON in the log view" width="574" height="103" />
+<MediaViewer src={require('./img/markdown/code-language-json.png')} alt="Fenced block with a language: JSON in the log view" width="562" height="108" />
 
 ### Fenced block with a language alias {#code-language-alias}
 
@@ -302,7 +302,7 @@ plain block, no colours
 ```
 ````
 
-<MediaViewer src={require('./img/markdown/code-no-language.png')} alt="Fenced block without a language in the log view" width="489" height="103" />
+<MediaViewer src={require('./img/markdown/code-no-language.png')} alt="Fenced block without a language in the log view" width="478" height="108" />
 
 ### Error block {#code-error}
 
@@ -315,7 +315,7 @@ java.lang.IllegalStateException: boom
 ```
 ````
 
-<MediaViewer src={require('./img/markdown/code-error.png')} alt="Error block in the log view" width="369" height="118" />
+<MediaViewer src={require('./img/markdown/code-error.png')} alt="Error block in the log view" width="357" height="125" />
 
 ### Fenced block with an unknown language {#code-unknown-language}
 
@@ -335,7 +335,7 @@ function x() { return 1; }
     indented by four spaces
 ```
 
-<MediaViewer src={require('./img/markdown/code-indented.png')} alt="Indented code block in the log view" width="374" height="103" />
+<MediaViewer src={require('./img/markdown/code-indented.png')} alt="Indented code block in the log view" width="364" height="108" />
 
 ### HTML inside a code block {#code-html-inside}
 
@@ -347,7 +347,7 @@ Code is always shown as text.
 ```
 ````
 
-<MediaViewer src={require('./img/markdown/code-html-inside.png')} alt="HTML inside a code block in the log view" width="482" height="103" />
+<MediaViewer src={require('./img/markdown/code-html-inside.png')} alt="HTML inside a code block in the log view" width="470" height="108" />
 
 ## HTML tags that are applied
 
@@ -359,7 +359,7 @@ Only these tags, and only without attributes.
 line one<br>line two
 ```
 
-<MediaViewer src={require('./img/markdown/html-br.png')} alt="<br> in the log view" width="328" height="92" />
+<MediaViewer src={require('./img/markdown/html-br.png')} alt="<br> in the log view" width="232" height="99" />
 
 ### `<details>` and `<summary>` {#html-details}
 
@@ -371,7 +371,7 @@ Hidden **markdown** text
 </details>
 ```
 
-<MediaViewer src={require('./img/markdown/html-details.png')} alt="<details> and <summary> in the log view" width="425" height="73" />
+<MediaViewer src={require('./img/markdown/html-details.png')} alt="<details> and <summary> in the log view" width="413" height="78" />
 
 ### `<kbd>` {#html-kbd}
 
@@ -379,7 +379,7 @@ Hidden **markdown** text
 Press <kbd>Ctrl</kbd>+<kbd>C</kbd>
 ```
 
-<MediaViewer src={require('./img/markdown/html-kbd.png')} alt="<kbd> in the log view" width="246" height="77" />
+<MediaViewer src={require('./img/markdown/html-kbd.png')} alt="<kbd> in the log view" width="246" height="80" />
 
 ### `<sub>` and `<sup>` {#html-sub-sup}
 
@@ -387,7 +387,7 @@ Press <kbd>Ctrl</kbd>+<kbd>C</kbd>
 H<sub>2</sub>O and x<sup>2</sup>
 ```
 
-<MediaViewer src={require('./img/markdown/html-sub-sup.png')} alt="<sub> and <sup> in the log view" width="357" height="79" />
+<MediaViewer src={require('./img/markdown/html-sub-sup.png')} alt="<sub> and <sup> in the log view" width="357" height="78" />
 
 ## HTML that is shown as text
 
@@ -401,7 +401,7 @@ Colour log messages with Project Settings > Log types instead.
 <span style="color:red">red text</span>
 ```
 
-<MediaViewer src={require('./img/markdown/html-span-style.png')} alt="Inline style in the log view" width="354" height="73" />
+<MediaViewer src={require('./img/markdown/html-span-style.png')} alt="Inline style in the log view" width="342" height="78" />
 
 ### `<style>` block {#html-style-block}
 
@@ -409,7 +409,7 @@ Colour log messages with Project Settings > Log types instead.
 <style>body { filter: invert(1); }</style>
 ```
 
-<MediaViewer src={require('./img/markdown/html-style-block.png')} alt="<style> block in the log view" width="377" height="73" />
+<MediaViewer src={require('./img/markdown/html-style-block.png')} alt="<style> block in the log view" width="365" height="78" />
 
 ### `<img>` tag {#html-img}
 
@@ -419,7 +419,7 @@ Use `![alt](url)`.
 <img src="https://reportportal.io/favicon.ico">
 ```
 
-<MediaViewer src={require('./img/markdown/html-img.png')} alt="<img> tag in the log view" width="415" height="73" />
+<MediaViewer src={require('./img/markdown/html-img.png')} alt="<img> tag in the log view" width="405" height="78" />
 
 ### `<a>` tag {#html-link}
 
@@ -429,7 +429,7 @@ Use `[text](url)`.
 <a href="https://reportportal.io">link</a>
 ```
 
-<MediaViewer src={require('./img/markdown/html-link.png')} alt="<a> tag in the log view" width="377" height="73" />
+<MediaViewer src={require('./img/markdown/html-link.png')} alt="<a> tag in the log view" width="365" height="78" />
 
 ### `<b>`, `<i>`, `<u>`, `<font>` {#html-formatting-tags}
 
@@ -437,7 +437,7 @@ Use `[text](url)`.
 <b>bold</b> <i>italic</i> <u>underline</u> <font color="red">font</font>
 ```
 
-<MediaViewer src={require('./img/markdown/html-formatting-tags.png')} alt="<b>, <i>, <u>, <font> in the log view" width="611" height="73" />
+<MediaViewer src={require('./img/markdown/html-formatting-tags.png')} alt="<b>, <i>, <u>, <font> in the log view" width="599" height="78" />
 
 ### HTML table {#html-table}
 
@@ -447,7 +447,7 @@ Use a markdown table.
 <table><tr><td>cell</td></tr></table>
 ```
 
-<MediaViewer src={require('./img/markdown/html-table.png')} alt="HTML table in the log view" width="338" height="73" />
+<MediaViewer src={require('./img/markdown/html-table.png')} alt="HTML table in the log view" width="327" height="78" />
 
 ### `<script>` {#html-script}
 
@@ -455,7 +455,7 @@ Use a markdown table.
 <script>alert(1)</script>
 ```
 
-<MediaViewer src={require('./img/markdown/html-script.png')} alt="<script> in the log view" width="328" height="73" />
+<MediaViewer src={require('./img/markdown/html-script.png')} alt="<script> in the log view" width="257" height="78" />
 
 ### Allowed tag with an attribute {#html-allowed-tag-with-attribute}
 
@@ -463,7 +463,7 @@ Use a markdown table.
 <details open><summary>title</summary>text</details>
 ```
 
-<MediaViewer src={require('./img/markdown/html-allowed-tag-with-attribute.png')} alt="Allowed tag with an attribute in the log view" width="571" height="112" />
+<MediaViewer src={require('./img/markdown/html-allowed-tag-with-attribute.png')} alt="Allowed tag with an attribute in the log view" width="559" height="119" />
 
 ## Test output with angle brackets
 
@@ -475,7 +475,7 @@ Tags in test output stay visible.
 Element <button class="btn">Save</button> is not clickable at point (10, 20)
 ```
 
-<MediaViewer src={require('./img/markdown/output-selenium.png')} alt="Selenium message in the log view" width="642" height="73" />
+<MediaViewer src={require('./img/markdown/output-selenium.png')} alt="Selenium message in the log view" width="630" height="78" />
 
 ### JUnit assertion {#output-junit}
 
@@ -483,7 +483,7 @@ Element <button class="btn">Save</button> is not clickable at point (10, 20)
 expected: <true> but was: <false>
 ```
 
-<MediaViewer src={require('./img/markdown/output-junit.png')} alt="JUnit assertion in the log view" width="329" height="73" />
+<MediaViewer src={require('./img/markdown/output-junit.png')} alt="JUnit assertion in the log view" width="317" height="78" />
 
 ### Java constructor frame {#output-java-frame}
 
@@ -491,7 +491,7 @@ expected: <true> but was: <false>
 at com.example.Repo.<init>(Repo.java:31)
 ```
 
-<MediaViewer src={require('./img/markdown/output-java-frame.png')} alt="Java constructor frame in the log view" width="418" height="73" />
+<MediaViewer src={require('./img/markdown/output-java-frame.png')} alt="Java constructor frame in the log view" width="407" height="78" />
 
 ### XML in an assertion {#output-xml}
 
@@ -499,6 +499,6 @@ at com.example.Repo.<init>(Repo.java:31)
 Expected <user id="1"><name>John</name></user> but got <user id="2"/>
 ```
 
-<MediaViewer src={require('./img/markdown/output-xml.png')} alt="XML in an assertion in the log view" width="588" height="73" />
+<MediaViewer src={require('./img/markdown/output-xml.png')} alt="XML in an assertion in the log view" width="575" height="78" />
 
 {/* generated:end */}
