@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 sidebar_label: Version 26.0.10
 last_update:
   date: '2026-12-23'

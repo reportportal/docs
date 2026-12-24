@@ -10,6 +10,16 @@
     "status": "301"
   },
   {
+    "source": "/docs/releases/26.0.11",
+    "target": "/docs/releases/Version26.0.11/",
+    "status": "301"
+  },
+  {
+    "source": "/docs/releases/26.0.11/",
+    "target": "/docs/releases/Version26.0.11/",
+    "status": "301"
+  },
+  {
     "source": "/docs/releases/26.0.10",
     "target": "/docs/releases/Version26.0.10/",
     "status": "301"
@@ -91,12 +101,22 @@
   },
   {
     "source": "/docs/releases/26.0.2",
-    "target": "/docs/releases/Version26.0.2/",
+    "target": "/docs/releases/archived-releases/Version26.0.2/",
     "status": "301"
   },
   {
     "source": "/docs/releases/26.0.2/",
-    "target": "/docs/releases/Version26.0.2/",
+    "target": "/docs/releases/archived-releases/Version26.0.2/",
+    "status": "301"
+  },
+  {
+    "source": "/docs/releases/Version26.0.2",
+    "target": "/docs/releases/archived-releases/Version26.0.2/",
+    "status": "301"
+  },
+  {
+    "source": "/docs/releases/Version26.0.2/",
+    "target": "/docs/releases/archived-releases/Version26.0.2/",
     "status": "301"
   },
   {
@@ -1201,12 +1221,12 @@
   },
   {
     "source": "/docs/releases/Release26.0.2",
-    "target": "/docs/releases/Version26.0.2/",
+    "target": "/docs/releases/archived-releases/Version26.0.2/",
     "status": "301"
   },
   {
     "source": "/docs/releases/Release26.0.2/",
-    "target": "/docs/releases/Version26.0.2/",
+    "target": "/docs/releases/archived-releases/Version26.0.2/",
     "status": "301"
   },
   {
