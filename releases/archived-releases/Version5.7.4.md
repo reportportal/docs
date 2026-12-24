@@ -1,5 +1,5 @@
 ---
-sidebar_position: 27
+sidebar_position: 28
 sidebar_label: Version 5.7.4
 description: ReportPortal v5.7.4 archived release notes with MinIO client updates.
 ---

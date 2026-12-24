@@ -1,5 +1,5 @@
 ---
-sidebar_position: 49
+sidebar_position: 50
 sidebar_label: Version 5.0RC
 description: ReportPortal v5.0RC archived release candidate notes with new features.
 ---
