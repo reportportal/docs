@@ -9,8 +9,8 @@ last_update:
 
 ## 1. Security fixes:
 
-**docker-compose: Authorization service back to 5.15.4**  
-In 26.0.10 the `docker-compose.yml` set `reportportal/service-authorization` to 5.15.3 by mistake. That version has the SAML authentication bypass described in [GHSA-jx3f-x7j5-652v](https://github.com/reportportal/reportportal/security/advisories/GHSA-jx3f-x7j5-652v). 26.0.11 sets it back to 5.15.4 (#2721). The 26.0.10 release notes and the Helm chart already had 5.15.4, so only Docker Compose installs of 26.0.10 are affected. If you installed 26.0.10 with Docker Compose, update to 26.0.11, or check that the `uat` service runs 5.15.4.
+**docker-compose: Authorization service 5.15.4**  
+`docker-compose.yml` pins `reportportal/service-authorization` 5.15.4 (#2721), the version with the fix for [GHSA-jx3f-x7j5-652v](https://github.com/reportportal/reportportal/security/advisories/GHSA-jx3f-x7j5-652v). If you run 26.0.10 with Docker Compose, update to 26.0.11 or check that the `uat` service runs 5.15.4. Helm installs are not affected.
 
 No other changes from 26.0.10.
 
@@ -42,4 +42,5 @@ All services and plugins have the same version as in 26.0.10:
 | Telegram                       | reportportal/plugin-telegram       | 1.1.0   |
 | Slack                          | reportportal/plugin-slack          | 1.1.2   |
 | Sauce Labs                     | reportportal/plugin-saucelabs      | 1.1.0   |
+
 
