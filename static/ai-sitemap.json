@@ -2,9 +2,11 @@
   "name": "ReportPortal Documentation",
   "url": "https://reportportal.io/docs/",
   "description": "Get started with ReportPortal: real-time results, ML triage, and collaborative analysis to speed decisions and improve quality with a clear test report dashboard.",
+  "fullText": "https://reportportal.io/docs/llms-full.txt",
   "overview": {
     "title": "What is ReportPortal?",
     "url": "https://reportportal.io/docs/",
+    "markdown": "https://reportportal.io/docs/index.md",
     "description": "Get started with ReportPortal: real-time results, ML triage, and collaborative analysis to speed decisions and improve quality with a clear test report dashboard."
   },
   "sections": [
@@ -16,81 +18,97 @@
         {
           "title": "Getting Started",
           "url": "https://reportportal.io/docs/getting-started/",
+          "markdown": "https://reportportal.io/docs/getting-started/index.md",
           "description": "Discover ReportPortal basics - how to run tests, review results, use analytics, and navigate dashboards effectively."
         },
         {
           "title": "Features",
           "url": "https://reportportal.io/docs/getting-started/features/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/index.md",
           "description": "Discover ReportPortal's features like real-time reporting, AI capabilities across the testing lifecycle, visualization of test data and more."
         },
         {
           "title": "Tutorial",
           "url": "https://reportportal.io/docs/getting-started/Tutorial/",
+          "markdown": "https://reportportal.io/docs/getting-started/Tutorial/index.md",
           "description": "ReportPortal guide. How to do test failure analysis, how to create dashboard to manage test results and use capabilities of continuous testing platform."
         },
         {
           "title": "User role guides",
           "url": "https://reportportal.io/docs/getting-started/UserRoleGuides/",
+          "markdown": "https://reportportal.io/docs/getting-started/UserRoleGuides/index.md",
           "description": "Learn ReportPortal permissions by account type and role, then follow role-based guides for QA, admins, and TestOps workflows."
         },
         {
           "title": "Unified test reporting",
           "url": "https://reportportal.io/docs/getting-started/features/UnifiedTestReporting/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/UnifiedTestReporting/index.md",
           "description": "Unify automation, agentic, and manual test results in one place. Streamline collaboration, real-time insights, and quality gates from a single source of truth."
         },
         {
           "title": "Categorisation of failures",
           "url": "https://reportportal.io/docs/getting-started/features/CategorisationOfFailures/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/CategorisationOfFailures/index.md",
           "description": "Learn how ReportPortal streamlines defect triage with clear categories, root cause insights, and faster resolution across teams for more reliable testing outcomes."
         },
         {
           "title": "AI capabilities",
           "url": "https://reportportal.io/docs/getting-started/features/AICapabilities/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/AICapabilities/index.md",
           "description": "How ReportPortal uses ML, MCP, and agentic reporting together — from test design and execution to failure analysis and release decisions."
         },
         {
           "title": "AI failure reason detection",
           "url": "https://reportportal.io/docs/getting-started/features/AIFailureReasonDetection/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/AIFailureReasonDetection/index.md",
           "description": "Use AI to auto-categorize failures, reduce manual triage, and speed bug discovery. ReportPortal automates test failure analytics for faster, accurate results."
         },
         {
           "title": "Rich artifacts in test reports",
           "url": "https://reportportal.io/docs/getting-started/features/RichArtifactsInTestReports/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/RichArtifactsInTestReports/index.md",
           "description": "Enrich your automation test report with logs, screenshots, videos, and network data. Simplify debugging, defect triage, and test failure analysis in one place."
         },
         {
           "title": "Real-time reporting",
           "url": "https://reportportal.io/docs/getting-started/features/RealTimeReporting/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/RealTimeReporting/index.md",
           "description": "Get live test results as executions run. Start triage early, shorten feedback loops, and improve release speed with a real-time test results dashboard."
         },
         {
           "title": "Visualisation of test results",
           "url": "https://reportportal.io/docs/getting-started/features/VisualisationOfTestResults/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/VisualisationOfTestResults/index.md",
           "description": "Track key metrics with real-time widgets and charts. Visualize trends, failures, and ROI on a flexible test automation metrics dashboard for faster decisions."
         },
         {
           "title": "Quality Gates",
           "url": "https://reportportal.io/docs/getting-started/features/QualityGates/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/QualityGates/index.md",
           "description": "Automate GO/NO-GO checks with Quality Gates in ReportPortal. Enforce standards, speed releases, and ensure reliability using aggregated test execution data."
         },
         {
           "title": "REST API",
           "url": "https://reportportal.io/docs/getting-started/features/RESTAPI/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/RESTAPI/index.md",
           "description": "Extend and integrate ReportPortal using a powerful REST API to push results, fetch analytics, and build custom reports and dashboards across your tooling."
         },
         {
           "title": "SCIM Server feature",
           "url": "https://reportportal.io/docs/getting-started/features/SCIMServerFeature/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/SCIMServerFeature/index.md",
           "description": "Automate user provisioning and access with SCIM in ReportPortal. Sync roles and projects from your IdP to simplify identity management and improve security."
         },
         {
           "title": "Test Executions",
           "url": "https://reportportal.io/docs/getting-started/features/TestExecutions/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/TestExecutions/index.md",
           "description": "View all test executions in one place with powerful filters and a customizable layout for faster analysis and easier troubleshooting."
         },
         {
           "title": "Organizations",
           "url": "https://reportportal.io/docs/getting-started/features/Organizations/",
+          "markdown": "https://reportportal.io/docs/getting-started/features/Organizations/index.md",
           "description": "Structure projects in ReportPortal using a two-level hierarchy, centralized settings, and scalable test management."
         }
       ]
@@ -103,146 +121,175 @@
         {
           "title": "Installation & Deployment",
           "url": "https://reportportal.io/docs/installation-and-deployment/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/index.md",
           "description": "Explore step-by-step instructions for deploying ReportPortal, a powerful, centralized test automation tool."
         },
         {
           "title": "Advanced Installation",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/index.md",
           "description": "Explore advanced installation capabilities to optimize your test automation dashboard."
         },
         {
           "title": "Installation Steps",
           "url": "https://reportportal.io/docs/installation-and-deployment/installation-steps/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/installation-steps/index.md",
           "description": "Explore step-by-step instructions for deploying ReportPortal, a powerful, centralized test automation tool."
         },
         {
           "title": "Upgrade & Migration",
           "url": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/index.md",
           "description": "Upgrade and migrate our test automation reporting dashboard safely with guidance on backups, data transfer, and system updates."
         },
         {
           "title": "File storage options",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/file-storage-options/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/file-storage-options/index.md",
           "description": "Configure file storage options for ReportPortal including filesystem, MinIO, and cloud storage solutions."
         },
         {
           "title": "Hardware Requirements",
           "url": "https://reportportal.io/docs/installation-and-deployment/HardwareRequirements/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/HardwareRequirements/index.md",
           "description": "Boost performance with expert-backed configuration tips for your test automation dashboard."
         },
         {
           "title": "Components Overview",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/ComponentsOverview/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/ComponentsOverview/index.md",
           "description": "ReportPortal Components Overview page explains each service - Gateway, API, Jobs, Analyzer, Migrations, UI - to help you configure and scale your system effectively."
         },
         {
           "title": "Basic monitoring configuration",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/BasicMonitoringConfiguration/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/BasicMonitoringConfiguration/index.md",
           "description": "Configure basic monitoring in ReportPortal to track server health, database performance, and resource usage with Telegraf, InfluxDB, and Grafana."
         },
         {
           "title": "Deploy with Docker",
           "url": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployWithDocker/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployWithDocker/index.md",
           "description": "Make your test automation reporting more portable. Reduce the risk of configuration issues with your test reporting tool using Docker."
         },
         {
           "title": "Jobs configuration",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/JobsConfiguration/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/JobsConfiguration/index.md",
           "description": "Configure ReportPortal jobs for automated data retention and cleanup to keep your system running efficiently and organized."
         },
         {
           "title": "Deploy without Docker",
           "url": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployWithoutDocker/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployWithoutDocker/index.md",
           "description": "Deploy ReportPortal without Docker for traditional server installations and custom test automation reporting tools configurations."
         },
         {
           "title": "Deploy with Kubernetes",
           "url": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployWithKubernetes/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployWithKubernetes/index.md",
           "description": "Deploy ReportPortal on Kubernetes using Helm to streamline test reporting and analysis with scalable, containerized infrastructure."
         },
         {
           "title": "Maintain commands Cheat sheet",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/MaintainCommandsCheatSheet/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/MaintainCommandsCheatSheet/index.md",
           "description": "Quickly manage and troubleshoot your ReportPortal instance with essential Docker commands for installation, backup, cleanup, and service monitoring."
         },
         {
           "title": "Additional configuration parameters",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/AdditionalConfigurationParameters/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/AdditionalConfigurationParameters/index.md",
           "description": "Optimize ReportPortal setup with customizable parameters - ports, session timeouts, database and API settings via Docker-friendly environment variables."
         },
         {
           "title": "Deploy with Minikube",
           "url": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployWithMinikube/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployWithMinikube/index.md",
           "description": "Deploy ReportPortal on Minikube for local Kubernetes testing and development."
         },
         {
           "title": "Setup TLS / HTTPS Docker Compose + Traefik v2",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/SetupTLSHTTPSDockerComposeTraefikV2/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/SetupTLSHTTPSDockerComposeTraefikV2/index.md",
           "description": "Practical guide to setting up TLS/HTTPS in our test results dashboard"
         },
         {
           "title": "Docker Hardened Images support for Helm Chart",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/DockerHardenedImagesSupportForHelmChart/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/DockerHardenedImagesSupportForHelmChart/index.md",
           "description": "Docker Hardened Images for ReportPortal Helm. Configure PostgreSQL and RabbitMQ with DHI registry, security contexts, and Helm values."
         },
         {
           "title": "AWS Load Balancer Integration on EKS",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/AWSLoadBalancerIntegrationOnEKS/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/AWSLoadBalancerIntegrationOnEKS/index.md",
           "description": "Configure ReportPortal audit logging and collect logs with Fluent Bit sidecars, shared volumes, and Helm values."
         },
         {
           "title": "Audit logs and log collection",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/AuditLogsAndLogCollection/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/AuditLogsAndLogCollection/index.md",
           "description": "Configure ReportPortal audit logging and collect logs with Fluent Bit sidecars, shared volumes, and Helm values."
         },
         {
           "title": "Migrate one instance to another",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/MigrateOneInstanceToAnother/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/MigrateOneInstanceToAnother/index.md",
           "description": "Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity."
         },
         {
           "title": "Migrate one instance to another",
           "url": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/MigrateOneInstanceToAnother/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/MigrateOneInstanceToAnother/index.md",
           "description": "Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity."
         },
         {
           "title": "Scaling ReportPortal services",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/ScalingReportPortalServices/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/ScalingReportPortalServices/index.md",
           "description": "Learn how to dynamically scale ReportPortal services using Docker or Kubernetes, ensuring optimal performance and reliability for your testing infrastructure."
         },
         {
           "title": "Deploy with AWS ECS Fargate",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/DeployWithAWSECSFargate/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/DeployWithAWSECSFargate/index.md",
           "description": "Deploy ReportPortal on AWS ECS Fargate for scalable test automation reporting with serverless container management."
         },
         {
           "title": "Quick Start Guide for Google Cloud Platform GKE",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/QuickStartWithGCPGKE/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/QuickStartWithGCPGKE/index.md",
           "description": "Deploy ReportPortal on Google Cloud Platform GKE for scalable test automation reporting tools with Kubernetes orchestration."
         },
         {
           "title": "Deploy on Ubuntu OS",
           "url": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployOnUbuntuOS/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/installation-steps/DeployOnUbuntuOS/index.md",
           "description": "Deploy ReportPortal on Ubuntu with Docker and Docker Compose. Follow step-by-step instructions to launch your test reporting environment efficiently."
         },
         {
           "title": "Upgrading PostgreSQL for ReportPortal v24.2 and later",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/UpgradingPostgreSQLForReportPortalV24.2AndLater/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/UpgradingPostgreSQLForReportPortalV24.2AndLater/index.md",
           "description": "Upgrade PostgreSQL database for ReportPortal v24.2 and later versions with data preservation."
         },
         {
           "title": "Amazon Application Load Balancer Configuration Guide",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/AmazonALBNGINXIngressController/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/AmazonALBNGINXIngressController/index.md",
           "description": "Configure Amazon ALB and NGINX Ingress Controller for ReportPortal test automation reporting tools on AWS EKS."
         },
         {
           "title": "Upgrading PostgreSQL for ReportPortal v24.2 and later",
           "url": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/UpgradingPostgreSQLForReportPortalV24.2AndLater/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/UpgradingPostgreSQLForReportPortalV24.2AndLater/index.md",
           "description": "Upgrade PostgreSQL database for ReportPortal v24.2 and later versions with data preservation."
         },
         {
           "title": "S3 Cloud Storage",
           "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/file-storage-options/S3CloudStorage/",
+          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/file-storage-options/S3CloudStorage/index.md",
           "description": "Configure S3 cloud storage for the ReportPortal Flaky Test Detection tool using AWS, MinIO, or other S3-compatible providers."
         }
       ]
@@ -255,91 +302,109 @@
         {
           "title": "Configuration",
           "url": "https://reportportal.io/docs/configuration/",
+          "markdown": "https://reportportal.io/docs/configuration/index.md",
           "description": "Understand multi-level configuration in ReportPortal for better control over system, organizations, and project settings."
         },
         {
           "title": "Instance level",
           "url": "https://reportportal.io/docs/configuration/instance-level/",
+          "markdown": "https://reportportal.io/docs/configuration/instance-level/index.md",
           "description": "Configure ReportPortal at the instance level. Manage organizations, users, server settings, and plugins for the whole test reporting platform."
         },
         {
           "title": "Organization level",
           "url": "https://reportportal.io/docs/configuration/organization-level/",
+          "markdown": "https://reportportal.io/docs/configuration/organization-level/index.md",
           "description": "Configure organization-level settings in ReportPortal. Manage projects, users, roles, and data retention for test reporting across the organization."
         },
         {
           "title": "Project level",
           "url": "https://reportportal.io/docs/configuration/project-level/",
+          "markdown": "https://reportportal.io/docs/configuration/project-level/index.md",
           "description": "Configure project-level settings in ReportPortal. Manage the project team, notifications, defect types, analyzer, and how long test results are stored."
         },
         {
           "title": "User account",
           "url": "https://reportportal.io/docs/configuration/user-account/",
+          "markdown": "https://reportportal.io/docs/configuration/user-account/index.md",
           "description": "Manage your ReportPortal user account for an efficient real time dashboard open source."
         },
         {
           "title": "All Organizations",
           "url": "https://reportportal.io/docs/configuration/instance-level/AllOrganizations/",
+          "markdown": "https://reportportal.io/docs/configuration/instance-level/AllOrganizations/index.md",
           "description": "View and manage all organizations on the instance. Search, filter, export, create, rename, and delete organizations in ReportPortal."
         },
         {
           "title": "Edit personal information",
           "url": "https://reportportal.io/docs/configuration/user-account/EditPersonalInformation/",
+          "markdown": "https://reportportal.io/docs/configuration/user-account/EditPersonalInformation/index.md",
           "description": "Manage your personal profile information, preferences, and account settings in ReportPortal."
         },
         {
           "title": "Organizations plugin",
           "url": "https://reportportal.io/docs/configuration/organization-level/OrganizationsPlugin/",
+          "markdown": "https://reportportal.io/docs/configuration/organization-level/OrganizationsPlugin/index.md",
           "description": "Organize multiple projects in your test execution dashboard under a single structure with the Organizations plugin."
         },
         {
           "title": "Project Team",
           "url": "https://reportportal.io/docs/configuration/project-level/ProjectTeam/",
+          "markdown": "https://reportportal.io/docs/configuration/project-level/ProjectTeam/index.md",
           "description": "Manage the project team in ReportPortal. Invite or assign users, change project roles, and unassign members from the project."
         },
         {
           "title": "All Users",
           "url": "https://reportportal.io/docs/configuration/instance-level/AllUsers/",
+          "markdown": "https://reportportal.io/docs/configuration/instance-level/AllUsers/index.md",
           "description": "Manage all users on the ReportPortal instance. Invite or create users, assign roles, grant admin rights, and export user lists."
         },
         {
           "title": "Project Settings",
           "url": "https://reportportal.io/docs/configuration/project-level/ProjectSettings/",
+          "markdown": "https://reportportal.io/docs/configuration/project-level/ProjectSettings/index.md",
           "description": "Configure project settings, notifications, defect types, and data retention policies to optimize your test automation reporting dashboard performance."
         },
         {
           "title": "Projects",
           "url": "https://reportportal.io/docs/configuration/organization-level/Projects/",
+          "markdown": "https://reportportal.io/docs/configuration/organization-level/Projects/index.md",
           "description": "Create, rename, and delete projects, invite users, and quickly assign or unassign yourself—all from one Projects page."
         },
         {
           "title": "Restore a password",
           "url": "https://reportportal.io/docs/configuration/user-account/RestoreAPassword/",
+          "markdown": "https://reportportal.io/docs/configuration/user-account/RestoreAPassword/index.md",
           "description": "Reset your ReportPortal password securely using email verification to regain access to your account."
         },
         {
           "title": "Delete account",
           "url": "https://reportportal.io/docs/configuration/user-account/DeleteAccount/",
+          "markdown": "https://reportportal.io/docs/configuration/user-account/DeleteAccount/index.md",
           "description": "Delete your ReportPortal account and personal data securely with proper data retention policies."
         },
         {
           "title": "Organization Users",
           "url": "https://reportportal.io/docs/configuration/organization-level/OrganizationUsers/",
+          "markdown": "https://reportportal.io/docs/configuration/organization-level/OrganizationUsers/index.md",
           "description": "Manage organization users - invite or assign users, set roles, control project access, and unassign members—all from one centralized page."
         },
         {
           "title": "Server Settings",
           "url": "https://reportportal.io/docs/configuration/instance-level/ServerSettings/",
+          "markdown": "https://reportportal.io/docs/configuration/instance-level/ServerSettings/index.md",
           "description": "Configure server settings including GitHub authorization, SSO login, and Google Analytics in ReportPortal test automation reporting tools."
         },
         {
           "title": "Instance Plugins",
           "url": "https://reportportal.io/docs/configuration/instance-level/Plugins/",
+          "markdown": "https://reportportal.io/docs/configuration/instance-level/Plugins/index.md",
           "description": "Integrate ReportPortal with bug tracking, notifications, authorization, and import plugins to streamline QA workflows."
         },
         {
           "title": "Organization Settings",
           "url": "https://reportportal.io/docs/configuration/organization-level/OrganizationSettings/",
+          "markdown": "https://reportportal.io/docs/configuration/organization-level/OrganizationSettings/index.md",
           "description": "Set organization-level retention for launches, logs, and attachments. These limits apply to all projects in the organization."
         }
       ]
@@ -352,501 +417,601 @@
         {
           "title": "Integrations",
           "url": "https://reportportal.io/docs/integrations/",
+          "markdown": "https://reportportal.io/docs/integrations/index.md",
           "description": "Integrate ReportPortal with test frameworks, CI/CD pipelines, and plugins to automate test reporting and connect your testing tools."
         },
         {
           "title": "Test Framework Integration",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/index.md",
           "description": "Integrate your test framework with ReportPortal. Configure agents, send results, and enrich logs, attachments, and attributes for a clear automation test report."
         },
         {
           "title": "AI agents",
           "url": "https://reportportal.io/docs/integrations/ai-agents/",
+          "markdown": "https://reportportal.io/docs/integrations/ai-agents/index.md",
           "description": "AI MCP Server enables automated test analysis, defect triage and QA insights by connecting AI tools directly to ReportPortal without UI."
         },
         {
           "title": "Authorization",
           "url": "https://reportportal.io/docs/integrations/authorization/",
+          "markdown": "https://reportportal.io/docs/integrations/authorization/index.md",
           "description": "Set up secure logins with Active Directory, GitHub, LDAP, and SAML. Manage authentication to keep ReportPortal access safe and simple for every role."
         },
         {
           "title": "Bug tracking",
           "url": "https://reportportal.io/docs/integrations/bug-tracking/",
+          "markdown": "https://reportportal.io/docs/integrations/bug-tracking/index.md",
           "description": "Integrate Jira, Azure DevOps, GitLab, Monday, and Rally to link, post, and sync issues from ReportPortal for faster defect triage and clearer ownership."
         },
         {
           "title": "Import",
           "url": "https://reportportal.io/docs/integrations/import/",
+          "markdown": "https://reportportal.io/docs/integrations/import/index.md",
           "description": "Import JUnit and RobotFramework results to centralize analysis in ReportPortal. Simplify reporting, reduce manual work, and keep your automation test report current."
         },
         {
           "title": "Infrastructure providers",
           "url": "https://reportportal.io/docs/integrations/infrastructure-providers/",
+          "markdown": "https://reportportal.io/docs/integrations/infrastructure-providers/index.md",
           "description": "Enrich ReportPortal test results via infrastructure providers like Sauce Labs and Mobitru with videos, logs, and full execution environment context."
         },
         {
           "title": "Integration with CI/CD",
           "url": "https://reportportal.io/docs/integrations/cicd/",
+          "markdown": "https://reportportal.io/docs/integrations/cicd/index.md",
           "description": "Connect ReportPortal with GitHub Actions, GitLab CI, Jenkins, and more to automate quality checks and surface insights in your test execution dashboard."
         },
         {
           "title": "Notifications",
           "url": "https://reportportal.io/docs/integrations/notifications/",
+          "markdown": "https://reportportal.io/docs/integrations/notifications/index.md",
           "description": "Configure notification plugins for Email, Slack, Telegram, and Teams in ReportPortal for real-time alerts."
         },
         {
           "title": "Test platforms",
           "url": "https://reportportal.io/docs/integrations/test-platforms/",
+          "markdown": "https://reportportal.io/docs/integrations/test-platforms/index.md",
           "description": "Automatically send test executions from test platforms to our test automation results dashboard."
         },
         {
           "title": "User Provisioning",
           "url": "https://reportportal.io/docs/integrations/UserProvisioning/",
+          "markdown": "https://reportportal.io/docs/integrations/UserProvisioning/index.md",
           "description": "Set up JIT and SCIM user provisioning to automate account creation, updates, and roles in ReportPortal for secure, scalable access management."
         },
         {
           "title": "Java",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/index.md",
           "description": "Enhance your test automation with advanced Java reporting in ReportPortal."
         },
         {
           "title": "JavaScript",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/index.md",
           "description": "ReportPortal integrates with JavaScript frameworks, enabling better test management with a real-time test results dashboard."
         },
         {
           "title": ".Net",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/index.md",
           "description": "Use .NET frameworks with ReportPortal for real-time test monitoring, trend tracking, failure management, result analysis, and test automation reports."
         },
         {
           "title": "Python",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Python/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Python/index.md",
           "description": "Use Python test frameworks with automation testing reporting tools to centralize results, analyze failures, and improve test management and QA processes."
         },
         {
           "title": "PHP",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/PHP/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/PHP/index.md",
           "description": "ReportPortal integrates with popular PHP frameworks, helping teams manage test results, visualize trends, and optimize testing efficiently."
         },
         {
           "title": "Go",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/go/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/go/index.md",
           "description": "Integrate Go test frameworks with ReportPortal to report results in real time, and use goRP and the Ginkgo agent for test analysis."
         },
         {
           "title": "Other",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Other/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Other/index.md",
           "description": "Integrate unsupported or custom test frameworks by implementing your own integration with ReportPortal, enabling centralized test result visualization."
         },
         {
           "title": "SAML Providers",
           "url": "https://reportportal.io/docs/integrations/authorization/SamlProviders/",
+          "markdown": "https://reportportal.io/docs/integrations/authorization/SamlProviders/index.md",
           "description": "Use SAML SSO with Azure or Okta to securely access your test automation metrics dashboard and simplify user login."
         },
         {
           "title": "System for Cross-domain Identity Management (SCIM)",
           "url": "https://reportportal.io/docs/integrations/UserProvisioning/Scim/",
+          "markdown": "https://reportportal.io/docs/integrations/UserProvisioning/Scim/index.md",
           "description": "Use SCIM in ReportPortal to auto-provision users and groups from Okta or Azure, keeping roles, access, and attributes always up to date and secure."
         },
         {
           "title": "Implement own integration",
           "url": "https://reportportal.io/docs/integrations/ImplementOwnIntegration/",
+          "markdown": "https://reportportal.io/docs/integrations/ImplementOwnIntegration/index.md",
           "description": "Learn how to implement custom integration with ReportPortal using the developer guide."
         },
         {
           "title": "Manage plugins",
           "url": "https://reportportal.io/docs/integrations/ManagePlugins/",
+          "markdown": "https://reportportal.io/docs/integrations/ManagePlugins/index.md",
           "description": "Install, configure, and manage plugins to extend ReportPortal functionality for enhanced test execution reporting capabilities."
         },
         {
           "title": "Email Server",
           "url": "https://reportportal.io/docs/integrations/notifications/EmailServer/",
+          "markdown": "https://reportportal.io/docs/integrations/notifications/EmailServer/index.md",
           "description": "Configure email server settings for automated notifications in ReportPortal."
         },
         {
           "title": "MCP Server",
           "url": "https://reportportal.io/docs/integrations/ai-agents/MCPServer/",
+          "markdown": "https://reportportal.io/docs/integrations/ai-agents/MCPServer/index.md",
           "description": "Automate test analysis with MCP Server, use AI to detect issues, summarize results, and streamline QA workflows for faster, smarter decision-making."
         },
         {
           "title": "Overview",
           "url": "https://reportportal.io/docs/integrations/UserProvisioning/overview/",
+          "markdown": "https://reportportal.io/docs/integrations/UserProvisioning/overview/index.md",
           "description": "Configure user provisioning from external identity providers for automated user management in ReportPortal test automation reporting tools."
         },
         {
           "title": "Sauce Labs",
           "url": "https://reportportal.io/docs/integrations/infrastructure-providers/SauceLabs/",
+          "markdown": "https://reportportal.io/docs/integrations/infrastructure-providers/SauceLabs/index.md",
           "description": "Integrate Sauce Labs with ReportPortal to view test execution videos directly in your logs, enhancing test analysis and streamlining your QA workflow."
         },
         {
           "title": "Integration with testRigor",
           "url": "https://reportportal.io/docs/integrations/test-platforms/testRigor/",
+          "markdown": "https://reportportal.io/docs/integrations/test-platforms/testRigor/index.md",
           "description": "Integrate testRigor with ReportPortal for seamless test case reporting and automated test result analysis workflows."
         },
         {
           "title": "Mobitru",
           "url": "https://reportportal.io/docs/integrations/infrastructure-providers/Mobitru/",
+          "markdown": "https://reportportal.io/docs/integrations/infrastructure-providers/Mobitru/index.md",
           "description": "Integrate Mobitru with ReportPortal to automatically load session recordings and view test execution videos directly in your test results."
         },
         {
           "title": "Slack",
           "url": "https://reportportal.io/docs/integrations/notifications/Slack/",
+          "markdown": "https://reportportal.io/docs/integrations/notifications/Slack/index.md",
           "description": "Configure Slack notifications for real-time test execution reporting updates in ReportPortal."
         },
         {
           "title": "Jira Server",
           "url": "https://reportportal.io/docs/integrations/bug-tracking/AtlassianJiraServer/",
+          "markdown": "https://reportportal.io/docs/integrations/bug-tracking/AtlassianJiraServer/index.md",
           "description": "Integrate Jira Server with your test automation reporting tool to track defects, sync statuses, and streamline bug reporting."
         },
         {
           "title": "Telegram",
           "url": "https://reportportal.io/docs/integrations/notifications/Telegram/",
+          "markdown": "https://reportportal.io/docs/integrations/notifications/Telegram/index.md",
           "description": "Integrate Telegram with ReportPortal to receive real-time test updates, failure alerts, and launch summaries directly in your Telegram group."
         },
         {
           "title": "Jira Cloud",
           "url": "https://reportportal.io/docs/integrations/bug-tracking/AtlassianJiraCloud/",
+          "markdown": "https://reportportal.io/docs/integrations/bug-tracking/AtlassianJiraCloud/index.md",
           "description": "Integrate Jira Cloud with your test reporting tool to streamline issue tracking, link defects, and sync updates across your QA process."
         },
         {
           "title": "Teams",
           "url": "https://reportportal.io/docs/integrations/notifications/Teams/",
+          "markdown": "https://reportportal.io/docs/integrations/notifications/Teams/index.md",
           "description": "Integrate Microsoft Teams with ReportPortal to receive real-time test results and launch summaries in your Teams channel."
         },
         {
           "title": "Azure DevOps",
           "url": "https://reportportal.io/docs/integrations/bug-tracking/AzureDevOps/",
+          "markdown": "https://reportportal.io/docs/integrations/bug-tracking/AzureDevOps/index.md",
           "description": "Connect Azure DevOps with your test report dashboard to post, link, and manage issue in just a few clicks."
         },
         {
           "title": "GitLab",
           "url": "https://reportportal.io/docs/integrations/bug-tracking/GitLab/",
+          "markdown": "https://reportportal.io/docs/integrations/bug-tracking/GitLab/index.md",
           "description": "Integrate GitLab to post issues, link defects, and sync status updates seamlessly."
         },
         {
           "title": "Monday",
           "url": "https://reportportal.io/docs/integrations/bug-tracking/Monday/",
+          "markdown": "https://reportportal.io/docs/integrations/bug-tracking/Monday/index.md",
           "description": "Integrate ReportPortal with Monday to streamline issue reporting, link test failures, and synchronize statuses between your test results and Monday boards."
         },
         {
           "title": "Rally",
           "url": "https://reportportal.io/docs/integrations/bug-tracking/Rally/",
+          "markdown": "https://reportportal.io/docs/integrations/bug-tracking/Rally/index.md",
           "description": "Integrate Rally with your QA automation dashboard to track, post, and manage defects efficiently from test results."
         },
         {
           "title": "JUnit",
           "url": "https://reportportal.io/docs/integrations/import/JUnit/",
+          "markdown": "https://reportportal.io/docs/integrations/import/JUnit/index.md",
           "description": "Easily import JUnit test results into ReportPortal via UI or API, enabling streamlined test analysis and enhanced reporting capabilities."
         },
         {
           "title": "RobotFramework",
           "url": "https://reportportal.io/docs/integrations/import/RobotFramework/",
+          "markdown": "https://reportportal.io/docs/integrations/import/RobotFramework/index.md",
           "description": "Import RobotFramework test results into ReportPortal for comprehensive test execution reporting integration and analysis."
         },
         {
           "title": "GitHub",
           "url": "https://reportportal.io/docs/integrations/authorization/GitHub/",
+          "markdown": "https://reportportal.io/docs/integrations/authorization/GitHub/index.md",
           "description": "Enable GitHub OAuth login in ReportPortal to streamline access management, allowing developers to sign in using their GitHub credentials for seamless authentication."
         },
         {
           "title": "Integration with Azure DevOps",
           "url": "https://reportportal.io/docs/integrations/cicd/IntegrationWithAzureDevOps/",
+          "markdown": "https://reportportal.io/docs/integrations/cicd/IntegrationWithAzureDevOps/index.md",
           "description": "Integrate Azure DevOps with ReportPortal Quality Gates for automated quality control in QA automation dashboard."
         },
         {
           "title": "Integration with Bitrise CI/CD",
           "url": "https://reportportal.io/docs/integrations/cicd/IntegrationWithBitrise/",
+          "markdown": "https://reportportal.io/docs/integrations/cicd/IntegrationWithBitrise/index.md",
           "description": "Integrate Bitrise CI/CD with ReportPortal Quality Gates for automated quality control."
         },
         {
           "title": "Integration with CircleCI",
           "url": "https://reportportal.io/docs/integrations/cicd/IntegrationWithCircleCI/",
+          "markdown": "https://reportportal.io/docs/integrations/cicd/IntegrationWithCircleCI/index.md",
           "description": "Integrate ReportPortal with CircleCI to automate test execution, capture launch IDs, and enforce Quality Gates, ensuring consistent and reliable deployments."
         },
         {
           "title": "Integration with GitHub Actions",
           "url": "https://reportportal.io/docs/integrations/cicd/IntegrationWithGitHubActions/",
+          "markdown": "https://reportportal.io/docs/integrations/cicd/IntegrationWithGitHubActions/index.md",
           "description": "Integrate ReportPortal with GitHub Actions to automate test result reporting, enforce Quality Gates, and enhance CI/CD workflows for faster, reliable releases."
         },
         {
           "title": "Integration with GitLab CI",
           "url": "https://reportportal.io/docs/integrations/cicd/IntegrationWithGitLabCI/",
+          "markdown": "https://reportportal.io/docs/integrations/cicd/IntegrationWithGitLabCI/index.md",
           "description": "Integrate ReportPortal with GitLab CI to automate test result reporting, enforce quality gates, and enhance your CI/CD pipeline's efficiency and reliability."
         },
         {
           "title": "Integration with Jenkins",
           "url": "https://reportportal.io/docs/integrations/cicd/IntegrationWithJenkins/",
+          "markdown": "https://reportportal.io/docs/integrations/cicd/IntegrationWithJenkins/index.md",
           "description": "Integrate ReportPortal into Jenkins to visualize test outcomes, apply quality gates, and ensure faster, more consistent CI/CD delivery."
         },
         {
           "title": "LDAP",
           "url": "https://reportportal.io/docs/integrations/authorization/LDAP/",
+          "markdown": "https://reportportal.io/docs/integrations/authorization/LDAP/index.md",
           "description": "Configure LDAP integration in your test automation results dashboard with secure encryption."
         },
         {
           "title": "Ginkgo",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/go/Ginkgo/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/go/Ginkgo/index.md",
           "description": "Integrate Ginkgo v2 BDD framework with ReportPortal to send test results, logs, and attachments in real time."
         },
         {
           "title": "JUnit5",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/JUnit5/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/JUnit5/index.md",
           "description": "Integrate JUnit5 testing framework with ReportPortal for comprehensive test automation reporting and modern Java testing analysis."
         },
         {
           "title": "NUnit",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/NUnit/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/NUnit/index.md",
           "description": "Monitor NUnit tests in real time, record failures with screenshots, and gain actionable insights to speed up .NET application testing."
         },
         {
           "title": "Overview",
           "url": "https://reportportal.io/docs/integrations/UserProvisioning/Scim/overview/",
+          "markdown": "https://reportportal.io/docs/integrations/UserProvisioning/Scim/overview/index.md",
           "description": "Use SCIM protocol for automated user provisioning and management in ReportPortal with identity providers."
         },
         {
           "title": "Overview",
           "url": "https://reportportal.io/docs/integrations/authorization/SamlProviders/Overview/",
+          "markdown": "https://reportportal.io/docs/integrations/authorization/SamlProviders/Overview/index.md",
           "description": "Enable secure SSO in ReportPortal with SAML providers, streamline user authentication, support Just-in-Time provisioning, and simplify access management."
         },
         {
           "title": "PHPUnit",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/PHP/PHPUnit/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/PHP/PHPUnit/index.md",
           "description": "Integrate PHPUnit with ReportPortal for comprehensive test automation reporting."
         },
         {
           "title": "Playwright",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Playwright/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Playwright/index.md",
           "description": "Integrate Playwright test reporting with ReportPortal to track automation results and optimize testing workflows."
         },
         {
           "title": "pytest",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Python/pytest/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Python/pytest/index.md",
           "description": "Automatically log pytest test steps, capture failures with screenshots, and attach detailed logs to simplify test analysis and improve debugging efficiency."
         },
         {
           "title": "SilkTest",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Other/silktest/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Other/silktest/index.md",
           "description": "Track and analyze SilkTest automation results in one place, get clear insights into test execution."
         },
         {
           "title": "Azure SAML",
           "url": "https://reportportal.io/docs/integrations/authorization/SamlProviders/AzureSaml/",
+          "markdown": "https://reportportal.io/docs/integrations/authorization/SamlProviders/AzureSaml/index.md",
           "description": "Seamlessly integrate Azure SAML with ReportPortal for secure single sign-on, automatic user synchronization, and simplified access management in enterprise environments."
         },
         {
           "title": "Behat",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/PHP/Behat/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/PHP/Behat/index.md",
           "description": "Integrate Behat with ReportPortal to log Gherkin scenarios, track feature execution, and streamline test reporting for PHP applications."
         },
         {
           "title": "CucumberJS",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/CucumberJS/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/CucumberJS/index.md",
           "description": "Integrate CucumberJS BDD framework with ReportPortal for comprehensive test automation reporting and JavaScript behavior-driven testing."
         },
         {
           "title": "JUnit4",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/JUnit4/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/JUnit4/index.md",
           "description": "Integrate JUnit4 with ReportPortal to automate test execution, track results in real-time, and enhance your QA workflow with detailed analytics."
         },
         {
           "title": "Robot Framework",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Python/RobotFramework/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Python/RobotFramework/index.md",
           "description": "Enable seamless result tracking and analysis using Robot Framework reporting in ReportPortal."
         },
         {
           "title": "VSTest",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/VSTest/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/VSTest/index.md",
           "description": "Integrate VSTest with ReportPortal to centralize .NET test results, monitor execution trends, and enhance test analysis across platforms like Windows and Linux."
         },
         {
           "title": "XCTest Agent",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Other/xctest/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Other/xctest/index.md",
           "description": "Collect, analyze, and visualize XCTest execution results in our test automation reporting dashboard."
         },
         {
           "title": "behave",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Python/behave/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Python/behave/index.md",
           "description": "Track and visualize Behave test results automatically, view Gherkin scenario outcomes, and streamline team collaboration for faster issue resolution."
         },
         {
           "title": "Codecept",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Codecept/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Codecept/index.md",
           "description": "Use ReportPortal with CodeceptJS to send test results, logs, and screenshots automatically to a centralized dashboard for easier debugging and analysis."
         },
         {
           "title": "Codeception",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/PHP/Codeception/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/PHP/Codeception/index.md",
           "description": "Integrate Codeception for PHP test execution analysis."
         },
         {
           "title": "Gauge",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Other/gauge/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Other/gauge/index.md",
           "description": "Connect Gauge test results with ReportPortal to monitor specifications execution, analyze automation outcomes, and enhance testing efficiency."
         },
         {
           "title": "Okta SAML",
           "url": "https://reportportal.io/docs/integrations/authorization/SamlProviders/OktaSaml/",
+          "markdown": "https://reportportal.io/docs/integrations/authorization/SamlProviders/OktaSaml/index.md",
           "description": "Enable secure single sign-on (SSO) in ReportPortal by integrating with Okta SAML, streamlining user authentication and enhancing access management."
         },
         {
           "title": "SpecFlow",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/SpecFlow/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/SpecFlow/index.md",
           "description": "Integrate SpecFlow BDD framework for test automation reporting."
         },
         {
           "title": "TestNG",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/TestNG/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/TestNG/index.md",
           "description": "Integrating TestNG test results with ReportPortal provides comprehensive analysis and insights."
         },
         {
           "title": "Cucumber",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Cucumber/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Cucumber/index.md",
           "description": "Integrate Cucumber BDD framework with ReportPortal for comprehensive test automation reporting tools and behavior-driven testing analysis."
         },
         {
           "title": "Google Workspace SSO",
           "url": "https://reportportal.io/docs/integrations/authorization/SamlProviders/GoogleWorkspaceSso/",
+          "markdown": "https://reportportal.io/docs/integrations/authorization/SamlProviders/GoogleWorkspaceSso/index.md",
           "description": "Simplify user access to ReportPortal by configuring Google Workspace SSO, enabling secure, seamless login and centralized identity management."
         },
         {
           "title": "nosetests",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Python/nosetests/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Python/nosetests/index.md",
           "description": "Integrate nosetests with ReportPortal to capture detailed test results, monitor trends, and enhance test analysis for improved software quality."
         },
         {
           "title": "WebdriverIO",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/WebdriverIO/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/WebdriverIO/index.md",
           "description": "Use WebdriverIO to send detailed test logs, screenshots, and steps to ReportPortal, so failures are clear and debugging is faster."
         },
         {
           "title": "xUnit",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/xUnit/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/xUnit/index.md",
           "description": "Integrate xUnit with ReportPortal to capture real-time test results, visualize trends, and identify failures efficiently, enhancing your .NET test automation."
         },
         {
           "title": "JBehave",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/JBehave/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/JBehave/index.md",
           "description": "Integrate JBehave with ReportPortal to automate acceptance testing, enhance BDD workflows, and gain real-time insights into test results."
         },
         {
           "title": "Postman",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Postman/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Postman/index.md",
           "description": "Postman reporting with ReportPortal streamlines API testing and development workflows."
         },
         {
           "title": "Reqnroll",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/Reqnroll/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/Reqnroll/index.md",
           "description": "Track, analyze, and manage your Reqnroll test results with structured Given-When-Then scenarios."
         },
         {
           "title": "Cypress",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Cypress/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Cypress/index.md",
           "description": "Effortlessly monitor test execution using Cypress test reporting with ReportPortal."
         },
         {
           "title": "Spock",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Spock/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Spock/index.md",
           "description": "Integrate Spock testing framework with ReportPortal for test execution reporting and Java/Groovy testing analysis."
         },
         {
           "title": "Karate",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Karate/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Karate/index.md",
           "description": "Integrate Karate BDD framework with ReportPortal to automate API, UI, and performance tests, enhancing reporting and API testing analysis."
         },
         {
           "title": "Mocha",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Mocha/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Mocha/index.md",
           "description": "Mocha reporting with ReportPortal provides detailed insights and seamless test result management for JavaScript applications."
         },
         {
           "title": "Jest",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Jest/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Jest/index.md",
           "description": "Integrate Jest with ReportPortal to log test results, capture failures and trace details, and improve debugging and insight into your test runs."
         },
         {
           "title": "SoapUI (outdated)",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/SoapUI/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/SoapUI/index.md",
           "description": "Integrate SoapUI API testing with ReportPortal for test automation reporting and SOAP/REST API analysis."
         },
         {
           "title": "TestCafe",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/TestCafe/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/TestCafe/index.md",
           "description": "Simplify TestCafe test reporting with ReportPortal."
         },
         {
           "title": "Jasmine",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Jasmine/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Jasmine/index.md",
           "description": "Integrate Jasmine testing framework with ReportPortal for testing analysis."
         },
         {
           "title": "Nightwatch",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Nightwatch/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Nightwatch/index.md",
           "description": "Integrate Nightwatch testing framework web/mobile testing analysis."
         },
         {
           "title": "Vitest",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Vitest/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/JavaScript/Vitest/index.md",
           "description": "Integrate Vitest with ReportPortal to capture logs, analyze failed tests, and gain clear insights into JavaScript test execution and quality."
         },
         {
           "title": "SCIM Azure",
           "url": "https://reportportal.io/docs/integrations/UserProvisioning/Scim/azure/",
+          "markdown": "https://reportportal.io/docs/integrations/UserProvisioning/Scim/azure/index.md",
           "description": "Configure SCIM to sync Azure Entra ID users and groups automatically to ReportPortal, map attributes, and sync admin roles to streamline access control and user management."
         },
         {
           "title": "SCIM Okta",
           "url": "https://reportportal.io/docs/integrations/UserProvisioning/Scim/okta/",
+          "markdown": "https://reportportal.io/docs/integrations/UserProvisioning/Scim/okta/index.md",
           "description": "Configure SCIM integration with Okta for automated user provisioning in ReportPortal test automation reporting tools."
         },
         {
           "title": "Logback",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/Logback/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/Logback/index.md",
           "description": "Integrate Logback with ReportPortal to automatically capture and send application logs for real-time analysis, enhancing test reporting and debugging efficiency."
         },
         {
           "title": "Serilog",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/Loggers/Serilog/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/Loggers/Serilog/index.md",
           "description": "Integrate Serilog with .NET to log structured events, capture detailed test information, and enhance debugging and analysis in your testing workflows."
         },
         {
           "title": "Log4J",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/Log4J/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/Log4J/index.md",
           "description": "Integrate Log4J with ReportPortal to capture and manage application logs efficiently, enhancing test analysis and reporting in your Java projects."
         },
         {
           "title": "Log4Net",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/Loggers/Log4Net/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/Loggers/Log4Net/index.md",
           "description": "Learn how to set up Log4Net in .NET tests to capture detailed logs, track issues, and centralize reporting for faster troubleshooting and quality assurance."
         },
         {
           "title": "NLog",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/Loggers/NLog/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/Loggers/NLog/index.md",
           "description": "Integrate NLog with .NET tests to record detailed logs, monitor application health, and enhance debugging workflows for more efficient issue resolution."
         },
         {
           "title": "Rest Assured",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/RestAssured/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/RestAssured/index.md",
           "description": "Integrate REST Assured with ReportPortal for comprehensive test automation reporting and API testing request/response logging."
         },
         {
           "title": "Selenide",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/Selenide/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/Selenide/index.md",
           "description": "Integrate Selenide with ReportPortal to automatically log test steps, capture screenshots on failure, and attach WebDriver logs for enhanced test analysis."
         },
         {
           "title": "TraceListener",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Net/Loggers/TraceListener/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Net/Loggers/TraceListener/index.md",
           "description": "Capture .NET TraceListener logs to track application behavior, monitor test execution, and gain actionable insights for faster and more efficient QA."
         },
         {
           "title": "OkHttp3",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/OkHttp3/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/OkHttp3/index.md",
           "description": "Integrate OkHttp3 with ReportPortal to automatically log HTTP requests and responses, including images and binary data, for enhanced test analysis."
         },
         {
           "title": "Apache HttpComponents",
           "url": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/ApacheHttpComponents/",
+          "markdown": "https://reportportal.io/docs/integrations/test-frameworks/Java/Loggers/ApacheHttpComponents/index.md",
           "description": "Integrate Apache HttpComponents with ReportPortal for comprehensive test automation reporting tools and HTTP request/response logging."
         }
       ]
@@ -859,56 +1024,67 @@
         {
           "title": "Test Management (Beta)",
           "url": "https://reportportal.io/docs/test-management-system/",
+          "markdown": "https://reportportal.io/docs/test-management-system/index.md",
           "description": "Manage manual testing in a structured way — from creating reusable test cases to executing tests and analyzing results."
         },
         {
           "title": "Manual launches",
           "url": "https://reportportal.io/docs/test-management-system/manual-launches/",
+          "markdown": "https://reportportal.io/docs/test-management-system/manual-launches/index.md",
           "description": "Organize and manage manual testing activities with Manual Launches. Learn how to search, filter, view, edit, and delete launches."
         },
         {
           "title": "Milestones",
           "url": "https://reportportal.io/docs/test-management-system/milestones/",
+          "markdown": "https://reportportal.io/docs/test-management-system/milestones/index.md",
           "description": "Plan testing around releases, sprints, and features in the our qa metrics dashboard."
         },
         {
           "title": "Test Case Library",
           "url": "https://reportportal.io/docs/test-management-system/test-case-library/",
+          "markdown": "https://reportportal.io/docs/test-management-system/test-case-library/index.md",
           "description": "Organize and manage test cases with Test Case Library, then track execution insights with the our test results dashboard."
         },
         {
           "title": "Folders",
           "url": "https://reportportal.io/docs/test-management-system/test-case-library/Folders/",
+          "markdown": "https://reportportal.io/docs/test-management-system/test-case-library/Folders/index.md",
           "description": "Organize test cases with folders and subfolders in the Test Case Library. Learn how to create, duplicate, rename, move, and manage folders."
         },
         {
           "title": "Test executions",
           "url": "https://reportportal.io/docs/test-management-system/manual-launches/TestExecutions/",
+          "markdown": "https://reportportal.io/docs/test-management-system/manual-launches/TestExecutions/index.md",
           "description": "Run, track, and manage test executions within a manual launch. Learn how to search, filter, change status, and delete test executions."
         },
         {
           "title": "Test plan",
           "url": "https://reportportal.io/docs/test-management-system/milestones/TestPlan/",
+          "markdown": "https://reportportal.io/docs/test-management-system/milestones/TestPlan/index.md",
           "description": "Create, edit, duplicate, and delete test plans in Milestones to define testing scope and track coverage."
         },
         {
           "title": "Test cases",
           "url": "https://reportportal.io/docs/test-management-system/milestones/TestCases/",
+          "markdown": "https://reportportal.io/docs/test-management-system/milestones/TestCases/index.md",
           "description": "Add, search, and remove test cases in a test plan, then add them to a manual launch from a milestone."
         },
         {
           "title": "Test cases",
           "url": "https://reportportal.io/docs/test-management-system/test-case-library/TestCases/",
+          "markdown": "https://reportportal.io/docs/test-management-system/test-case-library/TestCases/index.md",
           "description": "Learn how to work with test cases in the Test Case Library in our test results dashboard."
         },
         {
           "title": "Test execution page",
           "url": "https://reportportal.io/docs/test-management-system/manual-launches/TestExecutionPage/",
+          "markdown": "https://reportportal.io/docs/test-management-system/manual-launches/TestExecutionPage/index.md",
           "description": "Review a selected test execution, change its status, add comments, and post or link issues on the Test Execution page."
         },
         {
           "title": "Bulk operations",
           "url": "https://reportportal.io/docs/test-management-system/test-case-library/BulkOperations/",
+          "markdown": "https://reportportal.io/docs/test-management-system/test-case-library/BulkOperations/index.md",
           "description": "Manage multiple test cases at once with bulk operations for faster and more efficient test case management."
         }
       ]
@@ -921,36 +1097,43 @@
         {
           "title": "Test Results Reporting",
           "url": "https://reportportal.io/docs/test-results-reporting/",
+          "markdown": "https://reportportal.io/docs/test-results-reporting/index.md",
           "description": "Improve test reporting with ReportPortal by organizing results, adding metadata, and integrating multiple test frameworks."
         },
         {
           "title": "Reporting SDK",
           "url": "https://reportportal.io/docs/test-results-reporting/ReportingSDK/",
+          "markdown": "https://reportportal.io/docs/test-results-reporting/ReportingSDK/index.md",
           "description": "Integrate your test framework with ReportPortal using the Reporting SDKs to log detailed test data, including nested steps and test case IDs, for enhanced reporting."
         },
         {
           "title": "Agentic test results",
           "url": "https://reportportal.io/docs/test-results-reporting/AgenticTestResults/",
+          "markdown": "https://reportportal.io/docs/test-results-reporting/AgenticTestResults/index.md",
           "description": "Learn how to report AI agentic test results to ReportPortal to get a unified view of your testing pipeline, verify AI agent work with evidence, and make informed release decisions."
         },
         {
           "title": "Import data to ReportPortal",
           "url": "https://reportportal.io/docs/test-results-reporting/ImportDataToReportPortal/",
+          "markdown": "https://reportportal.io/docs/test-results-reporting/ImportDataToReportPortal/index.md",
           "description": "Import test logs into ReportPortal using the UI or API, supporting JUnit and RobotFramework formats for streamlined test data integration."
         },
         {
           "title": "How to get an access token in ReportPortal",
           "url": "https://reportportal.io/docs/test-results-reporting/HowToGetAnAccessTokenInReportPortal/",
+          "markdown": "https://reportportal.io/docs/test-results-reporting/HowToGetAnAccessTokenInReportPortal/index.md",
           "description": "Learn how to obtain an access token in ReportPortal using your login credentials or API key, enabling secure interactions with the ReportPortal REST API."
         },
         {
           "title": "How to report attributes to ReportPortal",
           "url": "https://reportportal.io/docs/test-results-reporting/HowToReportAttributesToReportPortal/",
+          "markdown": "https://reportportal.io/docs/test-results-reporting/HowToReportAttributesToReportPortal/index.md",
           "description": "Learn how to report attributes to ReportPortal to categorize, filter, and analyze test data effectively, enhancing your test management process."
         },
         {
           "title": "How to run your tests",
           "url": "https://reportportal.io/docs/test-results-reporting/HowToRunYourTests/",
+          "markdown": "https://reportportal.io/docs/test-results-reporting/HowToRunYourTests/index.md",
           "description": "Learn how to run your tests with ReportPortal test automation reporting tools integration in any CI/CD pipeline."
         }
       ]
@@ -963,86 +1146,103 @@
         {
           "title": "Working With Test Results",
           "url": "https://reportportal.io/docs/working-with-test-results/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/index.md",
           "description": "Manage test results in ReportPortal with detailed logs, filtering options, and clear navigation through test data."
         },
         {
           "title": "Test executions",
           "url": "https://reportportal.io/docs/working-with-test-results/test-executions/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/test-executions/index.md",
           "description": "Manage and analyze test executions across multiple launches with powerful filters, customizable columns, and fast data refresh."
         },
         {
           "title": "Saved searches (filters)",
           "url": "https://reportportal.io/docs/working-with-test-results/saved-searches-filters/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/saved-searches-filters/index.md",
           "description": "Simplify filter management for your QA automation dashboard. Visit our Saved Searches section to streamline filter creation and optimization."
         },
         {
           "title": "View launches",
           "url": "https://reportportal.io/docs/working-with-test-results/ViewLaunches/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/ViewLaunches/index.md",
           "description": "View and manage test launches with detailed execution data, filtering options, and real-time test reporting capabilities for comprehensive analysis."
         },
         {
           "title": "Operations under launches",
           "url": "https://reportportal.io/docs/working-with-test-results/OperationsUnderLaunches/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/OperationsUnderLaunches/index.md",
           "description": "Manage launch operations including editing attributes, merging launches, and bulk actions to streamline test execution reporting workflows."
         },
         {
           "title": "Filtering launches",
           "url": "https://reportportal.io/docs/working-with-test-results/FilteringLaunches/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/FilteringLaunches/index.md",
           "description": "Filter launches and test items using advanced criteria to quickly find specific test execution reporting data and analyze results efficiently."
         },
         {
           "title": "History of launches",
           "url": "https://reportportal.io/docs/working-with-test-results/HistoryOfLaunches/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/HistoryOfLaunches/index.md",
           "description": "Track test execution history and trends over time to identify patterns and improve test automation metrics dashboard insights."
         },
         {
           "title": "Investigation of failure",
           "url": "https://reportportal.io/docs/working-with-test-results/InvestigationOfFailure/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/InvestigationOfFailure/index.md",
           "description": "Investigate test failures by setting defect types, linking bug tracking systems, and performing detailed test failure analysis for better quality control."
         },
         {
           "title": "Automated and agentic launch/test item attributes",
           "url": "https://reportportal.io/docs/working-with-test-results/AutomatedAndAgenticLaunchTestItemAttributes/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/AutomatedAndAgenticLaunchTestItemAttributes/index.md",
           "description": "Use attributes to organize and categorize test data for better test automation reporting tools performance and easier analysis across launches."
         },
         {
           "title": "Manual launch attributes",
           "url": "https://reportportal.io/docs/working-with-test-results/ManualLaunchAttributes/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/ManualLaunchAttributes/index.md",
           "description": "Describe testing context — such as environment, release, and execution type — to filter, group, and review manual test runs faster."
         },
         {
           "title": "Log level",
           "url": "https://reportportal.io/docs/working-with-test-results/LogLevel/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/LogLevel/index.md",
           "description": "Review test logs by level in ReportPortal. Filter Trace to Fatal messages, inspect screenshots, and debug failed test steps faster."
         },
         {
           "title": "Test case ID",
           "url": "https://reportportal.io/docs/working-with-test-results/TestCaseId/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/TestCaseId/index.md",
           "description": "Link test cases with external test management systems using unique test case IDs. Track and manage test execution reporting across platforms."
         },
         {
           "title": "Launches retention policy",
           "url": "https://reportportal.io/docs/working-with-test-results/LaunchesRetentionPolicy/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/LaunchesRetentionPolicy/index.md",
           "description": "Configure data retention policies to manage storage and keep important launches. Set up automated cleanup for test execution reporting data."
         },
         {
           "title": "Create filters",
           "url": "https://reportportal.io/docs/working-with-test-results/saved-searches-filters/CreateFilters/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/saved-searches-filters/CreateFilters/index.md",
           "description": "Create and manage saved search filters for launches. Use filters as independent objects or for creating widgets in your test execution reporting dashboard."
         },
         {
           "title": "Test executions plugin",
           "url": "https://reportportal.io/docs/working-with-test-results/test-executions/TestExecutionsPlugin/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/test-executions/TestExecutionsPlugin/index.md",
           "description": "Learn how to install, enable, upgrade and uninstall ReportPortal Test Executions plugin."
         },
         {
           "title": "Manage filters",
           "url": "https://reportportal.io/docs/working-with-test-results/saved-searches-filters/ManageFilters/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/saved-searches-filters/ManageFilters/index.md",
           "description": "Manage saved filters with edit, copy, delete, and share operations. Organize filters for efficient test execution reporting and dashboard creation."
         },
         {
           "title": "Filters page",
           "url": "https://reportportal.io/docs/working-with-test-results/saved-searches-filters/FiltersPage/",
+          "markdown": "https://reportportal.io/docs/working-with-test-results/saved-searches-filters/FiltersPage/index.md",
           "description": "Manage and organize saved searches on the filters page. View personal filters, streamline test data access, and focus on relevant information using test execution reporting tools."
         }
       ]
@@ -1055,91 +1255,109 @@
         {
           "title": "Analysis",
           "url": "https://reportportal.io/docs/analysis/",
+          "markdown": "https://reportportal.io/docs/analysis/index.md",
           "description": "Investigate failures and monitor trends with Auto-Analysis, Pattern Analysis, and Unique Error Analysis in ReportPortal."
         },
         {
           "title": "Quality Gates",
           "url": "https://reportportal.io/docs/analysis/quality-gates/",
+          "markdown": "https://reportportal.io/docs/analysis/quality-gates/index.md",
           "description": "Drive efficiency with Quality Gates. Configure rules, integrate with CI/CD for enhanced test report dashboard."
         },
         {
           "title": "Auto-Analysis of launches",
           "url": "https://reportportal.io/docs/analysis/AutoAnalysisOfLaunches/",
+          "markdown": "https://reportportal.io/docs/analysis/AutoAnalysisOfLaunches/index.md",
           "description": "Use Auto-Analysis to categorize failures with ML, reduce manual work, and link defects automatically. Speed investigations and improve accuracy with test failure analytics."
         },
         {
           "title": "Immediate Auto-Analysis",
           "url": "https://reportportal.io/docs/analysis/ImmediateAutoAnalysis/",
+          "markdown": "https://reportportal.io/docs/analysis/ImmediateAutoAnalysis/index.md",
           "description": "Kick off Auto-Analysis before a launch finishes to flag failures sooner. Use attributes to accelerate test failure analytics and shorten feedback loops."
         },
         {
           "title": "Search for the similar \"To investigate\" items",
           "url": "https://reportportal.io/docs/analysis/SearchForTheSimilarToInvestigateItems/",
+          "markdown": "https://reportportal.io/docs/analysis/SearchForTheSimilarToInvestigateItems/index.md",
           "description": "Find similar “To investigate” items by logs across launches to bulk apply decisions. Accelerate defect triage and simplify your test reporting tool workflow."
         },
         {
           "title": "ML Suggestions",
           "url": "https://reportportal.io/docs/analysis/MLSuggestions/",
+          "markdown": "https://reportportal.io/docs/analysis/MLSuggestions/index.md",
           "description": "Get AI-powered suggestions for similar failures during triage. Reuse defect types, comments, and BTS links to speed analysis in your test automation dashboard."
         },
         {
           "title": "How models are retrained",
           "url": "https://reportportal.io/docs/analysis/HowModelsAreRetrained/",
+          "markdown": "https://reportportal.io/docs/analysis/HowModelsAreRetrained/index.md",
           "description": "Learn when Auto-Analysis and ML models retrain, how data is used, and what thresholds apply to keep ReportPortal test failure analysis accurate and project-specific."
         },
         {
           "title": "Manual Analysis",
           "url": "https://reportportal.io/docs/analysis/ManualAnalysis/",
+          "markdown": "https://reportportal.io/docs/analysis/ManualAnalysis/index.md",
           "description": "Use the Make decision modal to assign defect types, apply ML suggestions, and bulk update items. Streamline bug triage for a faster automation test report."
         },
         {
           "title": "Pattern Analysis",
           "url": "https://reportportal.io/docs/analysis/PatternAnalysis/",
+          "markdown": "https://reportportal.io/docs/analysis/PatternAnalysis/index.md",
           "description": "Define string or regex rules to detect known error patterns. Speed up investigations and track frequent causes with the Most Popular Pattern widget."
         },
         {
           "title": "Immediate Pattern Analysis",
           "url": "https://reportportal.io/docs/analysis/ImmediatePatternAnalysis/",
+          "markdown": "https://reportportal.io/docs/analysis/ImmediatePatternAnalysis/index.md",
           "description": "Start Pattern Analysis before a launch ends to catch issues early. Trigger via attributes and speed defect triage on large runs in ReportPortal."
         },
         {
           "title": "Unique Error Analysis",
           "url": "https://reportportal.io/docs/analysis/UniqueErrorAnalysis/",
+          "markdown": "https://reportportal.io/docs/analysis/UniqueErrorAnalysis/index.md",
           "description": "Group identical errors to speed triage. See unique failures, match tests by error, and apply ML suggestions for faster, clearer test failure analysis."
         },
         {
           "title": "AI Analysis",
           "url": "https://reportportal.io/docs/analysis/AIAnalysis/",
+          "markdown": "https://reportportal.io/docs/analysis/AIAnalysis/index.md",
           "description": "AI-powered MCP Server enables smart test analysis, automated defect triage, and unified QA insights without manual interaction."
         },
         {
           "title": "Quality Gates plugin",
           "url": "https://reportportal.io/docs/analysis/quality-gates/QualityGatesPlugin/",
+          "markdown": "https://reportportal.io/docs/analysis/quality-gates/QualityGatesPlugin/index.md",
           "description": "A complete guide to the ReportPortal Quality Gates plugin - upload, disable, and uninstall steps."
         },
         {
           "title": "Quality Gate Purpose",
           "url": "https://reportportal.io/docs/analysis/quality-gates/QualityGatePurpose/",
+          "markdown": "https://reportportal.io/docs/analysis/quality-gates/QualityGatePurpose/index.md",
           "description": "Understand Quality Gates purpose and benefits for quality control."
         },
         {
           "title": "Quality Rules Configuration",
           "url": "https://reportportal.io/docs/analysis/quality-gates/QualityRulesConfiguration/",
+          "markdown": "https://reportportal.io/docs/analysis/quality-gates/QualityRulesConfiguration/index.md",
           "description": "Configure Quality Rules for automated quality control."
         },
         {
           "title": "Quality Gate Edit",
           "url": "https://reportportal.io/docs/analysis/quality-gates/QualityGateEdit/",
+          "markdown": "https://reportportal.io/docs/analysis/quality-gates/QualityGateEdit/index.md",
           "description": "Edit Quality Gates configurations for quality control management."
         },
         {
           "title": "Delete Quality Gates",
           "url": "https://reportportal.io/docs/analysis/quality-gates/DeleteQualityGates/",
+          "markdown": "https://reportportal.io/docs/analysis/quality-gates/DeleteQualityGates/index.md",
           "description": "Delete Quality Gates configurations in ReportPortal for quality control management."
         },
         {
           "title": "Assessment of test results using Quality Gates",
           "url": "https://reportportal.io/docs/analysis/quality-gates/AssessmentOfTestResultsUsingQualityGates/",
+          "markdown": "https://reportportal.io/docs/analysis/quality-gates/AssessmentOfTestResultsUsingQualityGates/index.md",
           "description": "Use Quality Gates to assess test results and enforce quality standards in your test automation workflow."
         }
       ]
@@ -1152,141 +1370,169 @@
         {
           "title": "Dashboards & Visualization",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/index.md",
           "description": "Build custom dashboards and widgets in ReportPortal to visualize test metrics, track trends, and share quality insights with your team."
         },
         {
           "title": "Possible Dashboards in ReportPortal",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/PossibleDashboardsInReportPortal/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/PossibleDashboardsInReportPortal/index.md",
           "description": "Explore the possible dashboards and widgets in ReportPortal to visualize your test results, monitor progress, and gain actionable insights."
         },
         {
           "title": "Reporting and metrics in ReportPortal",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/ReportingAndMetricsInReportPortal/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/ReportingAndMetricsInReportPortal/index.md",
           "description": "With ReportPortal, you can boost your software quality by obtaining detailed test automation reports to monitor test execution, identify issues, and analyze trends for continuous enhancement."
         },
         {
           "title": "Work with dashboards",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/WorkWithDashboards/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/WorkWithDashboards/index.md",
           "description": "Create, edit, clone, and manage dashboards in ReportPortal. Build focused views with widgets and videos to monitor releases on a live test results dashboard."
         },
         {
           "title": "Widget Creation",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/WidgetCreation/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/WidgetCreation/index.md",
           "description": "Create widgets to visualize trends, failures, and KPIs. Use templates and filters to build a clear test automation metrics dashboard tailored to your needs."
         },
         {
           "title": "Manage Widgets",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/ManageWidgets/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/ManageWidgets/index.md",
           "description": "Customize, resize, edit, and delete widgets on your dashboard. Organize layout and manage widget settings for optimal test automation reporting and monitoring."
         },
         {
           "title": "Launch statistics chart",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/LaunchStatisticsChart/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/LaunchStatisticsChart/index.md",
           "description": "Track failure reasons and statuses across runs or dates with area or bar views. Zoom and click through for deeper insights on your test results dashboard."
         },
         {
           "title": "Overall statistics",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/OverallStatistics/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/OverallStatistics/index.md",
           "description": "Visualize passed, failed, skipped, and defect types across launches. Track trends and drill into details on your test automation reporting dashboard."
         },
         {
           "title": "Launches duration chart",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/LaunchesDurationChart/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/LaunchesDurationChart/index.md",
           "description": "Compare launch durations to spot slow runs and trends. Switch between all and latest modes to highlight performance in your test automation results dashboard."
         },
         {
           "title": "Launch execution and issue statistic",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/LaunchExecutionAndIssueStatistic/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/LaunchExecutionAndIssueStatistic/index.md",
           "description": "View the latest launch’s pass/fail and defect breakdown at a glance. Click to explore details and triage on your test automation reporting dashboard."
         },
         {
           "title": "Project activity panel",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/ProjectActivityPanel/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/ProjectActivityPanel/index.md",
           "description": "Monitor all project activities and user actions in real-time. Track launches, user management, and system changes using qa metrics dashboard."
         },
         {
           "title": "Test-cases growth trend chart",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/TestCasesGrowthTrendChart/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/TestCasesGrowthTrendChart/index.md",
           "description": "Monitor the addition of new test cases in each launch, identify growth patterns, and assess testing coverage to optimize your test strategy."
         },
         {
           "title": "Investigated percentage of launches",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/InvestigatedPercentageOfLaunches/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/InvestigatedPercentageOfLaunches/index.md",
           "description": "Track the share of Investigated vs To Investigate items by launch or date. Monitor analysis progress to improve triage on your test report dashboard."
         },
         {
           "title": "Launches table",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/LaunchesTable/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/LaunchesTable/index.md",
           "description": "View configurable launch data in table format. Click through to explore details, track progress, and analyze results using test automation reporting tools."
         },
         {
           "title": "Unique bugs table",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/UniqueBugsTable/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/UniqueBugsTable/index.md",
           "description": "Track unique bugs posted to bug tracking systems. View bug details, submission dates, and linked test items using QA dashboard tool."
         },
         {
           "title": "Most failed test-cases table (TOP-50)",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/MostFailedTestCasesTableTop50/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/MostFailedTestCasesTableTop50/index.md",
           "description": "Identify top 50 most problematic test cases with failure statistics. Track the time since the last status change and detect flaky test cases."
         },
         {
           "title": "Failed cases trend chart",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/FailedCasesTrendChart/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/FailedCasesTrendChart/index.md",
           "description": "See failed test trends over time to catch regressions early. Analyze totals by defect categories and drill into launches on your test automation dashboard."
         },
         {
           "title": "Non-passed test-cases trend chart",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/NonPassedTestCasesTrendChart/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/NonPassedTestCasesTrendChart/index.md",
           "description": "Track non-passed test trends over time to identify quality issues. Monitor failed and skipped test percentages using QA dashboard tool."
         },
         {
           "title": "Different launches comparison chart",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/DifferentLaunchesComparisonChart/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/DifferentLaunchesComparisonChart/index.md",
           "description": "Compare statistics between two latest launches side by side. Analyze test execution differences and track progress using qa dashboard tools."
         },
         {
           "title": "Passing rate per launch",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/PassingRatePerLaunch/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/PassingRatePerLaunch/index.md",
           "description": "See passed vs total per launch with bar or pie views. Toggle skipped items, explore details, and drill down into tests on your test execution dashboard."
         },
         {
           "title": "Passing rate summary",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/PassingRateSummary/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/PassingRateSummary/index.md",
           "description": "Analyze passing rates across multiple launches with bar or pie views. Toggle skipped items and drill down for detailed test execution reporting insight."
         },
         {
           "title": "Flaky test cases table (TOP-50)",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/FlakyTestCasesTableTop50/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/FlakyTestCasesTableTop50/index.md",
           "description": "Track flaky tests that change status between runs. Identify unstable test cases and improve reliability using test automation metrics dashboard."
         },
         {
           "title": "Cumulative trend chart",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/CumulativeTrendChart/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/CumulativeTrendChart/index.md",
           "description": "Track cumulative growth trends across builds and versions. Compare statistics over time with drill-down capabilities using qa metrics dashboard."
         },
         {
           "title": "Most popular pattern table (TOP-20)",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/MostPopularPatternTableTop20/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/MostPopularPatternTableTop20/index.md",
           "description": "Explore the top 20 most popular patterns in dashboards and widgets to analyze trends and improve reporting insights effectively."
         },
         {
           "title": "Component health check",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/ComponentHealthCheck/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/ComponentHealthCheck/index.md",
           "description": "Generate a detailed test automation report with passing rate of the application components."
         },
         {
           "title": "Table Component health check",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/TableComponentHealthCheck/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/TableComponentHealthCheck/index.md",
           "description": "See which components need attention, compare metrics across builds, and quickly investigate failures to keep your system running smoothly."
         },
         {
           "title": "Most time-consuming test cases widget (TOP-20)",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/MostTimeConsumingTestCasesWidgetTop20/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/MostTimeConsumingTestCasesWidgetTop20/index.md",
           "description": "Identify the slowest test cases with duration analysis. View top 20 time-consuming tests in table or bar format using QA dashboard tool."
         },
         {
           "title": "Test Case Search widget",
           "url": "https://reportportal.io/docs/dashboards-and-visualization/TestCaseSearch/",
+          "markdown": "https://reportportal.io/docs/dashboards-and-visualization/TestCaseSearch/index.md",
           "description": "Find specific test cases by name or attributes across all launches. Search, filter, and drill down into test details using qa metrics dashboard."
         }
       ]
@@ -1299,6 +1545,7 @@
         {
           "title": "Premium Features",
           "url": "https://reportportal.io/docs/premium-features/",
+          "markdown": "https://reportportal.io/docs/premium-features/index.md",
           "description": "Unlock ReportPortal Premium Features on SaaS and Managed Services plans, designed for enterprise-scale testing, deeper insights, and continuous quality workflows."
         }
       ]
@@ -1311,66 +1558,79 @@
         {
           "title": "Developers & API",
           "url": "https://reportportal.io/docs/developers-and-api/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/index.md",
           "description": "Build and customize ReportPortal with developer guides, API references, and plugin development tutorials."
         },
         {
           "title": "Plugin developers guide",
           "url": "https://reportportal.io/docs/developers-and-api/PluginDevelopersGuide/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/PluginDevelopersGuide/index.md",
           "description": "Build custom plugins for ReportPortal. Learn APIs and UI hooks to extend reporting, streamline workflows, and tailor your test automation dashboard."
         },
         {
           "title": "Asynchronous reporting",
           "url": "https://reportportal.io/docs/developers-and-api/AsynchronousReporting/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/AsynchronousReporting/index.md",
           "description": "Implement asynchronous reporting using AMQP and RabbitMQ for high-performance test automation reporting tools with load balancing."
         },
         {
           "title": "Attachments Guide",
           "url": "https://reportportal.io/docs/developers-and-api/AttachmentsGuide/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/AttachmentsGuide/index.md",
           "description": "Add screenshots and file attachments to test logs for comprehensive test failure analysis and debugging in ReportPortal."
         },
         {
           "title": "Back-end Java contribution guide",
           "url": "https://reportportal.io/docs/developers-and-api/BackEndJavaContributionGuide/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/BackEndJavaContributionGuide/index.md",
           "description": "Contribute to ReportPortal's Java backend with comprehensive development guidelines, setup instructions, and coding standards."
         },
         {
           "title": "Interactions between API and Analyzer",
           "url": "https://reportportal.io/docs/developers-and-api/InteractionsBetweenAPIAndAnalyzer/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/InteractionsBetweenAPIAndAnalyzer/index.md",
           "description": "Understand API and Analyzer service communication using AMQP and RabbitMQ for test failure analytics and ML processing."
         },
         {
           "title": "Reporting developers guide",
           "url": "https://reportportal.io/docs/developers-and-api/ReportingDevelopersGuide/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/ReportingDevelopersGuide/index.md",
           "description": "Learn how to integrate test results into ReportPortal using HTTP requests, manage launches, and handle logs for effective test reporting."
         },
         {
           "title": "ReportPortal API",
           "url": "https://reportportal.io/docs/developers-and-api/ReportPortalAPI/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/ReportPortalAPI/index.md",
           "description": "Explore ReportPortal's REST API to automate test reporting, manage projects, and integrate with CI/CD pipelines, enhancing your testing workflow efficiency."
         },
         {
           "title": "Rerun developers guide",
           "url": "https://reportportal.io/docs/developers-and-api/RerunDevelopersGuide/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/RerunDevelopersGuide/index.md",
           "description": "Implement test rerun functionality in ReportPortal for selective test execution reporting and failure investigation workflows."
         },
         {
           "title": "Retries reporting",
           "url": "https://reportportal.io/docs/developers-and-api/RetriesReporting/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/RetriesReporting/index.md",
           "description": "Report test retries and retry attempts in ReportPortal for comprehensive test execution reporting and failure analysis."
         },
         {
           "title": "Develop a custom import plugin",
           "url": "https://reportportal.io/docs/developers-and-api/PluginDevelopersGuide/DevelopACustomImportPlugin/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/PluginDevelopersGuide/DevelopACustomImportPlugin/index.md",
           "description": "Learn how to develop custom import plugins for ReportPortal test automation reporting tools using PF4J framework."
         },
         {
           "title": "Plugin API development guide",
           "url": "https://reportportal.io/docs/developers-and-api/PluginDevelopersGuide/PluginAPIDevelopersGuide/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/PluginDevelopersGuide/PluginAPIDevelopersGuide/index.md",
           "description": "Develop custom plugins for ReportPortal using APIs and microservices architecture for enhanced test automation reporting tools functionality."
         },
         {
           "title": "Plugin UI development guide",
           "url": "https://reportportal.io/docs/developers-and-api/PluginDevelopersGuide/PluginUIDevelopersGuide/",
+          "markdown": "https://reportportal.io/docs/developers-and-api/PluginDevelopersGuide/PluginUIDevelopersGuide/index.md",
           "description": "Learn how to develop plugin UI components for ReportPortal test automation reporting tools with modern frontend technologies."
         }
       ]
@@ -1383,86 +1643,103 @@
         {
           "title": "Administration & Maintenance",
           "url": "https://reportportal.io/docs/administration-and-maintenance/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/index.md",
           "description": "Administer ReportPortal with monitoring, backup, troubleshooting, and data retention practices for stable system operation."
         },
         {
           "title": "Issues Troubleshooting",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/index.md",
           "description": "Utilize ReportPortal's Issues Troubleshooting guide for improved test report generation and effective bug triage."
         },
         {
           "title": "Event monitoring",
           "url": "https://reportportal.io/docs/administration-and-maintenance/EventMonitoring/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/EventMonitoring/index.md",
           "description": "Monitor all activities and events in ReportPortal at project and instance levels for comprehensive test automation reporting tools administration and auditing."
         },
         {
           "title": "Backup & Restore Guide",
           "url": "https://reportportal.io/docs/administration-and-maintenance/BackupRestoreGuide/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/BackupRestoreGuide/index.md",
           "description": "Safeguard your ReportPortal data by learning how to back up and restore its PostgreSQL database and binary storage quickly and reliably."
         },
         {
           "title": "Data retention procedure",
           "url": "https://reportportal.io/docs/administration-and-maintenance/DataRetentionProcedure/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/DataRetentionProcedure/index.md",
           "description": "Configure data retention periods for PII data in ReportPortal. Set individual retention durations and manage data lifecycle using test execution reporting."
         },
         {
           "title": "API Key Revocation",
           "url": "https://reportportal.io/docs/administration-and-maintenance/api-key-revocation/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/api-key-revocation/index.md",
           "description": "Manage API key revocation for secure access control in ReportPortal with manual and automated options."
         },
         {
           "title": "Tuning CI tool",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/TuningCITool/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/TuningCITool/index.md",
           "description": "Optimize your CI pipeline by passing parameters via system variables in Jenkins, enhancing test execution flexibility and integration with ReportPortal."
         },
         {
           "title": "Issues with JIRA bug tracking system: how to resolve",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/IssuesWithJIRABugTrackingSystemHowToResolve/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/IssuesWithJIRABugTrackingSystemHowToResolve/index.md",
           "description": "Resolve JIRA integration issues in ReportPortal by verifying URLs, project keys, credentials, and importing necessary certificates for seamless connectivity."
         },
         {
           "title": "How to avoid local execution reported into project space",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToAvoidLocalExecutionReportedIntoProjectSpace/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToAvoidLocalExecutionReportedIntoProjectSpace/index.md",
           "description": "Learn how to prevent local test executions from appearing in your ReportPortal project space by configuring launch attributes and user roles effectively."
         },
         {
           "title": "How to add a test stack trace to a description automatically",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToAddATestStackTraceToADescriptionAutomatically/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToAddATestStackTraceToADescriptionAutomatically/index.md",
           "description": "Automatically add test stack traces to descriptions for faster test failure analysis in ReportPortal."
         },
         {
           "title": "Issues with LDAPS: how to resolve",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/IssuesWithLDAPSHowToResolve/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/IssuesWithLDAPSHowToResolve/index.md",
           "description": "Troubleshoot LDAPS authentication issues in ReportPortal with SSL certificate solutions."
         },
         {
           "title": "Resolve Analyzer Known Issues",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/ResolveAnalyzerKnownIssues/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/ResolveAnalyzerKnownIssues/index.md",
           "description": "Troubleshoot and resolve common Analyzer issues in ReportPortal, including OpenSearch health, AMQP connections, and performance optimizations."
         },
         {
           "title": "How to check LDAP connection",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToCheckLDAPConnection/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToCheckLDAPConnection/index.md",
           "description": "Learn how to check LDAP connection for ReportPortal authentication troubleshooting."
         },
         {
           "title": "How to clean up the ReportPortal database using PG_REPACK",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToCleanUpTheReportPortalDatabaseUsingPGRepack/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToCleanUpTheReportPortalDatabaseUsingPGRepack/index.md",
           "description": "Optimize ReportPortal performance by removing database bloat using PG_REPACK - an online, efficient method that minimizes downtime and system impact."
         },
         {
           "title": "How to clean up the ReportPortal database using VACUUM FULL",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToCleanUpTheReportPortalDatabaseUsingVacuumFull/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToCleanUpTheReportPortalDatabaseUsingVacuumFull/index.md",
           "description": "Learn how to clean up ReportPortal database using VACUUM FULL for optimal performance."
         },
         {
           "title": "How to resolve issues with migration to the new version",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToResolveIssuesWithMigrationToTheNewVersion/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/HowToResolveIssuesWithMigrationToTheNewVersion/index.md",
           "description": "Learn how to resolve migration issues when upgrading ReportPortal to new versions."
         },
         {
           "title": "Email Notification Issues",
           "url": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/EmailNotificationIssues/",
+          "markdown": "https://reportportal.io/docs/administration-and-maintenance/issues-troubleshooting/EmailNotificationIssues/index.md",
           "description": "Troubleshoot email notification issues in ReportPortal QA metric dashboard with ThreadPool and SMTP configuration solutions."
         }
       ]
@@ -1475,26 +1752,31 @@
         {
           "title": "References",
           "url": "https://reportportal.io/docs/references/",
+          "markdown": "https://reportportal.io/docs/references/index.md",
           "description": "ReportPortal reference section with glossary, FAQs, and Google Analytics usage information for better understanding."
         },
         {
           "title": "Glossary",
           "url": "https://reportportal.io/docs/references/glossary/",
+          "markdown": "https://reportportal.io/docs/references/glossary/index.md",
           "description": "Explore ReportPortal terminology like agents, clients, loggers, launches, and widgets to understand how test reporting and analysis work across the platform."
         },
         {
           "title": "FAQ",
           "url": "https://reportportal.io/docs/references/FAQ/",
+          "markdown": "https://reportportal.io/docs/references/FAQ/index.md",
           "description": "Find quick answers about installing, integrating, and using ReportPortal, from AI features and licenses to dashboards, integrations, and performance guidance."
         },
         {
           "title": "Case Studies",
           "url": "https://reportportal.io/docs/references/case-studies/",
+          "markdown": "https://reportportal.io/docs/references/case-studies/index.md",
           "description": "Discover success stories to see how top organizations improved processes thanks to our test automation reporting dashboard."
         },
         {
           "title": "Google Analytics usage by ReportPortal",
           "url": "https://reportportal.io/docs/references/GoogleAnalyticsUsageByReportPortal/",
+          "markdown": "https://reportportal.io/docs/references/GoogleAnalyticsUsageByReportPortal/index.md",
           "description": "Learn about Google Analytics usage in ReportPortal test automation reporting tools for web analytics and user experience improvement."
         }
       ]
@@ -1507,61 +1789,73 @@
         {
           "title": "Releases",
           "url": "https://reportportal.io/docs/releases/",
+          "markdown": "https://reportportal.io/docs/releases/index.md",
           "description": "Check out the latest ReportPortal version, release notes, and updates."
         },
         {
           "title": "Archived Releases",
           "url": "https://reportportal.io/docs/releases/archived-releases/",
+          "markdown": "https://reportportal.io/docs/releases/archived-releases/index.md",
           "description": "Browse older ReportPortal versions for reference and long-term support needs. Review historic notes to trace changes across your test report dashboard."
         },
         {
           "title": "Version 26.1",
           "url": "https://reportportal.io/docs/releases/Version26.1/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.1/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.9",
           "url": "https://reportportal.io/docs/releases/Version26.0.9/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.9/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.8",
           "url": "https://reportportal.io/docs/releases/Version26.0.8/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.8/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.7",
           "url": "https://reportportal.io/docs/releases/Version26.0.7/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.7/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.6",
           "url": "https://reportportal.io/docs/releases/Version26.0.6/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.6/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.5",
           "url": "https://reportportal.io/docs/releases/Version26.0.5/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.5/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.4",
           "url": "https://reportportal.io/docs/releases/Version26.0.4/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.4/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.3",
           "url": "https://reportportal.io/docs/releases/Version26.0.3/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.3/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.2",
           "url": "https://reportportal.io/docs/releases/Version26.0.2/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.2/index.md",
           "description": ""
         },
         {
           "title": "Version 26.0.1",
           "url": "https://reportportal.io/docs/releases/Version26.0.1/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.1/index.md",
           "description": ""
         }
       ]
