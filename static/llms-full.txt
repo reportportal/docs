@@ -1068,7 +1068,6 @@ This section also covers other advanced configurations that help you maintain th
 - [Docker Hardened Images support for Helm Chart](https://reportportal.io/docs/installation-and-deployment/advanced-installation/DockerHardenedImagesSupportForHelmChart/): Docker Hardened Images for ReportPortal Helm. Configure PostgreSQL and RabbitMQ with DHI registry, security contexts, and Helm values.
 - [AWS Load Balancer Integration on EKS](https://reportportal.io/docs/installation-and-deployment/advanced-installation/AWSLoadBalancerIntegrationOnEKS/): Configure ReportPortal audit logging and collect logs with Fluent Bit sidecars, shared volumes, and Helm values.
 - [Audit logs and log collection](https://reportportal.io/docs/installation-and-deployment/advanced-installation/AuditLogsAndLogCollection/): Configure ReportPortal audit logging and collect logs with Fluent Bit sidecars, shared volumes, and Helm values.
-- [Migrate one instance to another](https://reportportal.io/docs/installation-and-deployment/advanced-installation/MigrateOneInstanceToAnother/): Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity.
 - [Scaling ReportPortal services](https://reportportal.io/docs/installation-and-deployment/advanced-installation/ScalingReportPortalServices/): Learn how to dynamically scale ReportPortal services using Docker or Kubernetes, ensuring optimal performance and reliability for your testing infrastructure.
 - [Deploy with AWS ECS Fargate](https://reportportal.io/docs/installation-and-deployment/advanced-installation/DeployWithAWSECSFargate/): Deploy ReportPortal on AWS ECS Fargate for scalable test automation reporting with serverless container management.
 - [Quick Start Guide for Google Cloud Platform GKE](https://reportportal.io/docs/installation-and-deployment/advanced-installation/QuickStartWithGCPGKE/): Deploy ReportPortal on Google Cloud Platform GKE for scalable test automation reporting tools with Kubernetes orchestration.
@@ -3151,48 +3150,6 @@ Init containers run to completion before the main containers start. They are not
 | Ship logs to a backend      | Add a sidecar in `serviceapi.extraContainers` that mounts `audit-log-volume` at `/var/log` and reads `/var/log/reportportal/audit.log`. |
 | Sidecar needs config        | Add `serviceapi.extraVolumes` (e.g. ConfigMap) and mount it in the sidecar. |
 | One-off setup (no streaming)| Use `serviceapi.extraInitContainers` if needed; for streaming use extraContainers. |
-
----
-
-# Migrate one instance to another
-
-> Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity.
-
-URL: https://reportportal.io/docs/installation-and-deployment/advanced-installation/MigrateOneInstanceToAnother/
-
-When migrating the ReportPortal to AWS, you'll need to consider the types of storage required to save the data. Here are some storage components that need to be migrated:
-
-1.	PostgreSQL Database Storage (main test data storage).
-2.	MinIO Storage (test attachments/binaries storage, integrations/plugins storage).
-3.	OpenSearch (AI indices storage for Auto-Analysis feature).
-
-Here's a general outline of the steps you should follow for the migration:
-
-1.	**PostgreSQL database backup.**<br />
-      Perform a database backup using the [pg_dump tool](https://www.postgresql.org/docs/current/backup-dump.html#BACKUP-DUMP) or other commands to export the data to a file.
-2.	**MinIO or binary storage volume backup.**<br />
-      If you have the attachments in the tests and it’s crucial to transfer them to the new instance - you need to migrate MinIO storage to AWS (for example, we recommend using Amazon S3 (Simple Storage Service) for scalable object storage.<br />
-      Perform a backup of the MinIO data directory to ensure that all objects stored in MinIO are included in the backup. Identify the MinIO data directory within your local Docker environment where MinIO stores its objects. In general, it should be the “/data” directory. Transfer the MinIO data directory backup to any appropriate storage solution in the AWS environment. This may involve using Amazon S3 or Amazon EBS.
-3.	**OpenSearch backup.**<br />
-      It’s needed to save the indices used for AI purposes and the Auto-Analysis feature. However, this step can be omitted in case of successful PostgreSQL backup restoration into the new ReportPortal instance.<br />
-      All you need to do to save your base for the Auto-Analysis feature to keep it working is regenerate index for the project in the Project Settings Tab:
-      *Project Settings -> Analyzer -> Index Settings -> Actions with index -> Generate index.*<br />
-      Otherwise, backing up OpenSearch may involve using its built-in snapshot and restore functionality to create a backup of the OpenSearch data.
-4.	**Backup Configuration Files:**<br />
-      a.	Identify where the docker-compose and other configuration files are located within the existing ReportPortal environment.<br />
-      b.	Make copies of these configuration files for use in the new AWS environment.
-5.	**Restore PostgreSQL Database.**<br />
-      Once the database is in place, restore the backup into the RDS instance.
-6.	**Deploy ReportPortal.**<br />
-      It can be a new AWS EC2 instance for Docker installation or AWS Elastic Kubernetes Service. Ensure the configuration files are updated for the new environment as it’s crucial if you have the SAML or other SSO providers. After the deployment, all integrations/plugins may need to be reconfigured to update the links, check the connectivity to the third-party services from the new ReportPortal, etc.
-7.	**Test the Migration.**<br />
-      Verify that ReportPortal is functioning as expected in the AWS environment. Test all functionalities, including user access and reporting data.
-8.	**Point DNS.**<br />
-      Once testing is successful, update the DNS records to point to the new location of ReportPortal.
-
-Please consider referring to the official documentation for PostgreSQL, MinIO, and OpenSearch to make sure that the backup and migration processes are carried out appropriately.
-
-It's important to note that migrating local ReportPortal to the cloud also involves [infrastructure considerations](https://reportportal.io/docs/installation-and-deployment/HardwareRequirements/), security configurations, and networking setup that need to be in place for a smooth migration.
 
 ---
 
@@ -5443,7 +5400,7 @@ Widgets continue to work even if the logs are deleted, as they are linked to tes
   * 30 days
   * 90 days
 
-[Video: Project settings in our real time dashboard open source](https://youtu.be/ih-ECyC29f0)
+[Video: Project settings in our real time dashboard open source](https://youtu.be/XVS912qKo7o)
 
 > **Important**
 >
@@ -5703,7 +5660,7 @@ When a custom log type is created, it is added to the list of available log type
 >
 > If a user reports tests with a log type that doesn’t exist in the project, the system assigns them level 60000 – Unknown.
 
-[Video: Create custom log type](https://youtu.be/SPjcH5UJ2Dk)
+[Video: Create custom log type](https://youtu.be/gV9NTTW7OuA)
 
 ### Edit log type
 
@@ -5744,7 +5701,7 @@ When a log type is selected in the slider, logs with that log level and all high
 
 ![Managing Show in log filter](https://raw.githubusercontent.com/reportportal/docs/master/versioned_docs/version-26.1/configuration/project-level/img/project-settings/ShowInLogFilter.png)
 
-[Video: Edit log type](https://youtu.be/YNo3yHyo1os)
+[Video: Edit log type](https://youtu.be/oDbw8CHrlxM)
 
 ### Delete custom log types
 
@@ -10227,7 +10184,7 @@ If files from the zip archive have formats other than XML, the system will skip 
 
 If the XML file is not in the JUnit structure, the system will interrupt the process of copying and mark the file in red. The reason is then shown on the tooltip when hovering the file in the pop-up window.
 
-[Video: Upload and manage JUnit plugin in our test report dashboard](https://youtu.be/X_lIooGAeto)
+[Video: Upload and manage JUnit plugin in our test report dashboard](https://youtu.be/T64ONg-RRC4)
 
 ## Launch import via API with JUnit plugin
 
@@ -10258,7 +10215,7 @@ There is the ability to read attributes and descriptions for Suite and Test leve
 
 ![Attributes and descriptions for the Test level on UI for JUnit tests](https://raw.githubusercontent.com/reportportal/docs/master/versioned_docs/version-26.1/integrations/import/img/junit/JUnit7.png)
 
-[Video: Launch import via API with JUnit plugin in our qa automation dashboard](https://youtu.be/-jseHCta_1A)
+[Video: Launch import via API with JUnit plugin in our qa automation dashboard](https://youtu.be/bDQaMUssTtA)
 
 ## Import JUnit test results to existing launch via API
 
@@ -10293,6 +10250,8 @@ You can easily find it in the UI on the "Edit Launch" modal.
 Name, description, start time and attributes you can leave as is.
 
 The imported values do not overwrite the existing launch attributes, name, or description.
+
+[Video: Import JUnit test results to existing launch](https://youtu.be/Zv28gz0Aemc)
 
 ## Disable plugin
 
@@ -10363,7 +10322,7 @@ If files from the zip archive have formats other than XML, the system will skip 
 
 If the XML file is not in the RobotFramework structure, the system will interrupt the process of copying and mark the file in red. The reason is then shown on the tooltip when hovering the file in the pop-up window.
 
-[Video: Upload and manage RobotFramework plugin](https://youtu.be/XKFmA0o-BYg)
+[Video: Upload and manage RobotFramework plugin](https://youtu.be/AF_fYnQhsLc)
 
 ## Launch import via API with RobotFramework plugin
 
@@ -10415,7 +10374,7 @@ Tags with empty or whitespace-only values are skipped and do not create attribut
 
 ![Description for the Test level on UI for RobotFramework tests](https://raw.githubusercontent.com/reportportal/docs/master/versioned_docs/version-26.1/integrations/import/img/robot-framework/RobotFramework8.png)
 
-[Video: Launch import via API with RobotFramework plugin in our test results dashboard](https://youtu.be/lxcWl6u6yUo)
+[Video: Launch import via API with RobotFramework plugin in our test results dashboard](https://youtu.be/6Um7quyd30s)
 
 ## Import RobotFramework test results to existing launch via API
 
@@ -10450,6 +10409,8 @@ You can easily find it in the UI on the "Edit Launch" modal.
 Name, description, start time and attributes you can leave as is.
 
 The imported values do not overwrite the existing launch attributes, name, or description.
+
+[Video: Import Robot Framework test results to existing launch](https://youtu.be/UvB4O2Gk9pY)
 
 ## Disable plugin
 
@@ -27300,6 +27261,8 @@ To test-drive ReportPortal’s functionality, you can review all the features in
 For the complete history of ReportPortal versions, visit our [GitHub Releases page](https://github.com/reportportal/reportportal/releases).
 
 - [Version 26.1](https://reportportal.io/docs/releases/Version26.1/)
+- [Version 26.0.11](https://reportportal.io/docs/releases/Version26.0.11/)
+- [Version 26.0.10](https://reportportal.io/docs/releases/Version26.0.10/)
 - [Version 26.0.9](https://reportportal.io/docs/releases/Version26.0.9/)
 - [Version 26.0.8](https://reportportal.io/docs/releases/Version26.0.8/)
 - [Version 26.0.7](https://reportportal.io/docs/releases/Version26.0.7/)
@@ -27307,8 +27270,6 @@ For the complete history of ReportPortal versions, visit our [GitHub Releases pa
 - [Version 26.0.5](https://reportportal.io/docs/releases/Version26.0.5/)
 - [Version 26.0.4](https://reportportal.io/docs/releases/Version26.0.4/)
 - [Version 26.0.3](https://reportportal.io/docs/releases/Version26.0.3/)
-- [Version 26.0.2](https://reportportal.io/docs/releases/Version26.0.2/)
-- [Version 26.0.1](https://reportportal.io/docs/releases/Version26.0.1/)
 - [Archived Releases](https://reportportal.io/docs/releases/archived-releases/): Browse older ReportPortal versions for reference and long-term support needs. Review historic notes to trace changes across your test report dashboard.
 
 ---
@@ -27501,6 +27462,96 @@ Organization-aware plugin, **Microsoft Teams** notifications plugin, **Mobitru**
 
 ## 5. CVE addressed:
 this version addresses [CVE-2026-114938](https://github.com/advisories/GHSA-6g7j-4xh3-xq2q)
+
+---
+
+# Version 26.0.11
+
+URL: https://reportportal.io/docs/releases/Version26.0.11/
+
+## 1. Security fixes:
+
+**docker-compose: Authorization service 5.15.4**
+`docker-compose.yml` pins `reportportal/service-authorization` 5.15.4 (#2721), the version with the fix for [GHSA-jx3f-x7j5-652v](https://github.com/reportportal/reportportal/security/advisories/GHSA-jx3f-x7j5-652v). If you run 26.0.10 with Docker Compose, update to 26.0.11 or check that the `uat` service runs 5.15.4. Helm installs are not affected.
+
+No other changes from 26.0.10.
+
+## 2. Released services and plugins:
+
+All services and plugins have the same version as in 26.0.10:
+
+| Service Name  | Repository                         | Tag    |
+| ------------- | ---------------------------------- | ------ |
+| API           | reportportal/service-api           | 5.15.8 |
+| Auto Analyzer | reportportal/service-auto-analyzer | 5.15.8 |
+| Authorization | reportportal/service-authorization | 5.15.4 |
+| UI            | reportportal/service-ui            | 5.15.7 |
+| Jobs          | reportportal/service-jobs          | 5.15.4 |
+| Migrations    | reportportal/migrations            | 5.15.6 |
+| Index         | reportportal/service-index         | 5.15.2 |
+
+| Plugin Name                    | Repository                         | Tag     |
+| ------------------------------ | ---------------------------------- | ------- |
+| Test Executions                | Premium feature                    | 1.0.5   |
+| Import Plugin (RobotFramework) | reportportal/plugin-import-robot   | 1.1.4   |
+| Import Plugin (JUnit)          | reportportal/plugin-import-junit   | 1.1.2   |
+| Jira Cloud                     | reportportal/plugin-bts-jira-cloud | 5.13.10 |
+| Gitlab Plugin                  | reportportal/plugin-bts-gitlab     | 5.13.2  |
+| Rally                          | reportportal/plugin-bts-rally      | 5.13.1  |
+| Monday                         | reportportal/plugin-bts-monday     | 1.1.1   |
+| Azure                          | reportportal/plugin-bts-azure      | 5.13.2  |
+| Jira                           | reportportal/plugin-bts-jira       | 5.15.0  |
+| Telegram                       | reportportal/plugin-telegram       | 1.1.0   |
+| Slack                          | reportportal/plugin-slack          | 1.1.2   |
+| Sauce Labs                     | reportportal/plugin-saucelabs      | 1.1.0   |
+
+---
+
+# Version 26.0.10
+
+URL: https://reportportal.io/docs/releases/Version26.0.10/
+
+> [!NOTE]
+> Use [26.0.11](https://github.com/reportportal/reportportal/releases/tag/26.0.11): it pins `reportportal/service-authorization` 5.15.4 in `docker-compose.yml` (see [GHSA-jx3f-x7j5-652v](https://github.com/reportportal/reportportal/security/advisories/GHSA-jx3f-x7j5-652v)).
+
+![Component Update 26 0 10](https://github.com/user-attachments/assets/1eaee41e-3f40-4c1d-8726-f843f0826b72)
+
+## 1. Security fixes:
+
+**Attachment storage (path traversal)**
+Fixed a path traversal vulnerability in the attachment pipeline of `service-api` (`commons-dao`): a user could write an attachment to an arbitrary location on the file system. Attachment storage keys are now generated server-side (the multipart part name is no longer used), the launch UUID is sanitized to a single safe path segment, and the local datastore rejects `..` and leading `/` in keys. Affects instances on the 5.15.x line up to 5.15.7.
+
+## 2. Released services and plugins:
+
+| Service Name  | Repository                         | Tag    |
+| ------------- | ---------------------------------- | ------ |
+| API           | reportportal/service-api           | 5.15.8 |
+| Auto Analyzer | reportportal/service-auto-analyzer | 5.15.8 |
+
+Rest of services and plugins have the same version as in 26.0.9:
+
+| Service Name  | Repository                         | Tag    |
+| ------------- | ---------------------------------- | ------ |
+| Authorization | reportportal/service-authorization | 5.15.4 |
+| UI            | reportportal/service-ui            | 5.15.7 |
+| Jobs          | reportportal/service-jobs          | 5.15.4 |
+| Migrations    | reportportal/migrations            | 5.15.6 |
+| Index         | reportportal/service-index         | 5.15.2 |
+
+| Plugin Name                    | Repository                         | Tag     |
+| ------------------------------ | ---------------------------------- | ------- |
+| Test Executions                | Premium feature                    | 1.0.5   |
+| Import Plugin (RobotFramework) | reportportal/plugin-import-robot   | 1.1.4   |
+| Import Plugin (JUnit)          | reportportal/plugin-import-junit   | 1.1.2   |
+| Jira Cloud                     | reportportal/plugin-bts-jira-cloud | 5.13.10 |
+| Gitlab Plugin                  | reportportal/plugin-bts-gitlab     | 5.13.2  |
+| Rally                          | reportportal/plugin-bts-rally      | 5.13.1  |
+| Monday                         | reportportal/plugin-bts-monday     | 1.1.1   |
+| Azure                          | reportportal/plugin-bts-azure      | 5.13.2  |
+| Jira                           | reportportal/plugin-bts-jira       | 5.15.0  |
+| Telegram                       | reportportal/plugin-telegram       | 1.1.0   |
+| Slack                          | reportportal/plugin-slack          | 1.1.2   |
+| Sauce Labs                     | reportportal/plugin-saucelabs      | 1.1.0   |
 
 ---
 
@@ -28018,106 +28069,6 @@ This issue will be fixed in version 26.0.4.
 |Azure|reportportal/plugin-bts-azure|5.13.2|
 |Jira|reportportal/plugin-bts-jira|5.15.0|
 |Import Plugin (JUnit)|reportportal/plugin-import-junit|1.1.0|
-|Telegram|reportportal/plugin-telegram|1.1.0|
-|Slack|reportportal/plugin-slack|1.1.2|
-|Sauce Labs|reportportal/plugin-saucelabs|5.13.1|
-
----
-
-# Version 26.0.2
-
-URL: https://reportportal.io/docs/releases/Version26.0.2/
-
-## 1.What's new:
-
-**1. [Lock dashboards feature](https://reportportal.io/docs/26.0.7/dashboards-and-widgets/WorkWithDashboards#lock-dashboard)**<br />
-Admins and Project Managers can now lock dashboards to prevent unwanted changes and keep important views consistent for the whole team. When a dashboard is locked, Members, Customers, and Operators can still view data, refresh widgets, and work with filters, but cannot edit or delete dashboards or widgets. Admins and Project Managers retain full control regardless of lock status.
-
-**2. [Increased description filter limit](https://reportportal.io/docs/26.0.7/work-with-reports/FilteringLaunches)**<br />
-Increased the Description filter limit to 256 characters across Launches, Suites, Tests, and Steps. This allows users to enter more detailed search criteria, making it easier to find relevant items with greater precision.
-
-**3. [Export report with nested step attachments](https://reportportal.io/docs/26.0.7/work-with-reports/OperationsUnderLaunches#export-with-attachments)**<br />
-Improved Launch Report export to include attachments from nested steps. This applies to all export formats when "Include Attachments" is enabled.
-
-## 2.Premium updates for subscribers:
-**1. [Premium feature (Subscribers-only): Test Executions page — statistics](https://reportportal.io/docs/26.0.7/test-executions#launches-reported)**<br />
-Added execution statistics to the Test Executions page to help users quickly understand the status distribution of the current search results without reviewing individual items one by one. Statistics update automatically whenever filters change, so the summary always reflects the latest search results.
-
-**2. [Premium feature (Subscribers-only): Test Executions page — saved filters](https://reportportal.io/docs/26.0.7/test-executions#saved-filters)**<br />
-Added Saved Filters to the Test Executions page so users can save frequently used filter combinations and switch between them faster without rebuilding search criteria each time. Saved filters are stored per user and per project, so each user can keep a personalized set of filters without affecting others.
-
-## 3. Released services and plugins:
-|Service Name|Repository|Tag|
-|---|---| --- |
-|API|reportportal/service-api|5.15.1|
-|UI|reportportal/service-ui|5.15.2|
-|Migrations|reportportal/migrations|5.15.1|
-
-|Plugin Name|Repository|Tag|
-|---|---| --- |
-|Jira Cloud|reportportal/plugin-bts-jira-cloud|5.13.9|
-|Import Plugin (RobotFramework)|reportportal/plugin-import-robot|1.1.2|
-
-**Rest of services and plugins have the same version as before:**
-|Service Name|Repository|Tag|
-|---|---| --- |
-|Index|reportportal/service-index|5.15.0|
-|Authorization|reportportal/service-authorization|5.15.0|
-|Auto Analyzer|reportportal/service-auto-analyzer|5.15.1|
-|Jobs|reportportal/service-jobs|5.15.0|
-
-|Plugin Name|Repository|Tag|
-|---|---| --- |
-|Rally|reportportal/plugin-bts-rally|5.13.1|
-|Monday|reportportal/plugin-bts-monday|1.1.1|
-|Azure|reportportal/plugin-bts-azure|5.13.2|
-|Jira|reportportal/plugin-bts-jira|5.15.0|
-|Gitlab Plugin|reportportal/plugin-bts-gitlab|5.13.1|
-|Import Plugin (JUnit)|reportportal/plugin-import-junit|1.1.0|
-|Telegram|reportportal/plugin-telegram|1.1.0|
-|Slack|reportportal/plugin-slack|1.1.2|
-|Sauce Labs|reportportal/plugin-saucelabs|5.13.1|
-
----
-
-# Version 26.0.1
-
-URL: https://reportportal.io/docs/releases/Version26.0.1/
-
-## 1. Bugs fixed:
-Fixed texts in modal windows when disabling the Plugins.
-
-## 2. CVE addressed:
-Fixed Service Auto Analyzer vulnerabilities.
-
-## 3. Released services and plugins:
-|Service Name|Repository|Tag|
-|---|---| --- |
-|Auto Analyzer|reportportal/service-auto-analyzer|5.15.1|
-|UI|reportportal/service-ui|5.15.1|
-
-|Plugin Name|Repository|Tag|
-|---|---| --- |
-|Jira Cloud|reportportal/plugin-bts-jira-cloud|5.13.8|
-
-**Rest of services and plugins have the same version as before:**
-|Service Name|Repository|Tag|
-|---|---| --- |
-|Index|reportportal/service-index|5.15.0|
-|Authorization|reportportal/service-authorization|5.15.0|
-|API|reportportal/service-api|5.15.0|
-|Jobs|reportportal/service-jobs|5.15.0|
-|Migrations|reportportal/migrations|5.15.0|
-
-|Plugin Name|Repository|Tag|
-|---|---| --- |
-|Rally|reportportal/plugin-bts-rally|5.13.1|
-|Monday|reportportal/plugin-bts-monday|1.1.1|
-|Azure|reportportal/plugin-bts-azure|5.13.2|
-|Jira|reportportal/plugin-bts-jira|5.15.0|
-|Gitlab Plugin|reportportal/plugin-bts-gitlab|5.13.1|
-|Import Plugin (JUnit)|reportportal/plugin-import-junit|1.1.0|
-|Import Plugin (RobotFramework)|reportportal/plugin-import-robot|1.1.1|
 |Telegram|reportportal/plugin-telegram|1.1.0|
 |Slack|reportportal/plugin-slack|1.1.2|
 |Sauce Labs|reportportal/plugin-saucelabs|5.13.1|

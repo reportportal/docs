@@ -234,12 +234,6 @@
         },
         {
           "title": "Migrate one instance to another",
-          "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/MigrateOneInstanceToAnother/",
-          "markdown": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/MigrateOneInstanceToAnother/index.md",
-          "description": "Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity."
-        },
-        {
-          "title": "Migrate one instance to another",
           "url": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/MigrateOneInstanceToAnother/",
           "markdown": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/MigrateOneInstanceToAnother/index.md",
           "description": "Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity."
@@ -1805,6 +1799,18 @@
           "description": ""
         },
         {
+          "title": "Version 26.0.11",
+          "url": "https://reportportal.io/docs/releases/Version26.0.11/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.11/index.md",
+          "description": ""
+        },
+        {
+          "title": "Version 26.0.10",
+          "url": "https://reportportal.io/docs/releases/Version26.0.10/",
+          "markdown": "https://reportportal.io/docs/releases/Version26.0.10/index.md",
+          "description": ""
+        },
+        {
           "title": "Version 26.0.9",
           "url": "https://reportportal.io/docs/releases/Version26.0.9/",
           "markdown": "https://reportportal.io/docs/releases/Version26.0.9/index.md",
@@ -1844,18 +1850,6 @@
           "title": "Version 26.0.3",
           "url": "https://reportportal.io/docs/releases/Version26.0.3/",
           "markdown": "https://reportportal.io/docs/releases/Version26.0.3/index.md",
-          "description": ""
-        },
-        {
-          "title": "Version 26.0.2",
-          "url": "https://reportportal.io/docs/releases/Version26.0.2/",
-          "markdown": "https://reportportal.io/docs/releases/Version26.0.2/index.md",
-          "description": ""
-        },
-        {
-          "title": "Version 26.0.1",
-          "url": "https://reportportal.io/docs/releases/Version26.0.1/",
-          "markdown": "https://reportportal.io/docs/releases/Version26.0.1/index.md",
           "description": ""
         }
       ]
