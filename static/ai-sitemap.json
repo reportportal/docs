@@ -197,11 +197,6 @@
         },
         {
           "title": "Migrate one instance to another",
-          "url": "https://reportportal.io/docs/installation-and-deployment/advanced-installation/MigrateOneInstanceToAnother/",
-          "description": "Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity."
-        },
-        {
-          "title": "Migrate one instance to another",
           "url": "https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/MigrateOneInstanceToAnother/",
           "description": "Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity."
         },
@@ -1520,6 +1515,11 @@
           "description": ""
         },
         {
+          "title": "Version 26.0.11",
+          "url": "https://reportportal.io/docs/releases/Version26.0.11/",
+          "description": ""
+        },
+        {
           "title": "Version 26.0.10",
           "url": "https://reportportal.io/docs/releases/Version26.0.10/",
           "description": ""
@@ -1557,11 +1557,6 @@
         {
           "title": "Version 26.0.3",
           "url": "https://reportportal.io/docs/releases/Version26.0.3/",
-          "description": ""
-        },
-        {
-          "title": "Version 26.0.2",
-          "url": "https://reportportal.io/docs/releases/Version26.0.2/",
           "description": ""
         }
       ]

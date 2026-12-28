@@ -46,7 +46,6 @@
 - [Docker Hardened Images support for Helm Chart](https://reportportal.io/docs/installation-and-deployment/advanced-installation/DockerHardenedImagesSupportForHelmChart/): Docker Hardened Images for ReportPortal Helm. Configure PostgreSQL and RabbitMQ with DHI registry, security contexts, and Helm values.
 - [AWS Load Balancer Integration on EKS](https://reportportal.io/docs/installation-and-deployment/advanced-installation/AWSLoadBalancerIntegrationOnEKS/): Configure ReportPortal audit logging and collect logs with Fluent Bit sidecars, shared volumes, and Helm values.
 - [Audit logs and log collection](https://reportportal.io/docs/installation-and-deployment/advanced-installation/AuditLogsAndLogCollection/): Configure ReportPortal audit logging and collect logs with Fluent Bit sidecars, shared volumes, and Helm values.
-- [Migrate one instance to another](https://reportportal.io/docs/installation-and-deployment/advanced-installation/MigrateOneInstanceToAnother/): Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity.
 - [Migrate one instance to another](https://reportportal.io/docs/installation-and-deployment/upgrade-and-migration/MigrateOneInstanceToAnother/): Efficiently migrate your ReportPortal instance to AWS by backing up and restoring PostgreSQL, MinIO, and OpenSearch data, ensuring seamless continuity.
 - [Scaling ReportPortal services](https://reportportal.io/docs/installation-and-deployment/advanced-installation/ScalingReportPortalServices/): Learn how to dynamically scale ReportPortal services using Docker or Kubernetes, ensuring optimal performance and reliability for your testing infrastructure.
 - [Deploy with AWS ECS Fargate](https://reportportal.io/docs/installation-and-deployment/advanced-installation/DeployWithAWSECSFargate/): Deploy ReportPortal on AWS ECS Fargate for scalable test automation reporting with serverless container management.
@@ -330,6 +329,7 @@
 - [Releases](https://reportportal.io/docs/releases/): Check out the latest ReportPortal version, release notes, and updates.
 - [Archived Releases](https://reportportal.io/docs/releases/archived-releases/): Browse older ReportPortal versions for reference and long-term support needs. Review historic notes to trace changes across your test report dashboard.
 - [Version 26.1](https://reportportal.io/docs/releases/Version26.1/)
+- [Version 26.0.11](https://reportportal.io/docs/releases/Version26.0.11/)
 - [Version 26.0.10](https://reportportal.io/docs/releases/Version26.0.10/)
 - [Version 26.0.9](https://reportportal.io/docs/releases/Version26.0.9/)
 - [Version 26.0.8](https://reportportal.io/docs/releases/Version26.0.8/)
@@ -338,7 +338,6 @@
 - [Version 26.0.5](https://reportportal.io/docs/releases/Version26.0.5/)
 - [Version 26.0.4](https://reportportal.io/docs/releases/Version26.0.4/)
 - [Version 26.0.3](https://reportportal.io/docs/releases/Version26.0.3/)
-- [Version 26.0.2](https://reportportal.io/docs/releases/Version26.0.2/)
 
 ## Optional
 
