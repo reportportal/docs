@@ -1520,6 +1520,11 @@
           "description": ""
         },
         {
+          "title": "Version 26.0.10",
+          "url": "https://reportportal.io/docs/releases/Version26.0.10/",
+          "description": ""
+        },
+        {
           "title": "Version 26.0.9",
           "url": "https://reportportal.io/docs/releases/Version26.0.9/",
           "description": ""
@@ -1557,11 +1562,6 @@
         {
           "title": "Version 26.0.2",
           "url": "https://reportportal.io/docs/releases/Version26.0.2/",
-          "description": ""
-        },
-        {
-          "title": "Version 26.0.1",
-          "url": "https://reportportal.io/docs/releases/Version26.0.1/",
           "description": ""
         }
       ]
