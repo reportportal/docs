@@ -7,8 +7,9 @@ last_update:
 
 # Version 26.0.10
 
-> [!NOTE]
-> Use [26.0.11](https://github.com/reportportal/reportportal/releases/tag/26.0.11): it pins `reportportal/service-authorization` 5.15.4 in `docker-compose.yml` (see [GHSA-jx3f-x7j5-652v](https://github.com/reportportal/reportportal/security/advisories/GHSA-jx3f-x7j5-652v)).
+:::note
+Use [26.0.11](https://github.com/reportportal/reportportal/releases/tag/26.0.11): it pins `reportportal/service-authorization` 5.15.4 in `docker-compose.yml` (see [GHSA-jx3f-x7j5-652v](https://github.com/reportportal/reportportal/security/advisories/GHSA-jx3f-x7j5-652v)).
+:::
 
 ![Component Update 26 0 10](https://github.com/user-attachments/assets/1eaee41e-3f40-4c1d-8726-f843f0826b72)
 
