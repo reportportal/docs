@@ -9,11 +9,12 @@ last_update:
 
 ![Release 16 1 Thumbnails](https://github.com/user-attachments/assets/e6c7f45f-a104-453b-8d0f-f31551bbc330)
 
-> [!IMPORTANT]
-> ## Upgrading Docker Compose from 26.0? Read the migration guide first
-> **Do not start 26.1 with the 26.0.7 storage settings left in place.** Storage variables move into `x-storage`, `minio` and `s3` are no longer valid types, and in `multi` mode 26.1 does not read the old per-project buckets. Attachments, avatars, plugins, and the integration salt become unreachable.
->
-> - **[Migration from ReportPortal 26.0 to 26.1](https://github.com/reportportal/reportportal/wiki/Migration-v26.1)** covers filesystem storage, S3-compatible storage, and Amazon S3.
+:::important
+## Upgrading Docker Compose from 26.0? Read the migration guide first
+**Do not start 26.1 with the 26.0.7 storage settings left in place.** Storage variables move into `x-storage`, `minio` and `s3` are no longer valid types, and in `multi` mode 26.1 does not read the old per-project buckets. Attachments, avatars, plugins, and the integration salt become unreachable.
+
+- **[Migration from ReportPortal 26.0 to 26.1](https://github.com/reportportal/reportportal/wiki/Migration-v26.1)** covers filesystem storage, S3-compatible storage, and Amazon S3.
+:::
 
 Related blog post: [refocusing-reportportal-investing-in-core-automation-value](https://reportportal.io/blog/refocusing-reportportal-investing-in-core-automation-value/)
 
