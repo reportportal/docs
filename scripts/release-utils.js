@@ -291,6 +291,34 @@ function insertLineBreaks(lines) {
   });
 }
 
+// GitHub alerts (> [!NOTE], > [!IMPORTANT], ...) are not supported by Docusaurus,
+// they render as plain "[!NOTE]" text. Convert them to admonitions.
+const GITHUB_ALERT_TYPES = {
+  NOTE: 'note',
+  TIP: 'tip',
+  IMPORTANT: 'important',
+  WARNING: 'warning',
+  CAUTION: 'caution',
+};
+
+function convertGithubAlerts(lines) {
+  const result = [];
+  for (let i = 0; i < lines.length; i++) {
+    const match = lines[i].match(/^\s*>\s*\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*$/i);
+    if (!match) {
+      result.push(lines[i]);
+      continue;
+    }
+    result.push(`:::${GITHUB_ALERT_TYPES[match[1].toUpperCase()]}`);
+    while (i + 1 < lines.length && /^\s*>/.test(lines[i + 1])) {
+      i++;
+      result.push(lines[i].replace(/^\s*>\s?/, ''));
+    }
+    result.push(':::');
+  }
+  return result;
+}
+
 function transformBody(body) {
   let result = body;
 
@@ -299,6 +327,8 @@ function transformBody(body) {
   result = normalizeHeadings(result.split('\n')).join('\n');
   result = convertListMarkers(result.split('\n')).join('\n');
   result = insertLineBreaks(result.split('\n')).join('\n');
+  // After line breaks: alert lines are blockquote lines there, so they get no <br />.
+  result = convertGithubAlerts(result.split('\n')).join('\n');
 
   result = result.replace(/<img\b[^>]*>/gi, (tag) => {
     const srcMatch = tag.match(/src="([^"]+)"/i);
@@ -350,6 +380,7 @@ module.exports = {
   buildFileName,
   buildSidebarLabel,
   transformBody,
+  convertGithubAlerts,
   normalizeReportPortalLinks,
   extractLabel,
   stripPrefix,
