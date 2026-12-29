@@ -331,6 +331,7 @@ Every page is available as plain markdown: append `index.md` to the page URL (th
 - [Releases](https://reportportal.io/docs/releases/index.md): Check out the latest ReportPortal version, release notes, and updates. ([HTML](https://reportportal.io/docs/releases/))
 - [Archived Releases](https://reportportal.io/docs/releases/archived-releases/index.md): Browse older ReportPortal versions for reference and long-term support needs. Review historic notes to trace changes across your test report dashboard. ([HTML](https://reportportal.io/docs/releases/archived-releases/))
 - [Version 26.1](https://reportportal.io/docs/releases/Version26.1/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.1/))
+- [Version 26.0.12](https://reportportal.io/docs/releases/Version26.0.12/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.0.12/))
 - [Version 26.0.11](https://reportportal.io/docs/releases/Version26.0.11/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.0.11/))
 - [Version 26.0.10](https://reportportal.io/docs/releases/Version26.0.10/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.0.10/))
 - [Version 26.0.9](https://reportportal.io/docs/releases/Version26.0.9/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.0.9/))
@@ -339,7 +340,6 @@ Every page is available as plain markdown: append `index.md` to the page URL (th
 - [Version 26.0.6](https://reportportal.io/docs/releases/Version26.0.6/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.0.6/))
 - [Version 26.0.5](https://reportportal.io/docs/releases/Version26.0.5/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.0.5/))
 - [Version 26.0.4](https://reportportal.io/docs/releases/Version26.0.4/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.0.4/))
-- [Version 26.0.3](https://reportportal.io/docs/releases/Version26.0.3/index.md) ([HTML](https://reportportal.io/docs/releases/Version26.0.3/))
 
 ## Optional
 
