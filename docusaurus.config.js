@@ -314,6 +314,7 @@ const config = {
   plugins: [
     './plugins/plugin-cookie-pro',
     './plugins/plugin-schema-org',
+    './plugins/plugin-llms-markdown',
     [
       '@docusaurus/plugin-content-docs',
       {
