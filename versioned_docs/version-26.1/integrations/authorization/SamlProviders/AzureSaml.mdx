@@ -85,6 +85,8 @@ Firstly, configure SAML on Azure side.
   <MediaViewer src={require('./img/azure-saml/AzureSAML19.png')} alt="Add new claim" />
   <MediaViewer src={require('./img/azure-saml/AzureSAML20.png')} alt="Manage claim" />
 
+Ensure that the required claim ***Unique User Identifier (Name ID)*** is set to ***user.mail***.
+
 SAML configuration is completed on Azure side after adding these attributes.
 
 Ensure that your Advanced SAML claims options match those shown in the screenshots below.
